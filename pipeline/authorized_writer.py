@@ -98,6 +98,64 @@ def _atomic_write(path, data):
     os.replace(tmp, path)
 
 
+TX_STATE_PREPARED = "prepared"
+TX_STATE_COMMITTED = "committed"
+
+
+class TransactionInterrupted(Exception):
+    pass
+
+
+def _tx_root(fence_dir):
+    return os.path.join(fence_dir, "transactions")
+
+
+def _tx_write_manifest(txdir, manifest):
+    tmp = os.path.join(txdir, "manifest.json.tmp.%d" % os.getpid())
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, indent=1, sort_keys=True)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, os.path.join(txdir, "manifest.json"))
+
+
+def recover_transactions(fence_dir, root):
+    """Roll back every uncommitted transaction for this repo left by an interrupted
+    writer. Idempotent: the transaction directory is kept until every target is restored."""
+    troot = _tx_root(fence_dir)
+    recovered = []
+    if not os.path.isdir(troot):
+        return recovered
+    root = os.path.abspath(root)
+    for name in sorted(os.listdir(troot)):
+        txdir = os.path.join(troot, name)
+        m = _read_json(os.path.join(txdir, "manifest.json"))
+        if not isinstance(m, dict) or os.path.abspath(m.get("root", "")) != root:
+            continue
+        if m.get("state") == TX_STATE_COMMITTED:
+            shutil.rmtree(txdir, ignore_errors=True)
+            continue
+        restored = []
+        for e in m.get("entries", []):
+            dst = os.path.join(root, e["path"])
+            if e.get("existed"):
+                b = open(os.path.join(txdir, e["backup"]), "rb").read()
+                os.makedirs(os.path.dirname(dst) or ".", exist_ok=True)
+                _atomic_write(dst, b)
+            elif os.path.exists(dst):
+                try:
+                    os.remove(dst)
+                except FileNotFoundError:
+                    pass
+            restored.append(e["path"])
+        shutil.rmtree(txdir, ignore_errors=True)
+        recovered.append({"tx": m.get("id"), "step": m.get("step"),
+                          "state_at_recovery": m.get("state"),
+                          "rolled_back": sorted(restored),
+                          "reason": "writer interrupted before commit completed"})
+    return recovered
+
+
 class Writer:
     def __init__(self, root, manifest_path, fence_dir=None, run_id=None, lease=DEFAULT_LEASE,
                  staging=True):
@@ -137,7 +195,15 @@ class Writer:
                 except FileExistsError:
                     try:
                         st = os.stat(self.path)
-                        if time.time() - st.st_mtime > LOCK_STALE_AFTER:
+                        holder = _read_json(self.path, {}) or {}
+                        hpid = holder.get("pid")
+                        dead = False
+                        if hpid is not None:
+                            try:
+                                os.kill(int(hpid), 0)
+                            except Exception:
+                                dead = True
+                        if dead or time.time() - st.st_mtime > LOCK_STALE_AFTER:
                             os.remove(self.path)
                             continue
                     except FileNotFoundError:
@@ -192,6 +258,9 @@ class Writer:
         self.fenced = True
         self.record["token"] = self.token
         self.record["epoch"] = self.epoch
+        # crash recovery: roll back any transaction a killed writer left half-applied
+        with self._Lock(self._lock_path("commit.lock")):
+            self.record["recovered_transactions"] = recover_transactions(self.fence_dir, self.root)
         if self.staging_enabled:
             base = os.path.join(os.path.dirname(self.fence_dir), ".cass-staging")
             self.staged = os.path.join(base, "run-%d-%d" % (os.getpid(), int(now * 1000)))
@@ -237,9 +306,11 @@ class Writer:
     # ---- commit --------------------------------------------------------------------
     def commit(self, step, pairs):
         """Write the step's owned outputs from staging to the repo — ONLY if the token is
-        still ours, checked under the commit lock (R02)."""
-        if not pairs:
-            return {"committed": [], "token_valid_at_commit": self.token_is_current()}
+        still ours, checked under the commit lock. The write is a JOURNALED TRANSACTION:
+        before-images are saved, the manifest is written first, then every target is
+        replaced. If the writer is killed mid-commit a successor's recovery rolls the
+        whole transaction back — no partial commit survives. The token is re-read even
+        when the step changes nothing, so token loss during an unchanged step is caught."""
         with self._Lock(self._lock_path("commit.lock")):
             cur = self.current_fence()
             if cur.get("token") != self.token:
@@ -251,18 +322,55 @@ class Writer:
                         "refused": "token superseded by %s" % cur.get("run_id")}
             cur["expires"] = time.time() + self.lease
             _atomic_write(self._fence_path(), json.dumps(cur, indent=1).encode())
-            done = []
-            for rel in pairs:
-                src = os.path.join(self.work, rel)
-                dst = os.path.join(self.root, rel)
-                if os.path.isfile(src):
-                    os.makedirs(os.path.dirname(dst) or ".", exist_ok=True)
-                    _atomic_write(dst, open(src, "rb").read())
-                    done.append(rel)
-                elif os.path.isfile(dst):
-                    os.remove(dst)
-                    done.append(rel + " (deleted)")
-            return {"committed": sorted(done), "token_valid_at_commit": True}
+            # recover anything a predecessor was killed in the middle of, before writing
+            rec = recover_transactions(self.fence_dir, self.root)
+            if rec:
+                self.record.setdefault("recovered_transactions", []).extend(rec)
+            if not pairs:
+                return {"committed": [], "token_valid_at_commit": True, "transaction": None}
+            entries = []
+            txid = "tx-%s-%d-%s" % (step.replace("/", "_"), os.getpid(), os.urandom(4).hex())
+            txdir = os.path.join(_tx_root(self.fence_dir), txid)
+            os.makedirs(txdir, exist_ok=False)
+            try:
+                for i, rel in enumerate(sorted(pairs)):
+                    src = os.path.join(self.work, rel)
+                    dst = os.path.join(self.root, rel)
+                    existed = os.path.isfile(dst)
+                    e = {"path": rel, "existed": existed, "index": i}
+                    if existed:
+                        bfile = "backup.%d" % i
+                        _atomic_write(os.path.join(txdir, bfile), open(dst, "rb").read())
+                        e["backup"] = bfile
+                    if os.path.isfile(src):
+                        nfile = "new.%d" % i
+                        _atomic_write(os.path.join(txdir, nfile), open(src, "rb").read())
+                        e["new"] = nfile
+                        e["action"] = "replace"
+                    else:
+                        e["action"] = "delete"
+                    entries.append(e)
+                manifest = {"id": txid, "step": step, "root": self.root, "token": self.token,
+                            "state": TX_STATE_PREPARED, "entries": entries}
+                _tx_write_manifest(txdir, manifest)          # journal hits disk first
+                done = []
+                for e in entries:
+                    dst = os.path.join(self.root, e["path"])
+                    if e["action"] == "replace":
+                        os.makedirs(os.path.dirname(dst) or ".", exist_ok=True)
+                        os.replace(os.path.join(txdir, e["new"]), dst)
+                        done.append(e["path"])
+                    elif os.path.isfile(dst):
+                        os.remove(dst)
+                        done.append(e["path"] + " (deleted)")
+                manifest["state"] = TX_STATE_COMMITTED
+                _tx_write_manifest(txdir, manifest)
+                shutil.rmtree(txdir, ignore_errors=True)
+                return {"committed": sorted(done), "token_valid_at_commit": True,
+                        "transaction": txid}
+            except BaseException:
+                # leave the manifest in place: recovery (or the next writer) rolls back
+                raise
 
     # ---- a step --------------------------------------------------------------------
     def run_step(self, step, fn):
@@ -298,19 +406,42 @@ class Writer:
             self.record["violations"].append(
                 {"kind": "undeclared-modification", "step": step, "path": u["path"],
                  "change": u["change"], "nested": u["nested"]})
-        cinfo = self.commit(step, mine) if self.staged else {"committed": sorted(mine),
-                                                             "token_valid_at_commit": self.token_is_current()}
+        blocked = bool(theirs or undeclared)
+        if self.staged:
+            if blocked:
+                # fail closed: a step with any unauthorized or undeclared change commits
+                # NOTHING — no partial write of its owned outputs reaches the repo.
+                cinfo = self.commit(step, [])
+                cinfo = dict(cinfo)
+                cinfo["blocked_by_violation"] = True
+                cinfo["withheld"] = sorted(mine)
+            else:
+                cinfo = self.commit(step, mine)
+        else:
+            cinfo = {"committed": [] if blocked else sorted(mine),
+                     "token_valid_at_commit": self.token_is_current(),
+                     "blocked_by_violation": blocked}
         self.record["steps"].append(
             {"step": step, "rc": getattr(r, "returncode", r), "owned_changed": sorted(mine),
              "unauthorized": theirs, "undeclared": undeclared,
              "commit": cinfo,
              "digests": snapshot(self.work, mine)})
+        if not cinfo.get("token_valid_at_commit"):
+            raise TokenLost("token lost at commit of step %s" % step)
+        if blocked:
+            raise Violation("step %s made unauthorized or undeclared changes" % step)
         return r
 
     def finalise(self, rc):
         missing = sorted(k for k in self.owners
                          if self.owners[k].get("required", True)
                          and not os.path.isfile(os.path.join(self.root, k)))
+        if self.fenced and not self.lost and not self.token_is_current():
+            self.lost = True
+            self.record["violations"].append(
+                {"kind": "token-lost", "step": "finalise",
+                 "superseded_by": self.current_fence().get("run_id"),
+                 "superseded_epoch": self.current_fence().get("epoch")})
         kinds = {v["kind"] for v in self.record["violations"]}
         if self.lost or "token-lost" in kinds:
             code = EXIT_TOKEN_LOST

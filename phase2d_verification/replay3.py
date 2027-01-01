@@ -47,7 +47,7 @@ AS_OF = "2026-12-31"
 BUILD_ENTRY = "pipeline/run_build.py"   # Phase 2D: the build runs through one authorized writer
 BUILDERS = ["build_leg2.py", "build_m_flow.py", "build_debt_service.py", "build_housing.py",
             "build_relief.py", "build_leg_g.py", "build_flow_panel.py", "pipeline/step_export_data.py",
-            "pipeline/step_promote_page.py"]
+            "pipeline/step_export_record.py", "pipeline/step_promote_page.py"]
 GATES_PY = ["reconcile_predictions.py"]
 def declared_outputs(repo):
     """R04: the output population is read from the authoritative manifest, never from a
@@ -307,6 +307,7 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extr
             gates.append({"gate": g, "rc": r.returncode, "stderr": (r.stderr or "")[-300:]})
         vp = subprocess.run(["node", "verify_prod.js", "--mode=prepush",
                              "--dir=" + repo,
+                             "--space=" + space,
                              "--auth-record=" + os.path.join(repo, "eligibility_authorization.json")],
                             cwd=repo, env=dict(enumerate(os.environ.items()) and os.environ,
                                                TZ="UTC", LC_ALL="C"),
@@ -447,8 +448,18 @@ def outer_decision(probe_result, r1, r2):
     run A clean, run B clean, every gate of both runs passing, and identical output
     digests. Phase 2D returned the operational code of run A alone, so run A clean with
     run B and the probe failing exited 0."""
+    REQUIRED_GATES = {"reconcile_predictions.py --check",
+                      "verify_prod.js --mode=prepush"}
     def gates_ok(r):
-        return all(g.get("rc") == 0 for g in (r.get("gates") or []))
+        gs = r.get("gates") or []
+        names = {g.get("gate") for g in gs}
+        if not REQUIRED_GATES <= names:
+            return False                      # missing verification evidence never passes
+        if any(g.get("rc") != 0 for g in gs):
+            return False
+        vp = next((g for g in gs if g.get("gate") == "verify_prod.js --mode=prepush"), {})
+        summary = str(vp.get("summary") or "")
+        return summary.startswith("prepush:") and "FAIL" not in summary.replace("0 FAIL", "")
     checks = {
         "probe_all_blocked": bool(probe_result.get("all_blocked")),
         "run_a_clean": r1.get("exit_code") == EXIT_OK,

@@ -72,7 +72,12 @@ async function main(){
      No mtime, no network, no cache — /space and the pinned list only. */
   {
     const REC_FIELDS=['card_class','resolution','resolution_date','window_closes','grace_horizon','grace_locked','skill_eligible','public_status','status','anchor_grade','anchor_type','anchor_source','window_opens','window_basis','expiry_date','expiry_basis','tracking_state','title','statement','date_made'];
-    const SP='/space/prediction/';
+    // The authoritative source is /space/prediction in production. An isolated replay
+    // may bind the gate to the copied bundle that was the run's declared input by
+    // passing --space=DIR (recorded below); the record is still compared (it checks the
+    // card-level reconciliation against the source the board was built from).
+    const SPARG=arg('space',''); const SP=SPARG?(SPARG.replace(/\/+$/,'')+'/'):'/space/prediction/';
+    if(SPARG) pass('record.source',`prediction source bound to replay copy ${SP}`);
     const EFL=path.join(DIR,'eligibility_exclusions.json');
     let OK=[]; let er=null;
     try{

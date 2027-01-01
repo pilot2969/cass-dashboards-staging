@@ -23,6 +23,7 @@ import authorized_writer as AW
 BUILDERS = ["build_leg2.py", "build_m_flow.py", "build_debt_service.py", "build_housing.py",
             "build_relief.py", "build_leg_g.py", "build_flow_panel.py"]
 EXPORT = "pipeline/step_export_data.py"
+RECORD = "pipeline/step_export_record.py"
 PROMOTE = "pipeline/step_promote_page.py"
 
 
@@ -50,6 +51,7 @@ def build(root, promote=True, gates=False, record_path=None, writer=None, run_id
         for b in BUILDERS:
             w.run_step(b, lambda b=b: run_script(os.path.join(w.work, b)))
         w.run_step("step_export_data.py", lambda: run_script(os.path.join(w.work, EXPORT)))
+        w.run_step("step_export_record.py", lambda: run_script(os.path.join(w.work, RECORD)))
         if promote:
             w.run_step("step_promote_page.py", lambda: run_script(os.path.join(w.work, PROMOTE)))
     except AW.TokenLost as e:
@@ -68,18 +70,35 @@ def build(root, promote=True, gates=False, record_path=None, writer=None, run_id
         import subprocess
         r = subprocess.run([sys.executable, os.path.join(root, "reconcile_predictions.py"), "--check"],
                            cwd=root, capture_output=True, text=True)
-        g.append({"gate": "reconcile_predictions.py --check", "rc": r.returncode})
+        g.append({"gate": "reconcile_predictions.py --check", "rc": r.returncode,
+                  "evidence_present": True})
         vp = subprocess.run(["node", "verify_prod.js", "--mode=prepush", "--dir=" + root,
                              "--auth-record=" + os.path.join(root, "eligibility_authorization.json")],
                             cwd=root, capture_output=True, text=True)
         lines = (vp.stdout or "").splitlines()
+        summary = next((l.strip() for l in reversed(lines) if l.strip().startswith("prepush:")), "")
         g.append({"gate": "verify_prod.js --mode=prepush", "rc": vp.returncode,
-                  "summary": next((l.strip() for l in reversed(lines) if l.strip().startswith("prepush:")), ""),
+                  "summary": summary,
+                  "evidence_present": bool(summary and "pass" in summary),
                   "fails": [l.strip() for l in lines if l.strip().startswith("[FAIL]")]})
         w.record["gates"] = g
-        if any(x["rc"] != 0 for x in g) and code == 0:
+        # Missing verification evidence fails closed: an operational exit 0 is allowed
+        # only when BOTH applicable gates ran and each returned its evidence line.
+        expected = {"reconcile_predictions.py --check", "verify_prod.js --mode=prepush"}
+        present = {x["gate"] for x in g if x.get("evidence_present")}
+        evidence_complete = expected <= present and all(x["rc"] == 0 for x in g)
+        w.record["verification_evidence"] = {
+            "required": sorted(expected), "present": sorted(present),
+            "complete": evidence_complete}
+        if not evidence_complete and code == 0:
+            code = 7
+        elif any(x["rc"] != 0 for x in g) and code == 0:
             code = 7
         w.record["exit_code"] = code
+    else:
+        w.record["verification_evidence"] = {"required": [], "present": [],
+                                             "complete": False,
+                                             "note": "gates not requested — build-only run"}
     w.release()
     w.record["fenced_released"] = not w.fenced
     if record_path:
