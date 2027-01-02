@@ -1,0 +1,337 @@
+{
+ "bundle": "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2d-v1",
+ "pinned_bundle_digest": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+ "as_of": "2026-12-31",
+ "legacy_revision": "0a29938f",
+ "new_revision": "d7499d72eb16a211393dd0e8ee73fda4ddd9ac5b",
+ "legacy": {
+  "revision": "0a29938f",
+  "sandbox": "/tmp/cass-2e-legacy/repo",
+  "scripts_rewritten": 15,
+  "steps": [
+   {
+    "step": "D-01",
+    "rc": 0,
+    "tail": "ome 32.8% (2024) | burden30 55.1% severe 31.1%\nrelief: 13 rows (11 owned, 2 unclaimed) | 5 negative ratchet | 6 monitors\nleg_g: 14 withdrawals over 2026-09-04\nwatch: 68 active, next expiry 2026-12-31\n",
+    "stderr": ""
+   },
+   {
+    "step": "D-04",
+    "rc": 0,
+    "tail": "promoted: preview.html -> Internal Telemetry.html (397883 bytes, staging furniture: none)\n",
+    "stderr": ""
+   },
+   {
+    "step": "scrub_internal_keys.py",
+    "rc": 0,
+    "stderr": ""
+   }
+  ],
+  "gates": [
+   {
+    "gate": "reconcile_predictions.py --check",
+    "rc": 0
+   },
+   {
+    "gate": "verify_prod.js --mode=prepush",
+    "rc": 1,
+    "summary": "prepush: 229 pass, 3 warn, 1 FAIL",
+    "fails": [
+     "[FAIL] record.reconcile                                        1 missing, 0 unexpected, 0 duplicate, 5 altered field(s) across 5 card(s) against 186 eligible cards missing: 2026-12-31-cca-memo-first-domestic-target"
+    ]
+   }
+  ],
+  "outputs": {
+   "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "leg2_law_series.json": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+   "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+   "debt_service.json": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+   "housing.json": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+   "relief.json": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+   "leg_g.json": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+   "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "data.json": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192",
+   "history.json": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+   "Internal Telemetry.html": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+   "preview.html": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+   "record.json": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+   "eligibility_exclusions.json": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+   "reconcile_predictions.py": "d10618e3d557844e56b8055f0a1aa68ee1d46604d97129fede54fb050a3f0bd9"
+  }
+ },
+ "new": {
+  "exit_code": 0,
+  "outputs": {
+   "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "leg2_law_series.json": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+   "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+   "debt_service.json": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+   "housing.json": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+   "relief.json": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+   "leg_g.json": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+   "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "data.json": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192",
+   "history.json": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+   "Internal Telemetry.html": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+   "preview.html": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+   "record.json": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+   "eligibility_exclusions.json": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+   "reconcile_predictions.py": "241c6cdcbf9a6ae76243052b7209267ec61d9e5eb2e3681a3b2cc55b563fba73"
+  },
+  "declared": [
+   {
+    "path": "leg2_panel.json",
+    "owner": "build_leg2.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "leg2_law_series.json",
+    "owner": "build_leg2.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "m_flow.json",
+    "owner": "build_m_flow.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "debt_service.json",
+    "owner": "build_debt_service.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "housing.json",
+    "owner": "build_housing.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "relief.json",
+    "owner": "build_relief.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "leg_g.json",
+    "owner": "build_leg_g.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "flow_panel.json",
+    "owner": "build_flow_panel.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "data.json",
+    "owner": "step_export_data.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "history.json",
+    "owner": "step_export_data.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "Internal Telemetry.html",
+    "owner": "step_promote_page.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "preview.html",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   },
+   {
+    "path": "record.json",
+    "owner": "step_export_record.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "eligibility_exclusions.json",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   },
+   {
+    "path": "reconcile_predictions.py",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   }
+  ],
+  "gates": [
+   {
+    "gate": "reconcile_predictions.py",
+    "rc": 0,
+    "stderr": ""
+   },
+   {
+    "gate": "verify_prod.js --mode=prepush",
+    "rc": 0,
+    "summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+    "fails": [],
+    "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 231 pass, 3 warn, 0 FAIL\n",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+   }
+  ],
+  "ownership_violations": [],
+  "build_exit_code": 0,
+  "outputs_digest": "878207bcbbdd8d9583c7a80efd4393e525443914b26bb91a925ad526a2f742ae"
+ },
+ "equivalence": [
+  {
+   "path": "leg2_panel.json",
+   "owner": "build_leg2.py",
+   "generated": true,
+   "legacy_sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "new_sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "identical": true
+  },
+  {
+   "path": "leg2_law_series.json",
+   "owner": "build_leg2.py",
+   "generated": true,
+   "legacy_sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+   "new_sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+   "identical": true
+  },
+  {
+   "path": "m_flow.json",
+   "owner": "build_m_flow.py",
+   "generated": true,
+   "legacy_sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+   "new_sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+   "identical": true
+  },
+  {
+   "path": "debt_service.json",
+   "owner": "build_debt_service.py",
+   "generated": true,
+   "legacy_sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+   "new_sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+   "identical": true
+  },
+  {
+   "path": "housing.json",
+   "owner": "build_housing.py",
+   "generated": true,
+   "legacy_sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+   "new_sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+   "identical": true
+  },
+  {
+   "path": "relief.json",
+   "owner": "build_relief.py",
+   "generated": true,
+   "legacy_sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+   "new_sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+   "identical": true
+  },
+  {
+   "path": "leg_g.json",
+   "owner": "build_leg_g.py",
+   "generated": true,
+   "legacy_sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+   "new_sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+   "identical": true
+  },
+  {
+   "path": "flow_panel.json",
+   "owner": "build_flow_panel.py",
+   "generated": true,
+   "legacy_sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "new_sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "identical": true
+  },
+  {
+   "path": "data.json",
+   "owner": "step_export_data.py",
+   "generated": true,
+   "legacy_sha256": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192",
+   "new_sha256": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192",
+   "identical": true
+  },
+  {
+   "path": "history.json",
+   "owner": "step_export_data.py",
+   "generated": true,
+   "legacy_sha256": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+   "new_sha256": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+   "identical": true
+  },
+  {
+   "path": "Internal Telemetry.html",
+   "owner": "step_promote_page.py",
+   "generated": true,
+   "legacy_sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+   "new_sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+   "identical": true
+  },
+  {
+   "path": "preview.html",
+   "owner": "hand",
+   "generated": false,
+   "legacy_sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+   "new_sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+   "identical": true
+  },
+  {
+   "path": "record.json",
+   "owner": "step_export_record.py",
+   "generated": true,
+   "legacy_sha256": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+   "new_sha256": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+   "identical": true
+  },
+  {
+   "path": "eligibility_exclusions.json",
+   "owner": "hand",
+   "generated": false,
+   "legacy_sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+   "new_sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+   "identical": true
+  },
+  {
+   "path": "reconcile_predictions.py",
+   "owner": "hand",
+   "generated": false,
+   "legacy_sha256": "d10618e3d557844e56b8055f0a1aa68ee1d46604d97129fede54fb050a3f0bd9",
+   "new_sha256": "241c6cdcbf9a6ae76243052b7209267ec61d9e5eb2e3681a3b2cc55b563fba73",
+   "identical": false,
+   "differs_only_by_harness_path_rewrite": true
+  }
+ ],
+ "identical_count": 14,
+ "declared_count": 15,
+ "differing": [
+  "reconcile_predictions.py"
+ ],
+ "legacy_gate": {
+  "gate": "verify_prod.js --mode=prepush",
+  "rc": 1,
+  "summary": "prepush: 229 pass, 3 warn, 1 FAIL",
+  "fails": [
+   "[FAIL] record.reconcile                                        1 missing, 0 unexpected, 0 duplicate, 5 altered field(s) across 5 card(s) against 186 eligible cards missing: 2026-12-31-cca-memo-first-domestic-target"
+  ]
+ },
+ "new_gate": {
+  "gate": "verify_prod.js --mode=prepush",
+  "rc": 0,
+  "summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+  "fails": [],
+  "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 231 pass, 3 warn, 0 FAIL\n",
+  "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+ },
+ "exit_code": 0
+}

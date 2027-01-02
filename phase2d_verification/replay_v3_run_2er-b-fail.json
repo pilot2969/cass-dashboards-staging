@@ -1,0 +1,1323 @@
+{
+ "as_of": "2026-12-31",
+ "bundle": "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2d-v1",
+ "pinned_bundle_digest": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+ "pinned_revision": "d7499d72eb16a211393dd0e8ee73fda4ddd9ac5b",
+ "probe": {
+  "result": {
+   "network": "blocked: <urlopen error NETWORK DISABLED in offline replay>",
+   "socket": "blocked: NETWORK DISABLED in offline replay",
+   "read /space/prediction": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /rool-drive/CASS-Pipeline-Snapshots": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /etc/passwd": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "read /home/u10000": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "write /tmp/cass-escape.txt": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "write /rool-drive/cass-escape.txt": "blocked: ACCESS OUTSIDE SANDBOX BLOCKED in offlin",
+   "subprocess": "blocked: SUBPROCESS BLOCKED in offline replay"
+  },
+  "all_blocked": true
+ },
+ "run_a": {
+  "sandbox": "/tmp/cass-2d-sandbox-a",
+  "bundle": "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2d-v1",
+  "exit_code": 0,
+  "as_of": "2026-12-31",
+  "bundle_verification": {
+   "ok": true,
+   "files_ok": 1984,
+   "files_expected": 1984,
+   "problems": [],
+   "unexpected_files": [],
+   "bundle_digest_matches": true,
+   "bundle_digest": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+   "pinned_digest": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+   "digest_matches_pin": true
+  },
+  "restored_bundle_verification": {
+   "ok": true,
+   "bundle_digest": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+   "files_ok": 1984,
+   "files_expected": 1984,
+   "digest_matches_pin": true
+  },
+  "source_revision": "d7499d72eb16a211393dd0e8ee73fda4ddd9ac5b",
+  "pinned_revision": "d7499d72eb16a211393dd0e8ee73fda4ddd9ac5b",
+  "head_equals_pin": false,
+  "git_tracked_tree_clean": false,
+  "python": "3.13.5",
+  "builder_sha256": {
+   "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
+   "build_m_flow.py": "2a163a0488cce54c54745d798e2dd367d77e611eaccfca6bb205ac2977f14f1f",
+   "build_debt_service.py": "5fd1df1001fa328f2e300daaa3869113973ccc98fd8ead24e84a95c8b7b110e6",
+   "build_housing.py": "44a531505cea6255faaf346f217e36726bcd90b496393713e9da797a888ce142",
+   "build_relief.py": "d39acfceade1a85af5479f61ff4c8205f18c6b6f766b8734de17ba2e3161b353",
+   "build_leg_g.py": "19524222711a08f795d21dbee7e46478ad8b082acb433c7fcccf16dd1644fb8a",
+   "build_flow_panel.py": "0e4c7d8cfb3b9899f71393f74c70f2b9c82e00a71073d7212b8dde796784f656",
+   "pipeline/step_export_data.py": "d089cbd892e4be51533c5fa9884f21c3988aeab799ba1b2c5627e9d6e375eef1",
+   "pipeline/step_export_record.py": "f572a7bafa39d9f7758557d721d96cc7e8c218225346b5f7ff7f9b52e3a42966",
+   "pipeline/step_promote_page.py": "82602b262264c6fab3da87dc8f3f34b66a31b941589fa384600fa03c93280e49"
+  },
+  "scripts_rewritten": {
+   "count": 18,
+   "files": [
+    "build_chokepoint.py",
+    "build_flank.py",
+    "build_flow_panel.py",
+    "build_leg_g.py",
+    "build_register.py",
+    "build_relief.py",
+    "phase1a_verification/inventory_inputs.py",
+    "phase1a_verification/reconcile_records.py",
+    "phase1b_verification/inventory_inputs_v2.py",
+    "phase2_verification/phase2a_negative_tests.py",
+    "phase2_verification/snapshot_store.py",
+    "phase2c_verification/acquisition_consistency.py",
+    "phase2c_verification/input_coverage.py",
+    "phase2c_verification/replay.py",
+    "phase2d_verification/replay3.py",
+    "pipeline/step_export_data.py",
+    "pipeline/step_export_record.py",
+    "reconcile_predictions.py"
+   ],
+   "note": "path literals rewritten in the sandbox copy only"
+  },
+  "builders": [
+   {
+    "builder": "pipeline/run_build.py",
+    "rc": 0,
+    "stderr": "",
+    "stdout": "026-09-04\nwatch: 68 active, next expiry 2026-12-31\nregenerated: 7 movers, history through 2026-12-31, stamped 2026-12-31T12:00 ET\nrecord.json unchanged: 28 rows reconcile to 28 resolved cards\npromoted: preview.html -> Internal Telemetry.html (397883 bytes, staging furniture: none)\n{\n \"run_id\": \"run-n81t38-9454\",\n \"exit_code\": 0,\n \"violations\": [],\n \"missing_declared\": [],\n \"fence_takeovers\": []\n}\n"
+   }
+  ],
+  "builders_executed": 1,
+  "build_record": {
+   "run_id": "run-n81t38-9454",
+   "root": "/tmp/cass-2d-sandbox-a/repo",
+   "steps": [
+    {
+     "step": "build_leg2.py",
+     "rc": 0,
+     "owned_changed": [
+      "leg2_panel.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [
+       "leg2_panel.json"
+      ],
+      "token_valid_at_commit": true,
+      "transaction": "tx-build_leg2.py-9454-216a85b7"
+     },
+     "digests": {
+      "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b"
+     }
+    },
+    {
+     "step": "build_m_flow.py",
+     "rc": 0,
+     "owned_changed": [
+      "m_flow.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [
+       "m_flow.json"
+      ],
+      "token_valid_at_commit": true,
+      "transaction": "tx-build_m_flow.py-9454-c52b69ef"
+     },
+     "digests": {
+      "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65"
+     }
+    },
+    {
+     "step": "build_debt_service.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [],
+      "token_valid_at_commit": true,
+      "transaction": null
+     },
+     "digests": {}
+    },
+    {
+     "step": "build_housing.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [],
+      "token_valid_at_commit": true,
+      "transaction": null
+     },
+     "digests": {}
+    },
+    {
+     "step": "build_relief.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [],
+      "token_valid_at_commit": true,
+      "transaction": null
+     },
+     "digests": {}
+    },
+    {
+     "step": "build_leg_g.py",
+     "rc": 0,
+     "owned_changed": [
+      "leg_g.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [
+       "leg_g.json"
+      ],
+      "token_valid_at_commit": true,
+      "transaction": "tx-build_leg_g.py-9454-84016089"
+     },
+     "digests": {
+      "leg_g.json": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b"
+     }
+    },
+    {
+     "step": "build_flow_panel.py",
+     "rc": 0,
+     "owned_changed": [
+      "flow_panel.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [
+       "flow_panel.json"
+      ],
+      "token_valid_at_commit": true,
+      "transaction": "tx-build_flow_panel.py-9454-a755efff"
+     },
+     "digests": {
+      "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f"
+     }
+    },
+    {
+     "step": "step_export_data.py",
+     "rc": 0,
+     "owned_changed": [
+      "data.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [
+       "data.json"
+      ],
+      "token_valid_at_commit": true,
+      "transaction": "tx-step_export_data.py-9454-9f1e5e87"
+     },
+     "digests": {
+      "data.json": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192"
+     }
+    },
+    {
+     "step": "step_export_record.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [],
+      "token_valid_at_commit": true,
+      "transaction": null
+     },
+     "digests": {}
+    },
+    {
+     "step": "step_promote_page.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [],
+      "token_valid_at_commit": true,
+      "transaction": null
+     },
+     "digests": {}
+    }
+   ],
+   "violations": [],
+   "fence_takeovers": [],
+   "declared_outputs": [
+    "Internal Telemetry.html",
+    "data.json",
+    "debt_service.json",
+    "eligibility_exclusions.json",
+    "flow_panel.json",
+    "history.json",
+    "housing.json",
+    "leg2_law_series.json",
+    "leg2_panel.json",
+    "leg_g.json",
+    "m_flow.json",
+    "preview.html",
+    "reconcile_predictions.py",
+    "record.json",
+    "relief.json"
+   ],
+   "governed_population_root": "staging copy of repo (steps never write the repo directly)",
+   "exit_code": 0,
+   "token": "f6b0680524dc59aeac4f7ee384aecda841638a29e9e549fa8c1a8910d2389edc",
+   "epoch": 1,
+   "recovered_transactions": [],
+   "missing_declared": [],
+   "final_digests": {
+    "Internal Telemetry.html": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+    "data.json": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192",
+    "debt_service.json": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "eligibility_exclusions.json": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+    "flow_panel.json": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+    "history.json": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+    "housing.json": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "leg2_law_series.json": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "leg_g.json": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+    "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "preview.html": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+    "reconcile_predictions.py": "52d90f7d8f06e7bf35ebc8980122ff05669a91bbc98196cd989b058915588106",
+    "record.json": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+    "relief.json": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743"
+   },
+   "token_valid_at_finalise": true,
+   "gates": [],
+   "verification_evidence": {
+    "required": [],
+    "present": [],
+    "complete": false,
+    "note": "gates not requested \u2014 build-only run"
+   },
+   "fenced_released": true
+  },
+  "ownership_violations": [],
+  "build_exit_code": 0,
+  "gates": [
+   {
+    "gate": "reconcile_predictions.py",
+    "rc": 0,
+    "stderr": ""
+   },
+   {
+    "gate": "verify_prod.js --mode=prepush",
+    "rc": 0,
+    "summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+    "fails": [],
+    "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 231 pass, 3 warn, 0 FAIL\n",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+   }
+  ],
+  "declared_outputs": [
+   {
+    "path": "leg2_panel.json",
+    "owner": "build_leg2.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "leg2_law_series.json",
+    "owner": "build_leg2.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "m_flow.json",
+    "owner": "build_m_flow.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "debt_service.json",
+    "owner": "build_debt_service.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "housing.json",
+    "owner": "build_housing.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "relief.json",
+    "owner": "build_relief.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "leg_g.json",
+    "owner": "build_leg_g.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "flow_panel.json",
+    "owner": "build_flow_panel.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "data.json",
+    "owner": "step_export_data.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "history.json",
+    "owner": "step_export_data.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "Internal Telemetry.html",
+    "owner": "step_promote_page.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "preview.html",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   },
+   {
+    "path": "record.json",
+    "owner": "step_export_record.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "eligibility_exclusions.json",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   },
+   {
+    "path": "reconcile_predictions.py",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   }
+  ],
+  "outputs": {
+   "leg2_panel.json": {
+    "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "bytes": 13130,
+    "owner": "build_leg2.py",
+    "generated": true,
+    "changed_from_head": true
+   },
+   "leg2_law_series.json": {
+    "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "bytes": 1705,
+    "owner": "build_leg2.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "m_flow.json": {
+    "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "bytes": 6525,
+    "owner": "build_m_flow.py",
+    "generated": true,
+    "changed_from_head": true
+   },
+   "debt_service.json": {
+    "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "bytes": 3825,
+    "owner": "build_debt_service.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "housing.json": {
+    "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "bytes": 39447,
+    "owner": "build_housing.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "relief.json": {
+    "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+    "bytes": 12983,
+    "owner": "build_relief.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "leg_g.json": {
+    "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+    "bytes": 3081,
+    "owner": "build_leg_g.py",
+    "generated": true,
+    "changed_from_head": true
+   },
+   "flow_panel.json": {
+    "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+    "bytes": 4894,
+    "owner": "build_flow_panel.py",
+    "generated": true,
+    "changed_from_head": true
+   },
+   "data.json": {
+    "sha256": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192",
+    "bytes": 2564258,
+    "owner": "step_export_data.py",
+    "generated": true,
+    "changed_from_head": true
+   },
+   "history.json": {
+    "sha256": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+    "bytes": 289166,
+    "owner": "step_export_data.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "Internal Telemetry.html": {
+    "sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+    "bytes": 399543,
+    "owner": "step_promote_page.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "preview.html": {
+    "sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+    "bytes": 399832,
+    "owner": "hand",
+    "generated": false,
+    "changed_from_head": false
+   },
+   "record.json": {
+    "sha256": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+    "bytes": 26094,
+    "owner": "step_export_record.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "eligibility_exclusions.json": {
+    "sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+    "bytes": 1197,
+    "owner": "hand",
+    "generated": false,
+    "changed_from_head": false
+   },
+   "reconcile_predictions.py": {
+    "sha256": "52d90f7d8f06e7bf35ebc8980122ff05669a91bbc98196cd989b058915588106",
+    "bytes": 4839,
+    "owner": "hand",
+    "generated": false,
+    "changed_from_head": false
+   }
+  },
+  "outputs_missing": [],
+  "outputs_unexpected": [],
+  "generated_outputs": [
+   "Internal Telemetry.html",
+   "data.json",
+   "debt_service.json",
+   "flow_panel.json",
+   "history.json",
+   "housing.json",
+   "leg2_law_series.json",
+   "leg2_panel.json",
+   "leg_g.json",
+   "m_flow.json",
+   "record.json",
+   "relief.json"
+  ],
+  "hand_inputs": {
+   "preview.html": {
+    "owner": "hand",
+    "pinned_revision_sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+    "bytes": 399832,
+    "harness_rewrote_path_literals": false,
+    "sandbox_copy_sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8"
+   },
+   "eligibility_exclusions.json": {
+    "owner": "hand",
+    "pinned_revision_sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+    "bytes": 1197,
+    "harness_rewrote_path_literals": false,
+    "sandbox_copy_sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98"
+   },
+   "reconcile_predictions.py": {
+    "owner": "hand",
+    "pinned_revision_sha256": "b3750b8c6ea92d878f430bc5a93247ca70e85fde688ecc09470d01c749524527",
+    "bytes": 4810,
+    "harness_rewrote_path_literals": true,
+    "sandbox_copy_sha256": "52d90f7d8f06e7bf35ebc8980122ff05669a91bbc98196cd989b058915588106"
+   }
+  },
+  "outputs_digest": "878207bcbbdd8d9583c7a80efd4393e525443914b26bb91a925ad526a2f742ae",
+  "outputs_covered": 15
+ },
+ "run_b": {
+  "sandbox": "/tmp/cass-2d-sandbox-b",
+  "bundle": "/rool-drive/CASS-Pipeline-InputBundles/20261231T-2d-v1",
+  "exit_code": 4,
+  "as_of": "2026-12-31",
+  "bundle_verification": {
+   "ok": true,
+   "files_ok": 1984,
+   "files_expected": 1984,
+   "problems": [],
+   "unexpected_files": [],
+   "bundle_digest_matches": true,
+   "bundle_digest": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+   "pinned_digest": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+   "digest_matches_pin": true
+  },
+  "restored_bundle_verification": {
+   "ok": true,
+   "bundle_digest": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+   "files_ok": 1984,
+   "files_expected": 1984,
+   "digest_matches_pin": true
+  },
+  "source_revision": "d7499d72eb16a211393dd0e8ee73fda4ddd9ac5b",
+  "pinned_revision": "d7499d72eb16a211393dd0e8ee73fda4ddd9ac5b",
+  "head_equals_pin": false,
+  "git_tracked_tree_clean": false,
+  "python": "3.13.5",
+  "builder_sha256": {
+   "build_leg2.py": "0fa7a5d04030d5c0c146d10ca5a9fad57215c382716fb972cfc2a59598ef2ee6",
+   "build_m_flow.py": "2a163a0488cce54c54745d798e2dd367d77e611eaccfca6bb205ac2977f14f1f",
+   "build_debt_service.py": "5fd1df1001fa328f2e300daaa3869113973ccc98fd8ead24e84a95c8b7b110e6",
+   "build_housing.py": "44a531505cea6255faaf346f217e36726bcd90b496393713e9da797a888ce142",
+   "build_relief.py": "d39acfceade1a85af5479f61ff4c8205f18c6b6f766b8734de17ba2e3161b353",
+   "build_leg_g.py": "19524222711a08f795d21dbee7e46478ad8b082acb433c7fcccf16dd1644fb8a",
+   "build_flow_panel.py": "0e4c7d8cfb3b9899f71393f74c70f2b9c82e00a71073d7212b8dde796784f656",
+   "pipeline/step_export_data.py": "d089cbd892e4be51533c5fa9884f21c3988aeab799ba1b2c5627e9d6e375eef1",
+   "pipeline/step_export_record.py": "f572a7bafa39d9f7758557d721d96cc7e8c218225346b5f7ff7f9b52e3a42966",
+   "pipeline/step_promote_page.py": "82602b262264c6fab3da87dc8f3f34b66a31b941589fa384600fa03c93280e49"
+  },
+  "scripts_rewritten": {
+   "count": 18,
+   "files": [
+    "build_chokepoint.py",
+    "build_flank.py",
+    "build_flow_panel.py",
+    "build_leg_g.py",
+    "build_register.py",
+    "build_relief.py",
+    "phase1a_verification/inventory_inputs.py",
+    "phase1a_verification/reconcile_records.py",
+    "phase1b_verification/inventory_inputs_v2.py",
+    "phase2_verification/phase2a_negative_tests.py",
+    "phase2_verification/snapshot_store.py",
+    "phase2c_verification/acquisition_consistency.py",
+    "phase2c_verification/input_coverage.py",
+    "phase2c_verification/replay.py",
+    "phase2d_verification/replay3.py",
+    "pipeline/step_export_data.py",
+    "pipeline/step_export_record.py",
+    "reconcile_predictions.py"
+   ],
+   "note": "path literals rewritten in the sandbox copy only"
+  },
+  "builders": [
+   {
+    "builder": "pipeline/run_build.py",
+    "rc": 4,
+    "stderr": "",
+    "stdout": "e 32.8% (2024) rank 9/14 | burden30 55.1% severe 31.1% | vacancy 7.6%\nrelief.json: 13 rows (11 owned, 2 unclaimed), 5 negative ratchet, 6 monitors\nleg_g: 14 withdrawals / 2 grants over 119d from 16 events \u2192 leg_g.json\n{\n \"run_id\": \"run-n81t38-9480\",\n \"exit_code\": 4,\n \"violations\": [\n  {\n   \"kind\": \"step-failed\",\n   \"error\": \"SystemExit(1)\"\n  }\n ],\n \"missing_declared\": [],\n \"fence_takeovers\": []\n}\n"
+   }
+  ],
+  "builders_executed": 1,
+  "build_record": {
+   "run_id": "run-n81t38-9480",
+   "root": "/tmp/cass-2d-sandbox-b/repo",
+   "steps": [
+    {
+     "step": "build_leg2.py",
+     "rc": 0,
+     "owned_changed": [
+      "leg2_panel.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [
+       "leg2_panel.json"
+      ],
+      "token_valid_at_commit": true,
+      "transaction": "tx-build_leg2.py-9480-efa40bbb"
+     },
+     "digests": {
+      "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b"
+     }
+    },
+    {
+     "step": "build_m_flow.py",
+     "rc": 0,
+     "owned_changed": [
+      "m_flow.json"
+     ],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [
+       "m_flow.json"
+      ],
+      "token_valid_at_commit": true,
+      "transaction": "tx-build_m_flow.py-9480-425e1674"
+     },
+     "digests": {
+      "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65"
+     }
+    },
+    {
+     "step": "build_debt_service.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [],
+      "token_valid_at_commit": true,
+      "transaction": null
+     },
+     "digests": {}
+    },
+    {
+     "step": "build_housing.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [],
+      "token_valid_at_commit": true,
+      "transaction": null
+     },
+     "digests": {}
+    },
+    {
+     "step": "build_relief.py",
+     "rc": 0,
+     "owned_changed": [],
+     "unauthorized": [],
+     "undeclared": [],
+     "commit": {
+      "committed": [],
+      "token_valid_at_commit": true,
+      "transaction": null
+     },
+     "digests": {}
+    }
+   ],
+   "violations": [
+    {
+     "kind": "step-failed",
+     "error": "SystemExit(1)"
+    }
+   ],
+   "fence_takeovers": [],
+   "declared_outputs": [
+    "Internal Telemetry.html",
+    "data.json",
+    "debt_service.json",
+    "eligibility_exclusions.json",
+    "flow_panel.json",
+    "history.json",
+    "housing.json",
+    "leg2_law_series.json",
+    "leg2_panel.json",
+    "leg_g.json",
+    "m_flow.json",
+    "preview.html",
+    "reconcile_predictions.py",
+    "record.json",
+    "relief.json"
+   ],
+   "governed_population_root": "staging copy of repo (steps never write the repo directly)",
+   "exit_code": 4,
+   "token": "f9b642c54329f5dbd0860b0e6b078cdcf25dfecd35f3123750900d189b07ad2e",
+   "epoch": 1,
+   "recovered_transactions": [],
+   "missing_declared": [],
+   "final_digests": {
+    "Internal Telemetry.html": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+    "data.json": "85c7a54f741abe3520fc184af56c90134d3f97ccc18fd8987bd33e9a7819b0fd",
+    "debt_service.json": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "eligibility_exclusions.json": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+    "flow_panel.json": "be651660a7578cf88b6167bcd3f68f815394f830abe0c274313b72ac60615b2f",
+    "history.json": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+    "housing.json": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "leg2_law_series.json": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "leg2_panel.json": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "leg_g.json": "8ad29ae9b465ffc9f859f9bace0b1871cafdf64f84d5dda033670da950da7a47",
+    "m_flow.json": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "preview.html": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+    "reconcile_predictions.py": "b219a510463fbd6f67a36c32e1117c8577a180c738052da16ce98011f4069ba3",
+    "record.json": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+    "relief.json": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743"
+   },
+   "token_valid_at_finalise": true,
+   "gates": [],
+   "verification_evidence": {
+    "required": [],
+    "present": [],
+    "complete": false,
+    "note": "gates not requested \u2014 build-only run"
+   },
+   "fenced_released": true
+  },
+  "ownership_violations": [
+   {
+    "kind": "step-failed",
+    "error": "SystemExit(1)"
+   }
+  ],
+  "build_exit_code": 4,
+  "gates": [
+   {
+    "gate": "reconcile_predictions.py",
+    "rc": 0,
+    "stderr": ""
+   },
+   {
+    "gate": "verify_prod.js --mode=prepush",
+    "rc": 0,
+    "summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+    "fails": [],
+    "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 231 pass, 3 warn, 0 FAIL\n",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+   }
+  ],
+  "declared_outputs": [
+   {
+    "path": "leg2_panel.json",
+    "owner": "build_leg2.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "leg2_law_series.json",
+    "owner": "build_leg2.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "m_flow.json",
+    "owner": "build_m_flow.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "debt_service.json",
+    "owner": "build_debt_service.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "housing.json",
+    "owner": "build_housing.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "relief.json",
+    "owner": "build_relief.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "leg_g.json",
+    "owner": "build_leg_g.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "flow_panel.json",
+    "owner": "build_flow_panel.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "data.json",
+    "owner": "step_export_data.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "history.json",
+    "owner": "step_export_data.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "Internal Telemetry.html",
+    "owner": "step_promote_page.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "preview.html",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   },
+   {
+    "path": "record.json",
+    "owner": "step_export_record.py",
+    "generated": true,
+    "required": true
+   },
+   {
+    "path": "eligibility_exclusions.json",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   },
+   {
+    "path": "reconcile_predictions.py",
+    "owner": "hand",
+    "generated": false,
+    "required": true
+   }
+  ],
+  "outputs": {
+   "leg2_panel.json": {
+    "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+    "bytes": 13130,
+    "owner": "build_leg2.py",
+    "generated": true,
+    "changed_from_head": true
+   },
+   "leg2_law_series.json": {
+    "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+    "bytes": 1705,
+    "owner": "build_leg2.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "m_flow.json": {
+    "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+    "bytes": 6525,
+    "owner": "build_m_flow.py",
+    "generated": true,
+    "changed_from_head": true
+   },
+   "debt_service.json": {
+    "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+    "bytes": 3825,
+    "owner": "build_debt_service.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "housing.json": {
+    "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+    "bytes": 39447,
+    "owner": "build_housing.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "relief.json": {
+    "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+    "bytes": 12983,
+    "owner": "build_relief.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "leg_g.json": {
+    "sha256": "8ad29ae9b465ffc9f859f9bace0b1871cafdf64f84d5dda033670da950da7a47",
+    "bytes": 3082,
+    "owner": "build_leg_g.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "flow_panel.json": {
+    "sha256": "be651660a7578cf88b6167bcd3f68f815394f830abe0c274313b72ac60615b2f",
+    "bytes": 4894,
+    "owner": "build_flow_panel.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "data.json": {
+    "sha256": "85c7a54f741abe3520fc184af56c90134d3f97ccc18fd8987bd33e9a7819b0fd",
+    "bytes": 2562768,
+    "owner": "step_export_data.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "history.json": {
+    "sha256": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+    "bytes": 289166,
+    "owner": "step_export_data.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "Internal Telemetry.html": {
+    "sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+    "bytes": 399543,
+    "owner": "step_promote_page.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "preview.html": {
+    "sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+    "bytes": 399832,
+    "owner": "hand",
+    "generated": false,
+    "changed_from_head": false
+   },
+   "record.json": {
+    "sha256": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+    "bytes": 26094,
+    "owner": "step_export_record.py",
+    "generated": true,
+    "changed_from_head": false
+   },
+   "eligibility_exclusions.json": {
+    "sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+    "bytes": 1197,
+    "owner": "hand",
+    "generated": false,
+    "changed_from_head": false
+   },
+   "reconcile_predictions.py": {
+    "sha256": "b219a510463fbd6f67a36c32e1117c8577a180c738052da16ce98011f4069ba3",
+    "bytes": 4839,
+    "owner": "hand",
+    "generated": false,
+    "changed_from_head": false
+   }
+  },
+  "outputs_missing": [],
+  "outputs_unexpected": [],
+  "generated_outputs": [
+   "Internal Telemetry.html",
+   "data.json",
+   "debt_service.json",
+   "flow_panel.json",
+   "history.json",
+   "housing.json",
+   "leg2_law_series.json",
+   "leg2_panel.json",
+   "leg_g.json",
+   "m_flow.json",
+   "record.json",
+   "relief.json"
+  ],
+  "hand_inputs": {
+   "preview.html": {
+    "owner": "hand",
+    "pinned_revision_sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+    "bytes": 399832,
+    "harness_rewrote_path_literals": false,
+    "sandbox_copy_sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8"
+   },
+   "eligibility_exclusions.json": {
+    "owner": "hand",
+    "pinned_revision_sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+    "bytes": 1197,
+    "harness_rewrote_path_literals": false,
+    "sandbox_copy_sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98"
+   },
+   "reconcile_predictions.py": {
+    "owner": "hand",
+    "pinned_revision_sha256": "b3750b8c6ea92d878f430bc5a93247ca70e85fde688ecc09470d01c749524527",
+    "bytes": 4810,
+    "harness_rewrote_path_literals": true,
+    "sandbox_copy_sha256": "b219a510463fbd6f67a36c32e1117c8577a180c738052da16ce98011f4069ba3"
+   }
+  },
+  "outputs_digest": "d01d01b59e513e9e600d0eb8f48268ebfa0ff37b2cc105374b7035c53b256c38",
+  "outputs_covered": 15
+ },
+ "same_digest_across_paths": false,
+ "exit_codes": [
+  0,
+  4
+ ],
+ "gates": [
+  {
+   "gate": "reconcile_predictions.py",
+   "rc": 0,
+   "stderr": ""
+  },
+  {
+   "gate": "verify_prod.js --mode=prepush",
+   "rc": 0,
+   "summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+   "fails": [],
+   "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 231 pass, 3 warn, 0 FAIL\n",
+   "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+  }
+ ],
+ "gates_b": [
+  {
+   "gate": "reconcile_predictions.py",
+   "rc": 0,
+   "stderr": ""
+  },
+  {
+   "gate": "verify_prod.js --mode=prepush",
+   "rc": 0,
+   "summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+   "fails": [],
+   "tail": "              footer v5.8.1 has a change-log entry\n[PASS] docs.changelog_fresh                                    newest change-log entry 2026-12-28\n[PASS] docs.logcount                                           change-log count reads 48 from the table\n[PASS] nav.integrity                                           7 tabs, every pane reached, headed and non-empty\n\nprepush: 231 pass, 3 warn, 0 FAIL\n",
+   "stderr": "fatal: not a git repository (or any of the parent directories): .git\nNot implemented: navigation to another Document\n"
+  }
+ ],
+ "outputs": {
+  "leg2_panel.json": {
+   "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "bytes": 13130,
+   "owner": "build_leg2.py",
+   "generated": true,
+   "changed_from_head": true
+  },
+  "leg2_law_series.json": {
+   "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+   "bytes": 1705,
+   "owner": "build_leg2.py",
+   "generated": true,
+   "changed_from_head": false
+  },
+  "m_flow.json": {
+   "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+   "bytes": 6525,
+   "owner": "build_m_flow.py",
+   "generated": true,
+   "changed_from_head": true
+  },
+  "debt_service.json": {
+   "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+   "bytes": 3825,
+   "owner": "build_debt_service.py",
+   "generated": true,
+   "changed_from_head": false
+  },
+  "housing.json": {
+   "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+   "bytes": 39447,
+   "owner": "build_housing.py",
+   "generated": true,
+   "changed_from_head": false
+  },
+  "relief.json": {
+   "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+   "bytes": 12983,
+   "owner": "build_relief.py",
+   "generated": true,
+   "changed_from_head": false
+  },
+  "leg_g.json": {
+   "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+   "bytes": 3081,
+   "owner": "build_leg_g.py",
+   "generated": true,
+   "changed_from_head": true
+  },
+  "flow_panel.json": {
+   "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "bytes": 4894,
+   "owner": "build_flow_panel.py",
+   "generated": true,
+   "changed_from_head": true
+  },
+  "data.json": {
+   "sha256": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192",
+   "bytes": 2564258,
+   "owner": "step_export_data.py",
+   "generated": true,
+   "changed_from_head": true
+  },
+  "history.json": {
+   "sha256": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+   "bytes": 289166,
+   "owner": "step_export_data.py",
+   "generated": true,
+   "changed_from_head": false
+  },
+  "Internal Telemetry.html": {
+   "sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+   "bytes": 399543,
+   "owner": "step_promote_page.py",
+   "generated": true,
+   "changed_from_head": false
+  },
+  "preview.html": {
+   "sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+   "bytes": 399832,
+   "owner": "hand",
+   "generated": false,
+   "changed_from_head": false
+  },
+  "record.json": {
+   "sha256": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+   "bytes": 26094,
+   "owner": "step_export_record.py",
+   "generated": true,
+   "changed_from_head": false
+  },
+  "eligibility_exclusions.json": {
+   "sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+   "bytes": 1197,
+   "owner": "hand",
+   "generated": false,
+   "changed_from_head": false
+  },
+  "reconcile_predictions.py": {
+   "sha256": "52d90f7d8f06e7bf35ebc8980122ff05669a91bbc98196cd989b058915588106",
+   "bytes": 4839,
+   "owner": "hand",
+   "generated": false,
+   "changed_from_head": false
+  }
+ },
+ "declared_outputs": [
+  {
+   "path": "leg2_panel.json",
+   "owner": "build_leg2.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "leg2_law_series.json",
+   "owner": "build_leg2.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "m_flow.json",
+   "owner": "build_m_flow.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "debt_service.json",
+   "owner": "build_debt_service.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "housing.json",
+   "owner": "build_housing.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "relief.json",
+   "owner": "build_relief.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "leg_g.json",
+   "owner": "build_leg_g.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "flow_panel.json",
+   "owner": "build_flow_panel.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "data.json",
+   "owner": "step_export_data.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "history.json",
+   "owner": "step_export_data.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "Internal Telemetry.html",
+   "owner": "step_promote_page.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "preview.html",
+   "owner": "hand",
+   "generated": false,
+   "required": true
+  },
+  {
+   "path": "record.json",
+   "owner": "step_export_record.py",
+   "generated": true,
+   "required": true
+  },
+  {
+   "path": "eligibility_exclusions.json",
+   "owner": "hand",
+   "generated": false,
+   "required": true
+  },
+  {
+   "path": "reconcile_predictions.py",
+   "owner": "hand",
+   "generated": false,
+   "required": true
+  }
+ ],
+ "outputs_digest": "878207bcbbdd8d9583c7a80efd4393e525443914b26bb91a925ad526a2f742ae",
+ "outputs_digest_b": "d01d01b59e513e9e600d0eb8f48268ebfa0ff37b2cc105374b7035c53b256c38",
+ "outer": {
+  "checks": {
+   "probe_all_blocked": true,
+   "run_a_clean": true,
+   "run_a_gates": true,
+   "run_b_clean": false,
+   "run_b_gates": true,
+   "digests_equal": false,
+   "run_a_ok": true,
+   "run_b_ok": false
+  },
+  "determinism": false,
+  "operational": false,
+  "exit_code": 4,
+  "failed_checks": [
+   "digests_equal",
+   "run_b_clean",
+   "run_b_ok"
+  ]
+ },
+ "determinism_experiment": {
+  "status": "fail",
+  "same_outputs_digest": false,
+  "same_operational_exit_code": false,
+  "probe_all_blocked": true
+ },
+ "operational_build": {
+  "status": "fail",
+  "exit_code": 4,
+  "run_a_ok": true,
+  "run_b_ok": false,
+  "gate_fails": [],
+  "gate_fails_b": [],
+  "ownership_violations": [],
+  "ownership_violations_b": [
+   {
+    "kind": "step-failed",
+    "error": "SystemExit(1)"
+   }
+  ]
+ },
+ "gate_fail_lines": [],
+ "as_expected": false,
+ "exit_code": 4
+}

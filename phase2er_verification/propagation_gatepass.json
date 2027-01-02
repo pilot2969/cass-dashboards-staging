@@ -1,0 +1,82 @@
+{
+ "card": "2026-11-05-hegseth-out-before-120th-congress",
+ "card_before": {
+  "resolution": "unresolved",
+  "resolution_date": null,
+  "status": "emergent",
+  "confidence_score": 55
+ },
+ "card_after": {
+  "resolution": "hit",
+  "resolution_date": "2026-12-31",
+  "status": "confirmed",
+  "confidence_score": 80
+ },
+ "production_pin": "ff97198bee4503f3ee65877ed50b425c35843ab61974e3c192daf38c7dd709a5",
+ "synthetic_bundle_digest": "e4c481003dfefbef2096e021a0f772e35852c2f3f19b5035c13c2fe548ad0e42",
+ "synthetic_is_not_production": true,
+ "P_data_json": {
+  "exit_code": 0,
+  "gate_summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+  "gate_fails": [],
+  "before": {
+   "resolution": "unresolved",
+   "resolution_date": null,
+   "status": "emergent",
+   "confidence": 55
+  },
+  "after": {
+   "resolution": "hit",
+   "resolution_date": "2026-12-31",
+   "status": "confirmed",
+   "confidence": 80
+  },
+  "rows_changed": 1
+ },
+ "P_record": {
+  "rows_before": 28,
+  "rows_after": 29,
+  "resolved_before": 28,
+  "resolved_after": 29,
+  "new_card_row": {
+   "t": "Hegseth is not Secretary of War when the 120th Congress is seated",
+   "res": "hit",
+   "leg": "\u2014",
+   "mech": "confirmed",
+   "mechnote": "Outcome recorded and reconciled to the prediction card.",
+   "window": "world",
+   "date": "2026-12-31",
+   "falsifier": "Hegseth appears publicly alongside Trump after the House vote, or the White House states on the record that he will serve through the term. Either moves the estimate toward survival by 10-15 points and, if both occur, flips the card.",
+   "note": "",
+   "conf": 80,
+   "basename": "2026-11-05-hegseth-out-before-120th-congress"
+  },
+  "existing_rows_preserved": true
+ },
+ "P_history": {
+  "series_changed": 0,
+  "same_day_point_not_rewritten": true
+ },
+ "Q_new_day": {
+  "exit_code": 0,
+  "gate_summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+  "gate_fails": [],
+  "card_reassessed": true,
+  "prior_points_preserved": true,
+  "other_series_appended_carried_forward": 87,
+  "series_total": 88
+ },
+ "Q2_same_day_repeat": {
+  "exit_code": 0,
+  "gate_summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+  "history_identical": true,
+  "outputs_digest_equal": true
+ },
+ "baseline_gate": {
+  "exit_code": 0,
+  "summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+  "fails": []
+ },
+ "as_expected": true,
+ "exit_code": 0
+}

@@ -66,6 +66,10 @@ out = {}
 # ---- R01: actual multiprocess interruption during commit ---------------------------
 root, fence = fixture("r01")
 marker = os.path.join(BASE, "r01-marker")
+try:
+    os.remove(marker)
+except FileNotFoundError:
+    pass
 child_src = os.path.join(BASE, "r01-child.py")
 os.makedirs(BASE, exist_ok=True)
 open(child_src, "w").write(r'''

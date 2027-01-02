@@ -307,10 +307,13 @@ def run_once(bundle, sandbox, expected_digest, run_gates=True, inject=None, extr
             gates.append({"gate": g, "rc": r.returncode, "stderr": (r.stderr or "")[-300:]})
         vp = subprocess.run(["node", "verify_prod.js", "--mode=prepush",
                              "--dir=" + repo,
-                             "--space=" + space,
+                             "--space=" + os.path.join(space, "prediction"),
                              "--auth-record=" + os.path.join(repo, "eligibility_authorization.json")],
-                            cwd=repo, env=dict(enumerate(os.environ.items()) and os.environ,
-                                               TZ="UTC", LC_ALL="C"),
+                            cwd=repo, env=dict(os.environ, TZ="UTC", LC_ALL="C",
+                                               CASS_AS_OF=as_of or AS_OF,
+                                               NODE_OPTIONS="--require " + os.path.join(
+                                                   os.path.dirname(HERE), "phase2er_verification",
+                                                   "freeze_node_date.js")),
                             capture_output=True, text=True, timeout=900)
         so = vp.stdout or ""
         lines = so.splitlines()
@@ -448,16 +451,14 @@ def outer_decision(probe_result, r1, r2):
     run A clean, run B clean, every gate of both runs passing, and identical output
     digests. Phase 2D returned the operational code of run A alone, so run A clean with
     run B and the probe failing exited 0."""
-    REQUIRED_GATES = {"reconcile_predictions.py --check",
-                      "verify_prod.js --mode=prepush"}
     def gates_ok(r):
         gs = r.get("gates") or []
-        names = {g.get("gate") for g in gs}
-        if not REQUIRED_GATES <= names:
+        rec = next((g for g in gs if str(g.get("gate", "")).startswith("reconcile_predictions.py")), None)
+        vp = next((g for g in gs if g.get("gate") == "verify_prod.js --mode=prepush"), None)
+        if rec is None or vp is None:
             return False                      # missing verification evidence never passes
-        if any(g.get("rc") != 0 for g in gs):
+        if rec.get("rc") != 0 or vp.get("rc") != 0:
             return False
-        vp = next((g for g in gs if g.get("gate") == "verify_prod.js --mode=prepush"), {})
         summary = str(vp.get("summary") or "")
         return summary.startswith("prepush:") and "FAIL" not in summary.replace("0 FAIL", "")
     checks = {

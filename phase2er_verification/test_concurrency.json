@@ -1,0 +1,36 @@
+{
+ "concurrent_acquisition": {
+  "racers": 8,
+  "winners": 1,
+  "winner_held_token": true,
+  "refused": 7
+ },
+ "stale_writer_fault_injection": {
+  "successor_takeover_records": [
+   {
+    "previous_run_id": "stale-A",
+    "previous_token": "ed81d0c056bc91f99f6f72aec614277c94453846daf13d3dd6ba559ae3e96848",
+    "previous_epoch": 1,
+    "new_epoch": 2,
+    "reason": "stale (expired or process gone)"
+   }
+  ],
+  "successor_exit_code": 0,
+  "successor_output_bytes": "{\"v\":\"B-successor\"}",
+  "successor_output_intact": true,
+  "stale_writer_exit_code": 14,
+  "stale_writer_violations": [
+   {
+    "kind": "token-lost",
+    "step": "step_a",
+    "superseded_by": "successor-B",
+    "superseded_epoch": 2
+   }
+  ],
+  "stale_output_committed": false,
+  "stale_writer_token_lost": "token lost at commit of step step_a",
+  "stale_writer_commit_decision": null
+ },
+ "as_expected": true,
+ "exit_code": 0
+}

@@ -1,0 +1,1370 @@
+{
+ "replay": "/tmp/cass-2er/phase2d_verification/replay_v3_run_2er.json",
+ "sandbox": "/tmp/cass-2d-sandbox-a",
+ "run_dir": "/tmp/cass-2d-sandbox-a/repo",
+ "exit_code": 0,
+ "declared_outputs": [
+  {
+   "path": "leg2_panel.json",
+   "owner": "build_leg2.py",
+   "generated": true,
+   "required": true,
+   "sha256": "f1d896c354aa7b40c6f7b8d59aff47b8fcfffe1d2ee9b588b98bdb93e306256b",
+   "bytes": 13130,
+   "changed_from_pinned_revision": true,
+   "legacy_identical": true
+  },
+  {
+   "path": "leg2_law_series.json",
+   "owner": "build_leg2.py",
+   "generated": true,
+   "required": true,
+   "sha256": "beec3703751c533e6ac4c42495aba9c8cfe70c69797655b9fbe5e0a123f12841",
+   "bytes": 1705,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "m_flow.json",
+   "owner": "build_m_flow.py",
+   "generated": true,
+   "required": true,
+   "sha256": "34543feb588e58840cdaddcde02f47ff0cbed96d4ad28547f528db758d13ad65",
+   "bytes": 6525,
+   "changed_from_pinned_revision": true,
+   "legacy_identical": true
+  },
+  {
+   "path": "debt_service.json",
+   "owner": "build_debt_service.py",
+   "generated": true,
+   "required": true,
+   "sha256": "83c8a2b00ed59f02d91c60dc9f4e500cd492ca73c1493ae70c4a1bff11919bca",
+   "bytes": 3825,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "housing.json",
+   "owner": "build_housing.py",
+   "generated": true,
+   "required": true,
+   "sha256": "9c0c316e75b7107f438aa55be03983647b3108d03d3c535954d713acc437cda5",
+   "bytes": 39447,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "relief.json",
+   "owner": "build_relief.py",
+   "generated": true,
+   "required": true,
+   "sha256": "cbc76e93be5fbb48cc0a644f974f368ab116393f84bdfcc4baca6c81ffa42743",
+   "bytes": 12983,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "leg_g.json",
+   "owner": "build_leg_g.py",
+   "generated": true,
+   "required": true,
+   "sha256": "b0fe3c0ba7b4099e8121654ae63d20870fc463fac0db935e2e298a2c0679257b",
+   "bytes": 3081,
+   "changed_from_pinned_revision": true,
+   "legacy_identical": true
+  },
+  {
+   "path": "flow_panel.json",
+   "owner": "build_flow_panel.py",
+   "generated": true,
+   "required": true,
+   "sha256": "159d670dba3ef9ec18c55904a687102374f061f43246d383629aa8e8b035934f",
+   "bytes": 4894,
+   "changed_from_pinned_revision": true,
+   "legacy_identical": true
+  },
+  {
+   "path": "data.json",
+   "owner": "step_export_data.py",
+   "generated": true,
+   "required": true,
+   "sha256": "7795569004c4bc2e3a01e4ed30aa98dbf52b71251f76dbb369699f8dffe1e192",
+   "bytes": 2564258,
+   "changed_from_pinned_revision": true,
+   "legacy_identical": true
+  },
+  {
+   "path": "history.json",
+   "owner": "step_export_data.py",
+   "generated": true,
+   "required": true,
+   "sha256": "940e439ddf12473c717200ef9be86bd5ea3b1b85d08f8fc7f1fa9c74eef474fe",
+   "bytes": 289166,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "Internal Telemetry.html",
+   "owner": "step_promote_page.py",
+   "generated": true,
+   "required": true,
+   "sha256": "3899a31fea94554ad98282bfea64b62794a3930058aa2d392402151507f8c20c",
+   "bytes": 399543,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "preview.html",
+   "owner": "hand",
+   "generated": false,
+   "required": true,
+   "sha256": "e0b3569b2c58a370a3aa03b6c2a0f72f4300067e23fb105b7eb6980aa31fbae8",
+   "bytes": 399832,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "record.json",
+   "owner": "step_export_record.py",
+   "generated": true,
+   "required": true,
+   "sha256": "08497d0f284f58923c8dc883df8ca25a9ce912bac66e97fe98c01624dddc7c96",
+   "bytes": 26094,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "eligibility_exclusions.json",
+   "owner": "hand",
+   "generated": false,
+   "required": true,
+   "sha256": "8989628625d69e290393e2d727b152fdf8ef1b4365dd114570eee09c9c711c98",
+   "bytes": 1197,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": true
+  },
+  {
+   "path": "reconcile_predictions.py",
+   "owner": "hand",
+   "generated": false,
+   "required": true,
+   "sha256": "52d90f7d8f06e7bf35ebc8980122ff05669a91bbc98196cd989b058915588106",
+   "bytes": 4839,
+   "changed_from_pinned_revision": false,
+   "legacy_identical": false
+  }
+ ],
+ "declared_count": 15,
+ "generated_count": 12,
+ "missing_required": [],
+ "unexpected": [],
+ "ownership_violations": [],
+ "gates": [
+  {
+   "gate": "reconcile_predictions.py --check",
+   "rc": 0,
+   "output": "reconcile --check: 0 divergence(s)"
+  },
+  {
+   "gate": "verify_prod.js --mode=prepush",
+   "rc": 0,
+   "summary": "prepush: 231 pass, 3 warn, 0 FAIL",
+   "assertions_total": 234,
+   "pass": 231,
+   "warn": 3,
+   "fail": 0
+  }
+ ],
+ "assertions": [
+  {
+   "status": "PASS",
+   "name": "schema.complete",
+   "detail": "all 191 predictions carry the card schema"
+  },
+  {
+   "status": "PASS",
+   "name": "schema.resolution_dates",
+   "detail": "every scored outcome is dated"
+  },
+  {
+   "status": "PASS",
+   "name": "schema.grace_lock",
+   "detail": "grace-lock claims are all dated"
+  },
+  {
+   "status": "PASS",
+   "name": "record.source",
+   "detail": "prediction source bound to replay copy /tmp/cass-2d-sandbox-a/bundle/space/prediction/"
+  },
+  {
+   "status": "PASS",
+   "name": "record.authorization",
+   "detail": "eligibility authorized: ELIG-AUTH-2026-12-31-01, policy v1.0, effective 2026-12-31, 5 exclusions, authorization record 92137ac53b73"
+  },
+  {
+   "status": "PASS",
+   "name": "record.eligibility",
+   "detail": "eligibility list pinned: 5 exclusions, digest eab4da9ce7f5"
+  },
+  {
+   "status": "PASS",
+   "name": "record.reconcile",
+   "detail": "185 predictions reconcile to 185 eligible /space cards \u2014 0 missing, 0 unexpected, 0 duplicate, 0 altered"
+  },
+  {
+   "status": "PASS",
+   "name": "dict.entries",
+   "detail": "all 51 dictionary entries are three-string rows, no holes"
+  },
+  {
+   "status": "PASS",
+   "name": "deploy.no-staging-furniture",
+   "detail": "promoted page carries no staging furniture"
+  },
+  {
+   "status": "PASS",
+   "name": "promote.prose",
+   "detail": "promoted page does not deny its own promotion"
+  },
+  {
+   "status": "WARN",
+   "name": "source.committed",
+   "detail": "git unavailable \u2014 could not check source/output parity"
+  },
+  {
+   "status": "PASS",
+   "name": "data.generated",
+   "detail": "data.json stamped 2026-12-31"
+  },
+  {
+   "status": "PASS",
+   "name": "data.ledger_fresh",
+   "detail": "newest ledger entry 2026-12-31"
+  },
+  {
+   "status": "PASS",
+   "name": "flow_panel.fresh",
+   "detail": "flow panel generated 2026-12-31, same as export"
+  },
+  {
+   "status": "PASS",
+   "name": "flow_panel.reconcile",
+   "detail": "32 events in the series = 32 unique dated"
+  },
+  {
+   "status": "PASS",
+   "name": "flow_panel.dedupe",
+   "detail": "35 objects \u2212 2 merged \u2212 1 undated = 32"
+  },
+  {
+   "status": "PASS",
+   "name": "flow_panel.review",
+   "detail": "2 same-date pair(s) with differing event_type listed for review, not merged"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.summary",
+   "detail": "section header is not filled from the newest card headline"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.cue",
+   "detail": "section cue reads DAILY READ, not a story"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.nostamp",
+   "detail": "no filing stamp leaks into the section header"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.headerline",
+   "detail": "header prints edition date, card count and sort order in that order"
+  },
+  {
+   "status": "PASS",
+   "name": "macro.leg_g.split",
+   "detail": "14 withdrawals + 2 grants = 16 events"
+  },
+  {
+   "status": "PASS",
+   "name": "macro.leg_g.series",
+   "detail": "series sums to 14 withdrawals / 2 grants = totals"
+  },
+  {
+   "status": "PASS",
+   "name": "macro.leg_g.rate",
+   "detail": "3.6/month = 14 withdrawals over 119d (30.44-day month)"
+  },
+  {
+   "status": "PASS",
+   "name": "macro.leg_g.rate_def",
+   "detail": "box rate is the withdrawal series, not the event count"
+  },
+  {
+   "status": "PASS",
+   "name": "macro.leg_g.present",
+   "detail": "fourth macro panel present, carrying a jump to its own series"
+  },
+  {
+   "status": "PASS",
+   "name": "macro.leg_g.anchor",
+   "detail": "jump target #sec-2-4-g exists in the page"
+  },
+  {
+   "status": "PASS",
+   "name": "anchors.provenance",
+   "detail": "all 16 anchors carry a value, a justification and a 0-5 bound"
+  },
+  {
+   "status": "WARN",
+   "name": "anchors.gap:T",
+   "detail": "computed 40 vs hand-set 82 \u2014 gap -42 DECLARED in anchor_exceptions.json (2026-11-09): known-unsupported, not endorsed"
+  },
+  {
+   "status": "PASS",
+   "name": "anchors.gap",
+   "detail": "gap within tolerance \u2014 M +4, E +1, T -42 (G excluded: identity, not agreement)"
+  },
+  {
+   "status": "PASS",
+   "name": "anchors.g_identity",
+   "detail": "Governance gap labelled as identity, not validation"
+  },
+  {
+   "status": "PASS",
+   "name": "anchors.gap_label",
+   "detail": "gap column labelled legacy-vs-computed, retires at cutover"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.ledger",
+   "detail": "panel counts 61 events = ledger rows"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.frequency",
+   "detail": "7 year counts match the ledger"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.composition:2025",
+   "detail": "6 bands sum to 13"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.composition:2026",
+   "detail": "5 bands sum to 20"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.legibility",
+   "detail": "2 deliberate attack(s), panel agrees"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.floor_caveat",
+   "detail": "legibility payload carries the floor framing"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.dwell",
+   "detail": "dwell-window caveat present in the payload"
+  },
+  {
+   "status": "WARN",
+   "name": "obs.fresh",
+   "detail": "latest observation 2026-11-13 \u2014 48d. Panel prints STALE; advisory only (2026 median gap 12d)."
+  },
+  {
+   "status": "PASS",
+   "name": "obs.duration_precision",
+   "detail": "2 open duration(s), calendar months + days: 8 mo 26 d / 8 mo 25 d"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.breadth",
+   "detail": "Nov 2026 window: 2 event(s), panel agrees"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.independent",
+   "detail": "no leg reads the substrate panel \u2014 independent tracker holds"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.leg_count",
+   "detail": "model still carries 4 legs"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.channels",
+   "detail": "3 numerator channels"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.channels_series",
+   "detail": "every channel's point count equals its series length"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.series",
+   "detail": "series present: Law 18, Academe 45, Professional 45"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.trend",
+   "detail": "log-linear fits, peaks and latest residuals reproduce from all 3 series"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.noclaim",
+   "detail": "leg status reads unpopulated, as specified"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.noband",
+   "detail": "no channel carries a band, ratio, score or stage field"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.missing",
+   "detail": "3 missing terms named, 3 marked unbuilt"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.missing_prose",
+   "detail": "every missing term states what it needs and why it matters"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.independent",
+   "detail": "no leg reads the leg 2 numerator panel"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-class-tokens:CASS",
+   "detail": "Dashboard Mockup.html        no internal class tokens in prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-raw-markdown:CASS",
+   "detail": "Dashboard Mockup.html        no unrenderable markdown"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-literal-escapes:CASS",
+   "detail": "Dashboard Mockup.html     no literal unicode escapes in rendered prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.panel-direction:CASS",
+   "detail": "Dashboard Mockup.html        direction words match document order"
+  },
+  {
+   "status": "PASS",
+   "name": "render.containers-filled:CASS",
+   "detail": "Dashboard Mockup.html     0 live container(s) filled"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:CASS",
+   "detail": "Dashboard Mockup.html             panel notes render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "render.fallback-visible:CASS",
+   "detail": "Dashboard Mockup.html      no fallback banners showing"
+  },
+  {
+   "status": "PASS",
+   "name": "docs.hover_terms:CASS",
+   "detail": "Restructure Preview.html          9 term(s) resolve to 7 generated definitions"
+  },
+  {
+   "status": "PASS",
+   "name": "docs.hover_terms_def:CASS",
+   "detail": "Restructure Preview.html      every term carries its definition"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-class-tokens:CASS",
+   "detail": "Restructure Preview.html     no internal class tokens in prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-raw-markdown:CASS",
+   "detail": "Restructure Preview.html     no unrenderable markdown"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-literal-escapes:CASS",
+   "detail": "Restructure Preview.html  no literal unicode escapes in rendered prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.panel-direction:CASS",
+   "detail": "Restructure Preview.html     direction words match document order"
+  },
+  {
+   "status": "PASS",
+   "name": "render.containers-filled:CASS",
+   "detail": "Restructure Preview.html  2 live container(s) filled"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:CASS",
+   "detail": "Restructure Preview.html          panel notes render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "render.fallback-visible:CASS",
+   "detail": "Restructure Preview.html   no fallback banners showing"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-class-tokens:Flank",
+   "detail": "Panel Mock.html             no internal class tokens in prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-raw-markdown:Flank",
+   "detail": "Panel Mock.html             no unrenderable markdown"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-literal-escapes:Flank",
+   "detail": "Panel Mock.html          no literal unicode escapes in rendered prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.panel-direction:Flank",
+   "detail": "Panel Mock.html             direction words match document order"
+  },
+  {
+   "status": "PASS",
+   "name": "render.containers-filled:Flank",
+   "detail": "Panel Mock.html          0 live container(s) filled"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:Flank",
+   "detail": "Panel Mock.html                  panel notes render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "render.fallback-visible:Flank",
+   "detail": "Panel Mock.html           no fallback banners showing"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:Internal",
+   "detail": "Telemetry.html                19 panel note(s) render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.groups:Internal",
+   "detail": "Telemetry.html                   group counts sum to 526 = 526 entries"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.dated",
+   "detail": "28 rendered row(s), all dated"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.lead:Internal",
+   "detail": "Telemetry.html                     526 entries \u00b7 newest 2026-12-31 10:10 ET"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.deduped",
+   "detail": "526 entries, all unique"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.fresh",
+   "detail": "newest entry 2026-12-31"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.floor_render:Internal",
+   "detail": "Telemetry.html                legibility panel renders the floor framing"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.dwell_render:Internal",
+   "detail": "Telemetry.html                dwell caveat renders in the panel body"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.breadth_render:Internal",
+   "detail": "Telemetry.html              breadth banner renders"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.events_render:Internal",
+   "detail": "Telemetry.html               both counted events named in the panel: place, date, what happened, still down"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.no_buildprose:Internal",
+   "detail": "Telemetry.html               no build-side prose in the rendered panel"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.nodial:Internal",
+   "detail": "Telemetry.html                      no dial element in the substrate section, only the printed refusal"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.stale_render:Internal",
+   "detail": "Telemetry.html                stale state printed as required"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.values:Internal",
+   "detail": "Telemetry.html                      headline readings 20 / 5h 26m / 3.3%"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.render:Internal",
+   "detail": "Telemetry.html                     3 channel cards rendered"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.noclaim_render:Internal",
+   "detail": "Telemetry.html             the panel prints its own unpopulated status"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.missing_render:Internal",
+   "detail": "Telemetry.html             3 missing terms rendered"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.table_render:Internal",
+   "detail": "Telemetry.html               3 channel rows"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.nodial:Internal",
+   "detail": "Telemetry.html                     no dial element in the leg 2 section"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.live:Internal",
+   "detail": "Telemetry.html                  8 cards = 8 in data.json"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.edition:Internal",
+   "detail": "Telemetry.html               edition stamp 2026-12-31"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.fresh",
+   "detail": "edition is current (2026-12-31)"
+  },
+  {
+   "status": "PASS",
+   "name": "gauges.live:Internal",
+   "detail": "Telemetry.html                     12 scored row(s) for 8 exported institutions"
+  },
+  {
+   "status": "PASS",
+   "name": "stock.mean:Internal",
+   "detail": "Telemetry.html                      mean 82"
+  },
+  {
+   "status": "PASS",
+   "name": "gauges.fresh",
+   "detail": "review dated 2026-12-26"
+  },
+  {
+   "status": "PASS",
+   "name": "register.piles:Internal",
+   "detail": "Telemetry.html                  3 pile row(s) rendered"
+  },
+  {
+   "status": "PASS",
+   "name": "register.count:Internal",
+   "detail": "Telemetry.html                  legend states 184 cards"
+  },
+  {
+   "status": "PASS",
+   "name": "data.predictions_unique",
+   "detail": "184 predictions, all unique"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.present:Internal",
+   "detail": "Telemetry.html                   watch panel rendered with KPI strip and table"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.rows:Internal",
+   "detail": "Telemetry.html                      68 condition row(s) = 68 open in the export"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.count:Internal",
+   "detail": "Telemetry.html                     strip 68 active = 68 rows"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.dated",
+   "detail": "all 68 open conditions carry an expiry"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.next:Internal",
+   "detail": "Telemetry.html                      nearest expiry 2026-12-31 printed on the strip"
+  },
+  {
+   "status": "PASS",
+   "name": "record.rows:Internal",
+   "detail": "Telemetry.html                     28 adjudicated rows = 28 resolved cards in the export"
+  },
+  {
+   "status": "PASS",
+   "name": "record.mech",
+   "detail": "all 28 rows carry a mechanism state"
+  },
+  {
+   "status": "PASS",
+   "name": "record.strip:Internal",
+   "detail": "Telemetry.html                    strip shows 11 right / 17 wrong"
+  },
+  {
+   "status": "PASS",
+   "name": "record.unique",
+   "detail": "28 rows, all distinct"
+  },
+  {
+   "status": "PASS",
+   "name": "record.close:Internal",
+   "detail": "Telemetry.html                    17 misses = 1 contradicted + 15 expired + 1 unmeasured"
+  },
+  {
+   "status": "PASS",
+   "name": "record.close_consistent",
+   "detail": "every verdict label matches its close field"
+  },
+  {
+   "status": "PASS",
+   "name": "record.expiry_not_promoted",
+   "detail": "no expiry is scored as a hit"
+  },
+  {
+   "status": "PASS",
+   "name": "flow.m.bars:Internal",
+   "detail": "Telemetry.html                     30 weekly bars in the M sparkline"
+  },
+  {
+   "status": "PASS",
+   "name": "flow.gauges:Internal",
+   "detail": "Telemetry.html                     M 96.6 \u00b7 E 5.6 \u00b7 G 3.6"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.service:Internal",
+   "detail": "Telemetry.html                    panel 4.11% = debt_service.json (FY2026)"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.series:Internal",
+   "detail": "Telemetry.html                     80 annual bars = 80 in the export"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.read:Internal",
+   "detail": "Telemetry.html                       sparkline read line carries a dated fiscal year and a share of GDP"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.nodial:Internal",
+   "detail": "Telemetry.html                     panel states it carries no dial and feeds no leg"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.rank",
+   "detail": "rank 80 of 80 recomputed from the series"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.noleg",
+   "detail": "no forecast card reads the debt-service series"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.service:Internal",
+   "detail": "Telemetry.html                 panel 29.1% / 32.8% = housing.json"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.series:Internal",
+   "detail": "Telemetry.html                  42 owner bars / 14 renter bars, both equal to the export"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.read:Internal",
+   "detail": "Telemetry.html                    both read lines carry a dated year and a percentage"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.nodial:Internal",
+   "detail": "Telemetry.html                  panel states it carries no dial and moves no leg"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.split",
+   "detail": "no composite is exported across the two tenures"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.noleg",
+   "detail": "no forecast card reads the housing series"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.service:Internal",
+   "detail": "Telemetry.html                  13 matrix rows = relief.json"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.vector:Internal",
+   "detail": "Telemetry.html                   all 13 rows carry the five parameters"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.nocomposite",
+   "detail": "no pooled score is exported \u2014 the matrix stays text"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.unclaimed:Internal",
+   "detail": "Telemetry.html                2 unclaimed pressure(s) printed in the matrix"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.noleg",
+   "detail": "no forecast card reads the relief matrix"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.nodial:Internal",
+   "detail": "Telemetry.html                   panel states it carries no dial and moves no leg"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.monitors:Internal",
+   "detail": "Telemetry.html                 6 monitor cards = 6 exported"
+  },
+  {
+   "status": "PASS",
+   "name": "docs.changelog:Internal",
+   "detail": "Telemetry.html                  footer v5.8.1 has a change-log entry"
+  },
+  {
+   "status": "PASS",
+   "name": "docs.changelog_fresh",
+   "detail": "newest change-log entry 2026-12-28"
+  },
+  {
+   "status": "PASS",
+   "name": "docs.logcount",
+   "detail": "change-log count reads 48 from the table"
+  },
+  {
+   "status": "PASS",
+   "name": "nav.integrity",
+   "detail": "7 tabs, every pane reached, headed and non-empty"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-class-tokens:Target",
+   "detail": "Panel Mock.html            no internal class tokens in prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-raw-markdown:Target",
+   "detail": "Panel Mock.html            no unrenderable markdown"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-literal-escapes:Target",
+   "detail": "Panel Mock.html         no literal unicode escapes in rendered prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.panel-direction:Target",
+   "detail": "Panel Mock.html            direction words match document order"
+  },
+  {
+   "status": "PASS",
+   "name": "render.containers-filled:Target",
+   "detail": "Panel Mock.html         0 live container(s) filled"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:Target",
+   "detail": "Panel Mock.html                 panel notes render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "render.fallback-visible:Target",
+   "detail": "Panel Mock.html          no fallback banners showing"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-class-tokens:archive.html",
+   "detail": "no internal class tokens in prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-raw-markdown:archive.html",
+   "detail": "no unrenderable markdown"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-literal-escapes:archive.html",
+   "detail": "no literal unicode escapes in rendered prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.panel-direction:archive.html",
+   "detail": "direction words match document order"
+  },
+  {
+   "status": "PASS",
+   "name": "render.containers-filled:archive.html",
+   "detail": "0 live container(s) filled"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:archive.html",
+   "detail": "panel notes render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "render.fallback-visible:archive.html",
+   "detail": "no fallback banners showing"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-class-tokens:command.html",
+   "detail": "no internal class tokens in prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-raw-markdown:command.html",
+   "detail": "no unrenderable markdown"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-literal-escapes:command.html",
+   "detail": "no literal unicode escapes in rendered prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.panel-direction:command.html",
+   "detail": "direction words match document order"
+  },
+  {
+   "status": "PASS",
+   "name": "render.containers-filled:command.html",
+   "detail": "0 live container(s) filled"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:command.html",
+   "detail": "panel notes render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "render.fallback-visible:command.html",
+   "detail": "no fallback banners showing"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-class-tokens:index.html",
+   "detail": "no internal class tokens in prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-raw-markdown:index.html",
+   "detail": "no unrenderable markdown"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.no-literal-escapes:index.html",
+   "detail": "no literal unicode escapes in rendered prose"
+  },
+  {
+   "status": "PASS",
+   "name": "prose.panel-direction:index.html",
+   "detail": "direction words match document order"
+  },
+  {
+   "status": "PASS",
+   "name": "render.containers-filled:index.html",
+   "detail": "0 live container(s) filled"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:index.html",
+   "detail": "panel notes render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "render.fallback-visible:index.html",
+   "detail": "no fallback banners showing"
+  },
+  {
+   "status": "PASS",
+   "name": "render.note-text:preview.html",
+   "detail": "19 panel note(s) render prose"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.groups:preview.html",
+   "detail": "group counts sum to 526 = 526 entries"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.dated",
+   "detail": "28 rendered row(s), all dated"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.lead:preview.html",
+   "detail": "526 entries \u00b7 newest 2026-12-31 10:10 ET"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.deduped",
+   "detail": "526 entries, all unique"
+  },
+  {
+   "status": "PASS",
+   "name": "ledger.fresh",
+   "detail": "newest entry 2026-12-31"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.floor_render:preview.html",
+   "detail": "legibility panel renders the floor framing"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.dwell_render:preview.html",
+   "detail": "dwell caveat renders in the panel body"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.breadth_render:preview.html",
+   "detail": "breadth banner renders"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.events_render:preview.html",
+   "detail": "both counted events named in the panel: place, date, what happened, still down"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.no_buildprose:preview.html",
+   "detail": "no build-side prose in the rendered panel"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.nodial:preview.html",
+   "detail": "no dial element in the substrate section, only the printed refusal"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.stale_render:preview.html",
+   "detail": "stale state printed as required"
+  },
+  {
+   "status": "PASS",
+   "name": "obs.values:preview.html",
+   "detail": "headline readings 20 / 5h 26m / 3.3%"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.render:preview.html",
+   "detail": "3 channel cards rendered"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.noclaim_render:preview.html",
+   "detail": "the panel prints its own unpopulated status"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.missing_render:preview.html",
+   "detail": "3 missing terms rendered"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.table_render:preview.html",
+   "detail": "3 channel rows"
+  },
+  {
+   "status": "PASS",
+   "name": "leg2.nodial:preview.html",
+   "detail": "no dial element in the leg 2 section"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.live:preview.html",
+   "detail": "8 cards = 8 in data.json"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.edition:preview.html",
+   "detail": "edition stamp 2026-12-31"
+  },
+  {
+   "status": "PASS",
+   "name": "dailyread.fresh",
+   "detail": "edition is current (2026-12-31)"
+  },
+  {
+   "status": "PASS",
+   "name": "gauges.live:preview.html",
+   "detail": "12 scored row(s) for 8 exported institutions"
+  },
+  {
+   "status": "PASS",
+   "name": "stock.mean:preview.html",
+   "detail": "mean 82"
+  },
+  {
+   "status": "PASS",
+   "name": "gauges.fresh",
+   "detail": "review dated 2026-12-26"
+  },
+  {
+   "status": "PASS",
+   "name": "register.piles:preview.html",
+   "detail": "3 pile row(s) rendered"
+  },
+  {
+   "status": "PASS",
+   "name": "register.count:preview.html",
+   "detail": "legend states 184 cards"
+  },
+  {
+   "status": "PASS",
+   "name": "data.predictions_unique",
+   "detail": "184 predictions, all unique"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.present:preview.html",
+   "detail": "watch panel rendered with KPI strip and table"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.rows:preview.html",
+   "detail": "68 condition row(s) = 68 open in the export"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.count:preview.html",
+   "detail": "strip 68 active = 68 rows"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.dated",
+   "detail": "all 68 open conditions carry an expiry"
+  },
+  {
+   "status": "PASS",
+   "name": "watch.next:preview.html",
+   "detail": "nearest expiry 2026-12-31 printed on the strip"
+  },
+  {
+   "status": "PASS",
+   "name": "record.rows:preview.html",
+   "detail": "28 adjudicated rows = 28 resolved cards in the export"
+  },
+  {
+   "status": "PASS",
+   "name": "record.mech",
+   "detail": "all 28 rows carry a mechanism state"
+  },
+  {
+   "status": "PASS",
+   "name": "record.strip:preview.html",
+   "detail": "strip shows 11 right / 17 wrong"
+  },
+  {
+   "status": "PASS",
+   "name": "record.unique",
+   "detail": "28 rows, all distinct"
+  },
+  {
+   "status": "PASS",
+   "name": "record.close:preview.html",
+   "detail": "17 misses = 1 contradicted + 15 expired + 1 unmeasured"
+  },
+  {
+   "status": "PASS",
+   "name": "record.close_consistent",
+   "detail": "every verdict label matches its close field"
+  },
+  {
+   "status": "PASS",
+   "name": "record.expiry_not_promoted",
+   "detail": "no expiry is scored as a hit"
+  },
+  {
+   "status": "PASS",
+   "name": "flow.m.bars:preview.html",
+   "detail": "30 weekly bars in the M sparkline"
+  },
+  {
+   "status": "PASS",
+   "name": "flow.gauges:preview.html",
+   "detail": "M 96.6 \u00b7 E 5.6 \u00b7 G 3.6"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.service:preview.html",
+   "detail": "panel 4.11% = debt_service.json (FY2026)"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.series:preview.html",
+   "detail": "80 annual bars = 80 in the export"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.read:preview.html",
+   "detail": "sparkline read line carries a dated fiscal year and a share of GDP"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.nodial:preview.html",
+   "detail": "panel states it carries no dial and feeds no leg"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.rank",
+   "detail": "rank 80 of 80 recomputed from the series"
+  },
+  {
+   "status": "PASS",
+   "name": "debt.noleg",
+   "detail": "no forecast card reads the debt-service series"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.service:preview.html",
+   "detail": "panel 29.1% / 32.8% = housing.json"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.series:preview.html",
+   "detail": "42 owner bars / 14 renter bars, both equal to the export"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.read:preview.html",
+   "detail": "both read lines carry a dated year and a percentage"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.nodial:preview.html",
+   "detail": "panel states it carries no dial and moves no leg"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.split",
+   "detail": "no composite is exported across the two tenures"
+  },
+  {
+   "status": "PASS",
+   "name": "housing.noleg",
+   "detail": "no forecast card reads the housing series"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.service:preview.html",
+   "detail": "13 matrix rows = relief.json"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.vector:preview.html",
+   "detail": "all 13 rows carry the five parameters"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.nocomposite",
+   "detail": "no pooled score is exported \u2014 the matrix stays text"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.unclaimed:preview.html",
+   "detail": "2 unclaimed pressure(s) printed in the matrix"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.noleg",
+   "detail": "no forecast card reads the relief matrix"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.nodial:preview.html",
+   "detail": "panel states it carries no dial and moves no leg"
+  },
+  {
+   "status": "PASS",
+   "name": "relief.monitors:preview.html",
+   "detail": "6 monitor cards = 6 exported"
+  },
+  {
+   "status": "PASS",
+   "name": "docs.changelog:preview.html",
+   "detail": "footer v5.8.1 has a change-log entry"
+  },
+  {
+   "status": "PASS",
+   "name": "docs.changelog_fresh",
+   "detail": "newest change-log entry 2026-12-28"
+  },
+  {
+   "status": "PASS",
+   "name": "docs.logcount",
+   "detail": "change-log count reads 48 from the table"
+  },
+  {
+   "status": "PASS",
+   "name": "nav.integrity",
+   "detail": "7 tabs, every pane reached, headed and non-empty"
+  }
+ ],
+ "warnings": [
+  {
+   "status": "WARN",
+   "name": "source.committed",
+   "detail": "git unavailable \u2014 could not check source/output parity"
+  },
+  {
+   "status": "WARN",
+   "name": "anchors.gap:T",
+   "detail": "computed 40 vs hand-set 82 \u2014 gap -42 DECLARED in anchor_exceptions.json (2026-11-09): known-unsupported, not endorsed"
+  },
+  {
+   "status": "WARN",
+   "name": "obs.fresh",
+   "detail": "latest observation 2026-11-13 \u2014 48d. Panel prints STALE; advisory only (2026 median gap 12d)."
+  }
+ ],
+ "failures": [],
+ "as_expected": true
+}

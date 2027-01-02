@@ -1,0 +1,114 @@
+{
+ "R01_interrupted_commit_multiprocess": {
+  "marker_seen": true,
+  "child_killed_signal": 9,
+  "partial_state_visible_before_recovery": true,
+  "mid_a": "{\"v\":\"A-new\"}",
+  "mid_b": "{\"v\":0}",
+  "recovered_transactions": [
+   {
+    "tx": "tx-step_a-9506-a74ce7e1",
+    "step": "step_a",
+    "state_at_recovery": "prepared",
+    "rolled_back": [
+     "a.json",
+     "b.json"
+    ],
+    "reason": "writer interrupted before commit completed"
+   }
+  ],
+  "after_recovery_a": "{\"v\":0}",
+  "after_recovery_b": "{\"v\":0}",
+  "rollback_complete": true,
+  "journal_empty_after_recovery": true,
+  "successor_commit_exit_code": 0,
+  "successor_both_committed": true,
+  "as_expected": true
+ },
+ "R03_unauthorized_partial_write": {
+  "unauthorized_exit_code": 11,
+  "unauthorized_owned_output_withheld": true,
+  "unauthorized_target_unchanged": true,
+  "commit_blocked_by_violation": true,
+  "undeclared_exit_code": 12,
+  "undeclared_owned_output_withheld": true,
+  "as_expected": true
+ },
+ "R04_token_loss_unchanged_step": {
+  "raised_token_lost": true,
+  "exit_code": 14,
+  "violations": [
+   {
+    "kind": "token-lost",
+    "step": "noop_step",
+    "superseded_by": null,
+    "superseded_epoch": null
+   }
+  ],
+  "as_expected": true
+ },
+ "R02_missing_verification_evidence": {
+  "outer": {
+   "all_evidence_present": {
+    "exit_code": 0,
+    "expected": 0,
+    "failed_checks": [],
+    "as_expected": true
+   },
+   "gates_missing": {
+    "exit_code": 7,
+    "expected": 7,
+    "failed_checks": [
+     "run_a_gates",
+     "run_a_ok",
+     "run_b_gates",
+     "run_b_ok"
+    ],
+    "as_expected": true
+   },
+   "one_gate_missing": {
+    "exit_code": 7,
+    "expected": 7,
+    "failed_checks": [
+     "run_a_gates",
+     "run_a_ok",
+     "run_b_gates",
+     "run_b_ok"
+    ],
+    "as_expected": true
+   },
+   "gate_summary_missing": {
+    "exit_code": 7,
+    "expected": 7,
+    "failed_checks": [
+     "run_a_gates",
+     "run_a_ok",
+     "run_b_gates",
+     "run_b_ok"
+    ],
+    "as_expected": true
+   }
+  },
+  "run_build": {
+   "silent_gate_exit_code": 7,
+   "silent_gate_evidence": {
+    "required": [
+     "reconcile_predictions.py --check",
+     "verify_prod.js --mode=prepush"
+    ],
+    "present": [
+     "reconcile_predictions.py --check"
+    ],
+    "complete": false
+   },
+   "silent_gate_not_success": true,
+   "with_evidence_exit_code": 0,
+   "with_evidence_complete": true,
+   "stderr_tail": "",
+   "as_expected": true
+  },
+  "as_expected": true
+ },
+ "as_expected": true,
+ "exit_code": 0
+}
