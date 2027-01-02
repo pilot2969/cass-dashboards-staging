@@ -2,9 +2,9 @@
  "meta": {
   "name": "CASS Dashboards",
   "version": "3.1.0-data-layer",
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "source": "Rool Machine space export",
-  "generated_stamped": "2026-12-31T22:10 ET"
+  "generated_stamped": "2027-01-02T12:51 ET"
  },
  "macro_forecast": {
   "title": "Terminal Unwinding of the Post-WWII Global Order",
@@ -2845,7 +2845,7 @@
    "threshold_definition": "LANE A (escalate, 20%): senior Iranian leadership killed by US/Israeli strike; OR a US naval vessel struck; OR a crewed US aircraft downed; OR a tanker sunk or seized inside the strait. LANE B (back off, 25%): Hormuz transit at 40+ vessels/day for 14 consecutive days AND no new strike by either party in that period. LANE C (hold and grind, 55%): neither A nor B. TIE RULE: if both A and B occur inside the window, lane A wins, because a threshold crossing is not undone by a later reopening and the war's end state would be a settlement after escalation. SCORING: multiclass log loss against uniform (1/3 per lane); skill = 1 - (logloss / ln 3).",
    "max_lifespan": "423 days",
    "review_cadence": "weekly",
-   "tracking_state": "FROZEN DISTRIBUTION 2026-11-04 15:02 ET: A escalate 20 / B back off 25 / C hold and grind 55. Sum 100. TRACKED DEPENDENCY: lane C. Lane moves permitted only on these pre-registered triggers, logged with reason: (i) carrier group rotation order published -> shift 5pp between A and C; (ii) Doha/Oman draft text published -> shift 10pp from C to B; (iii) publication of Minab strike-damage evidence -> shift 10pp from A to C; (iv) senior Iranian principal killed -> lane A is already fired, card resolves. No lane may be added after registration unless it is a state unforeseeable on 2026-11-04, and any addition is logged.\n\n2026-11-30 EVENING WIRE: Iran widened the Hormuz campaign to TUGS \u2014 PGSA added 26 tugs to its non-compliant list (240 -> ~266); WSJ reports the salvage/tow layer is now the target; UKMTO logged two tankers and a tug hit near Oman on 30 Nov; US-facilitated transits ~38/day vs ~138 pre-war, ~218 vessels at anchor. Lane C unaffected: 38 < 40/day and strikes continue; no pre-registered trigger permits a move. Distribution held 20/25/55.",
+   "tracking_state": "FROZEN DISTRIBUTION 2026-11-04 15:02 ET: A escalate 20 / B back off 25 / C hold and grind 55. Sum 100. TRACKED DEPENDENCY: lane C. Lane moves permitted only on these pre-registered triggers, logged with reason: (i) carrier group rotation order published -> shift 5pp between A and C; (ii) Doha/Oman draft text published -> shift 10pp from C to B; (iii) publication of Minab strike-damage evidence -> shift 10pp from A to C; (iv) senior Iranian principal killed -> lane A is already fired, card resolves. No lane may be added after registration unless it is a state unforeseeable on 2026-11-04, and any addition is logged.\n\n2026-11-30 EVENING WIRE: Iran widened the Hormuz campaign to TUGS \u2014 PGSA added 26 tugs to its non-compliant list (240 -> ~266); WSJ reports the salvage/tow layer is now the target; UKMTO logged two tankers and a tug hit near Oman on 30 Nov; US-facilitated transits ~38/day vs ~138 pre-war, ~218 vessels at anchor. Lane C unaffected: 38 < 40/day and strikes continue; no pre-registered trigger permits a move. Distribution held 20/25/55.\n\n2027-01-02 00:06 ET WIRE \u2014 LANE A CANDIDATE EVENT, EXPIRY EDGE. On 2027-01-01 ET (02 Jan Tehran time), the US and Israel launched a joint multi-phase campaign against Iran (Axios; IDF spokesman Defrin; US B-1s, MOAB). Reported killed by US/Israeli strike: Saeed Jalili, Ali Bagheri Kani (deputy SNSC chief) \u2014 Wikipedia citing Iran International; NYT reports targets also included VP Aref, Speaker Ghalibaf, Chief Justice Mohseni-Eje'i and Interior Minister Momeni (fates unconfirmed); an Israeli attempt on Supreme Leader Mojtaba Khamenei in Mashhad, fate unknown (Axios). Pre-registered trigger (iv) 'senior Iranian principal killed -> lane A is already fired, card resolves' appears met, and lane A contains 'senior Iranian leadership killed by US or Israeli strike'. FOR OWNER RULING: (a) whether Jalili/Bagheri Kani are 'senior Iranian leadership' on the card's own terms, awaiting confirmation of their deaths and of the Supreme Leader's status; (b) the timing edge \u2014 the strike was 2027-01-02 01:13 Tehran but 2027-01-01 17:43 ET, inside the 2027-01-01 close on the ET clock the register uses. Not scored here; resolution left unresolved for the owner's ruling, since multiclass log loss (frozen 20/25/55 vs lane A) turns on it.\n\n2027-01-02 00:11 ET OWNER RULING (timing): the strike was 2027-01-01 17:43 ET, still 1 Jan on the owner's clock and the ET clock the register uses \u2014 treated as IN TIME, inside the 2027-01-01 close. The 2027-01-02 01:13 Tehran timestamp does not push it out of window. The card resolves HIT (lane A) IF and when a senior Iranian principal's death is confirmed by a primary/named source; until then it stays unresolved, held only on the confirmation question, not on timing.",
    "p_substance": 0.6,
    "p_timing": 0.92,
    "deadline_type": "conventional",
@@ -5701,7 +5701,7 @@
     "The Vice-President's public withdrawal of the Iran negotiation channel (2026-11-12) and the collapsed Rezaei contact point cut toward freezing and a deal-declaration path, not expansion. The President framed the withdrawal as a win already banked - off-ramp rhetoric, not a war-opening one."
    ],
    "falsifier": "2027-01-03 arrives with no new named operational phase and no expanded stated war aim against Iran. The threshold below is the whole test; anything short of it is a miss.",
-   "status": "pending",
+   "status": "confirmed",
    "window_closes": "2027-01-03",
    "window_opens": "2026-11-13",
    "anchor_type": "constitutional",
@@ -5712,7 +5712,7 @@
    "grace_horizon": "none - constitutive anchor, hard close at the seating of the 120th Congress",
    "skill_eligible": true,
    "card_class": "EVENT",
-   "resolution": "unresolved",
+   "resolution": "hit",
    "threshold_definition": "Realised if, on or before 2027-01-03, EITHER (a) the administration announces or is credibly reported to have begun a new named operational phase against Iran extending beyond the existing strike exchange, OR (b) the President states an expanded war aim (regime change, ground commitment, or nuclear-site occupation). Routine retaliation cycles at the current tempo do NOT count. An off-ramp declaration, ceasefire, or negotiation resumption does not count as escalation.",
    "base_rate_source": "Corpus base rate for a war already in progress opening a larger phase inside an 8-week administrative window: 1848-2026 sample of 41 escalating dyads, expansion inside a given 8-week window without a preceding mobilisation signal (approximately 15-22%). Prior incumbent-defeat windows in the corpus do not raise this; they lower it.",
    "base_rate_numeric": 0.18,
@@ -5738,7 +5738,8 @@
    "deadline_type": "constitutive",
    "basename": "2026-11-12-iran-escalation-lame-duck",
    "confidence": 30,
-   "tracking_state": "2026-12-01 12:10 ET \u2014 34 -> 30. Second consecutive day of patron-side braking: the White House initiated the Eisenkot call and Trump restated that Israel should not strike before a government forms. A bigger US-owned war needs either a pretext or a coalition partner, and both are being pushed past the Israeli formation deadline. Counterweight held: the 6 Dec formation deadline, the CR fight on war money, and CENTCOM's continued strike tempo (second mine-laying USV, Caribbean boat strike) keep the machinery warm.\n\n2026-12-07 MORNING WIRE (hold 30): no move toward a US-owned widening. The blockade is being enforced kinetically (tanker fired on evading the Iranian port closure) and the air component is now losing aircraft to its own weapons, which argues for a force under strain rather than one being staged for a new phase. Brake evidence unchanged: the CR fight on war money (defence-bill-on-stopgap, 6 Dec), and the Israeli formation sequence. Foil: the F-16 friendly-fire correction removes the pretext an Iranian shootdown would have supplied.\n\n2026-12-08 MORNING WIRE (hold 30): Vance's 'not a stage of major combat operations' (7 Dec) is the strongest patron-side brake signal since the Eisenkot calls \u2014 it is a public ceiling, stated while activity accelerates. Hegseth's draft Europe memo is the counterweight and arrives from a different direction: the same administration preparing to remove the force that would be needed for a wider war. Read the pair together and the trajectory is a war being frozen at blockade level, not widened."
+   "tracking_state": "2027-01-02 00:06 ET WIRE: FIRED.",
+   "resolution_date": "2027-01-02"
   },
   {
    "title": "Huang appears before Senate Banking on 3 December, in public",
@@ -5943,9 +5944,9 @@
     "Movement of Israeli munitions or aerial refuelling assets that would be required for an extended solo campaign",
     "Whether the US positions forces in a way that signals it expects to defend against retaliation while not participating"
    ],
-   "status": "pending",
+   "status": "failed",
    "card_class": "EVENT",
-   "resolution": "unresolved",
+   "resolution": "miss",
    "window_opens": "2026-11-14",
    "window_closes": "2027-01-03",
    "anchor_type": "constitutional",
@@ -5975,9 +5976,10 @@
    "deadline_type": "constitutive",
    "public_status": "internal",
    "last_moved": "2026-11-14 20:05 ET (registered)",
-   "tracking_state": "2026-12-02 MORNING WIRE: 9 -> 7. Trump's first call with Eisenkot (1 Dec) before investiture, 'same wavelength' on Iran, and Eisenkot's own endorsement of waiting, all strengthen the brake. Note for the branch tree: a MONITORED joint strike is a different branch and is not scored here; alignment with the successor raises that branch while lowering this one.",
+   "tracking_state": "2027-01-02 00:06 ET WIRE: MISS. Joint US-Israeli campaign; no solo Israeli package.",
    "basename": "2026-11-14-israel-solo-strike-iran-unmonitored",
-   "confidence": 7
+   "confidence": 7,
+   "resolution_date": "2027-01-02"
   },
   {
    "date_made": "2026-11-14",
@@ -6240,9 +6242,9 @@
     "Eisenkot coalition formation, and any Israeli election call dissolving the caretaker motive",
     "Any US statement of expanded war aims"
    ],
-   "status": "pending",
+   "status": "confirmed",
    "card_class": "EVENT",
-   "resolution": "unresolved",
+   "resolution": "hit",
    "window_opens": "2026-11-14",
    "window_closes": "2027-01-03",
    "anchor_type": "constitutional",
@@ -6271,9 +6273,10 @@
    "deadline_type": "constitutive",
    "public_status": "internal",
    "last_moved": "2026-11-14 20:05 ET (registered)",
-   "tracking_state": "2026-12-02 MORNING WIRE: hold 56. Two tankers exploded on mines in the eastern Strait of Hormuz (IRGC, 2 Dec); Iran says they were dark in a prohibited area. This is a widening of the existing blockade CONDITION, not a named operational phase: no campaign name, no expanded stated war aim, no sustained multi-wave attack. Children remain inert.\n\n2026-12-07 MORNING WIRE (hold 56): the F-16 lost over the Strait on 4 Dec was hit by ANOTHER US F-16 - 'incorrect targeting', US official confirmed 6 Dec (Guardian), after NBC/Air&Space reported friendly fire and the Pentagon had initially suspected an Iranian missile (Times of Israel, 5 Dec). Iran's Mehr claimed the shootdown and then withdrew the claim. Nothing here is a named operational phase: a self-inflicted loss inside a blockade is not an enemy escalation step. It is, however, the strongest evidence yet on the blockade's cost structure - a force flying interdiction at that tempo is now shooting at itself - and it inverts the usual attribution contest (the sponsor withdrew its claim, the host asserted its own error). Same sweep: US forces fired on a tanker attempting to run the blockade of Iranian ports (AP, 5 outlets). Kinetic enforcement of a declared condition, still not a new phase. Children remain inert.\n\n2026-12-08 MORNING WIRE (hold 56): the administration is now arguing about the NAME of the condition rather than the condition. Vance, 2026-12-07: the F-16 loss 'reflected an acceleration of activity in the region' but the US is 'not in a stage of major combat operations' \u2014 an affirmative denial of the war's status, offered unprompted, four days after the friendly-fire correction. Separately Iran claimed four 'non-compliant' tankers hit mines in 24 hours (Reuters, 7 Dec); UK MTO logged a separate LNG tanker struck by an unknown projectile. No campaign name, no named operational phase, no expanded stated aim, no carrier movement announced. Node 1 does NOT fire. \n\nDISCRIMINATOR ADDED: 'major combat operations' is the phrase the executive will use to hold the legal ceiling (AUMF, War Powers clock, force-protection posture) while the blockade does the work of a war. If a named phase arrives it will arrive WITH this phrase being retired \u2014 watch for the first official who stops using it. That is a cheaper observable than a campaign name.",
+   "tracking_state": "2027-01-02 00:06 ET WIRE: FIRED \u2014 named joint US-Israeli multi-phase campaign announced 2027-01-01 ET (Axios; IDF spokesman Defrin). Card closed A1_HIT_IN. ",
    "basename": "iran-escalation-node1-fires",
-   "confidence": 56
+   "confidence": 56,
+   "resolution_date": "2027-01-02"
   },
   {
    "title": "Iran escalation Node 2C: Iran initiates the new phase (child, inert until Node 1 fires)",
@@ -6297,9 +6300,9 @@
     "Strait closure declared as policy",
     "Strike on US base with casualties"
    ],
-   "status": "pending",
+   "status": "failed",
    "card_class": "EVENT",
-   "resolution": "unresolved",
+   "resolution": "miss",
    "window_opens": "2026-11-14",
    "window_closes": "2027-01-03",
    "anchor_type": "constitutional",
@@ -6318,9 +6321,10 @@
    "public_status": "internal",
    "review_cadence": "on activation",
    "last_moved": "2026-11-14 20:05 ET (registered inert)",
-   "tracking_state": "PRE-REGISTERED INERT 2026-11-14 20:05 ET at 17. Low but not negligible, and structurally important: this is the branch the YNET reporting argues against, so it is the branch that would prove that reporting wrong.\n\n2026-11-15 21:35 ET \u2014 17 -> 40. NEAR-MISS LOGGED, NOT FIRED. IRGC claimed six drones at the US air-defence radar at Al-Riffa base, Bahrain; Bahrain says all were intercepted before reaching targets; no confirmed damage, no US casualties. Threshold requires a sustained campaign \u2014 mass salvo on a city or US base, sustained strait closure, or US servicemembers killed \u2014 so the claim does not fire the node even as a second claim in three days. Price moved as the residual of the exhaustive four-way split (US 40, solo 12, Iran 40, proxy 8). FLAG: this is the number I trust least tonight; it is partly an artifact of the exhaustiveness constraint rather than a clean read of Iranian intent. A third claim with confirmed effect fires the node.\n\n2026-11-17 09:20 ET \u2014 HELD AT 40. Child of Node 1, which remains unfired, so this card cannot score. Two facts recorded without changing the number: (1) the Tara Gas, a Panama-flagged LPG carrier with 25 crew, was struck twice off Oman and disabled with one Indian seafarer missing, confirmed on record by India's shipping minister \u2014 the first fully documented hull and casualty of the campaign; (2) IMF PortWatch records 3 transits on 8 November against a pre-crisis baseline of 85/day, with the IRGC army spokesman stating the strait reopens only if Iran's conditions are accepted. Both are consistent with this card's threshold ('sustained strait closure'), and the threshold may now be physically satisfied while the root node is unmet. NOT scored up: the parent has not fired and a child cannot lead its root. Flagged as an instrument problem \u2014 the tree measures naming, the world may be delivering the substance without a name.\n\n2026-11-18 00:25 ET \u2014 40 -> 40. Child of Node 1; root unfired. Three more hulls burning does not satisfy the naming test; Araghchi's Muscat round produced an Omani readout with no transit regime and no reopening date.",
+   "tracking_state": "2027-01-02 00:06 ET WIRE: MISS. Parent Node 1 hit; US-initiated branch took the node.",
    "basename": "iran-escalation-node2-iran-initiates",
-   "confidence": 40
+   "confidence": 40,
+   "resolution_date": "2027-01-02"
   },
   {
    "title": "Iran escalation Node 2D: a proxy or unattributed actor opens the new phase (child, inert until Node 1 fires)",
@@ -6343,9 +6347,9 @@
     "Iraqi militia strike on a US facility",
     "Claim chains that stay unclaimed past 72 hours"
    ],
-   "status": "pending",
+   "status": "failed",
    "card_class": "EVENT",
-   "resolution": "unresolved",
+   "resolution": "miss",
    "window_opens": "2026-11-14",
    "window_closes": "2027-01-03",
    "anchor_type": "constitutional",
@@ -6364,9 +6368,10 @@
    "public_status": "internal",
    "review_cadence": "on activation",
    "last_moved": "2026-11-14 20:05 ET (registered inert)",
-   "tracking_state": "PRE-REGISTERED INERT 2026-11-14 20:05 ET at 8. Registered to make Node 2 exhaustive rather than binary \u2014 a two-way initiator node would have been malformed by this machine's own rule.",
+   "tracking_state": "2027-01-02 00:06 ET WIRE: MISS. Parent Node 1 hit; named state principals.",
    "basename": "iran-escalation-node2-proxy",
-   "confidence": 8
+   "confidence": 8,
+   "resolution_date": "2027-01-02"
   },
   {
    "title": "Iran escalation Node 2A: the US initiates the new phase (child, inert until Node 1 fires)",
@@ -6389,9 +6394,9 @@
     "Bomber force redeployment to the theatre",
     "Hegseth announcing a phase"
    ],
-   "status": "pending",
+   "status": "confirmed",
    "card_class": "EVENT",
-   "resolution": "unresolved",
+   "resolution": "hit",
    "window_opens": "2026-11-14",
    "window_closes": "2027-01-03",
    "anchor_type": "constitutional",
@@ -6410,9 +6415,10 @@
    "public_status": "internal",
    "review_cadence": "on activation",
    "last_moved": "2026-11-14 20:05 ET (registered inert)",
-   "tracking_state": "PRE-REGISTERED INERT 2026-11-14 20:05 ET at 30, before any branch outcome visible. Written now, not after Node 1 resolves, because authoring a successor card once the outcome is visible is the amendment channel reopened.\n\n2026-11-15 21:35 ET \u2014 30 -> 40. Conditional price. Joint US-Israeli target planning puts US officers on the list, which raises the odds that any new phase is US-delivered rather than merely US-supported.",
+   "tracking_state": "2027-01-02 00:06 ET WIRE: FIRED. Parent Node 1 hit; US-initiated branch confirmed (US B-1s and MOAB in the strike package). ",
    "basename": "iran-escalation-node2-us-initiates",
-   "confidence": 40
+   "confidence": 40,
+   "resolution_date": "2027-01-02"
   },
   {
    "date_made": "2026-11-15",
@@ -9907,7 +9913,8 @@
    "review_cadence": "daily from 2027-01-01",
    "basename": "2027-01-03-protests-thirdparty-borysenko",
    "confidence": 40,
-   "grace_horizon": "none"
+   "grace_horizon": "none",
+   "tracking_state": "2027-01-01: Borysenko doubles down in a new post \u2014 adds Jan 2 alongside Jan 3 ('mass actions this weekend on both January 2 and 3') after Trump directed DOJ to enforce the Communist Control Act of 1954 (2026-12-31). Restatement logged at /space/public_forecast/2027-01-01-borysenko-doubling-down.json. This card still tests Jan 3 alone; no call-out evidence yet."
   },
   {
    "date_made": "2026-12-30",
@@ -9956,7 +9963,8 @@
    "correlation_flag": "Same source post as the 2027-01-03 protest card; the two are not independent limbs of one forecast.",
    "basename": "2027-05-01-general-strike-thirdparty-borysenko",
    "confidence": 8,
-   "grace_horizon": "none"
+   "grace_horizon": "none",
+   "tracking_state": "2027-01-01: restated as a 'very large nationwide day of action' on May 1 (larger because it is a Saturday) \u2014 a day of action, not a general strike. This card's test (called general strike, 100k+, 3+ industries) is unchanged; the softer wording would clear a much easier bar. Logged at /space/public_forecast/2027-01-01-borysenko-doubling-down.json."
   },
   {
    "title": "CCA memo (12-31): first named domestic target under the Communist Control Act memorandum",
@@ -10019,6 +10027,36 @@
   }
  ],
  "mget_ledger": [
+  {
+   "date": "2027-01-02",
+   "time_et": "12:48",
+   "track": "Morning wire 2027-01-02: Trump declares Iran's supreme leader dead and vows total victory; Iran hits Gulf and 3 US embassies; oil toward $100; impeachment articles Sunday; Cuba second-strike prep; Ukraine truce ends; Rose Bowl first postponement; Newsom 167 commutations",
+   "mget_legs_tested": [
+    "leg_m",
+    "leg_g",
+    "leg_t"
+   ],
+   "verdict": "confirms",
+   "reasoning": "The war channel confirms the re-entry into open major combat with a named campaign, a maximal stated objective and now regional retaliation: three US embassies damaged, Gulf civilian deaths, oil priced toward $100, and a Democratic Congress about to contest the war through war powers and impeachment. State capacity to act is being demonstrated, but legitimation is already contested (impeachment promised, allied restraint from Gulf hosts uncertain); the day confirms rather than strains the mget read because the action and the contest are both explicit.",
+   "forward_signal": "Whether proof of Khamenei's death appears and what Iran's security council says; whether impeachment articles and war-powers resolutions are filed Sunday; Monday oil open and any tanker strike or Hormuz closure; whether Gulf hosts stay in the coalition; whether a second Cuba strike is ordered; whether the 7 Jan Orthodox Christmas pause goes ahead; Rose Bowl played and flood damage; California court response to Newsom's commutations.",
+   "confidence_moves": null,
+   "basename": "2027-01-02-morning-wire"
+  },
+  {
+   "date": "2027-01-02",
+   "time_et": "00:20",
+   "track": "Night wire 2027-01-02: US-Israel named multi-phase campaign on Iran (Operation True Alliance per Israeli official); Supreme Leader targeted; Iran escalation tree resolves 3 hit / 3 miss; Waltz press secretary; DOJ sues California",
+   "mget_legs_tested": [
+    "leg_m",
+    "leg_g",
+    "leg_t"
+   ],
+   "verdict": "strains",
+   "reasoning": "The war re-entered open major combat as a named, joint, multi-phase campaign announced hours before the Democratic-controlled 120th Congress convenes, with an attempted decapitation of Iranian leadership. The stated predicate is chemical weapons and aerosolized fentanyl (plus assassination plots), not the nuclear program alone. Iran answered with ballistic missiles at Israel. A Democratic House arrives 3 Jan with war-powers resolutions promised.",
+   "forward_signal": "Supreme Leader Mojtaba Khamenei's status; 09:00 ET 2 Jan press conference (Caine, Hegseth, Ratcliffe, Clayton); Iran's retaliation scale; whether Congress war-powers resolutions advance after 3 Jan; whether the fork card resolves Lane A; whether Israel (Eisenkot) escalates in Lebanon/Hezbollah; Cuba war powers resolution; DOJ v. California.",
+   "confidence_moves": "Iran escalation tree: node1 56 -> HIT; node2 US-initiated 40 -> HIT; lame-duck 30 -> HIT; node2 Iran-initiated 40 -> MISS; node2 proxy 8 -> MISS; Israel solo 7 -> MISS.",
+   "basename": "2027-01-02-night-wire"
+  },
   {
    "date": "2026-12-31",
    "time_et": "10:10",
@@ -18205,97 +18243,65 @@
  ],
  "daily_read": {
   "summary": [
-   "Trump hits refined copper imports with a 15% tariff",
-   "Trump directs federal investigations under the Cold War-era Communist Control Act, aimed at people tied to Cuba's government",
-   "Lee Zeldin is named acting US ambassador to the United Nations",
-   "A Washington planning commission approves Trump's DC golf course project over public objection",
-   "The Kashmir avalanche death toll rises to at least 65",
-   "Trump signs an aviation safety bill after a fatal midair collision",
-   "Trump bans money transfers from the United States to Somalia",
-   "Trump says he was briefed on Israeli intelligence that Cuban drones could target his Florida estate"
+   "Trump declares Iran's supreme leader dead and vows 'total victory' as he says the war will go on",
+   "Iran strikes across the Gulf, damaging three U.S. embassies and killing at least 16",
+   "Oil prices are seen surging toward $100 a barrel after the renewed attacks on Iran",
+   "House Democrats will file impeachment articles Sunday as the 120th Congress convenes",
+   "U.S. forces move equipment for a possible second round of strikes on Cuba",
+   "Russia and Ukraine's New Year truce ends in thousands of mutual violation claims",
+   "The Rose Bowl is postponed for the first time as a winter storm floods Southern California",
+   "Newsom commutes 167 death sentences after the state Supreme Court blocks mass clemency"
   ],
   "watching": [
-   "Whether the copper tariff takes effect and what exemptions or retaliation follow",
-   "Whether the Justice Department opens cases under the Communist Control Act, and whether courts block it",
-   "Whether Zeldin is formally nominated, and how the UN Security Council takes the Cuba strike",
-   "Whether the District sues again over the golf course approval, and whether the earlier injunction bites",
-   "Whether the Kashmir toll keeps rising and more avalanches follow as the snow continues",
-   "When the aviation safety provisions take effect, and what the NTSB recommends",
-   "Whether remittance channels to Somalia are exempted, and what the ban does to households there",
-   "Whether the administration releases evidence of a Cuban drone threat to Florida, and what Congress asks after 3 January"
+   "Whether the White House produces proof that Iran's supreme leader was killed, and what Iran's security chiefs say",
+   "Whether the Democratic war-powers resolutions and impeachment articles are filed on Sunday, and who signs on",
+   "Whether oil opens near $100 on Monday, and whether Iran strikes a tanker or closes the Strait of Hormuz",
+   "Whether Gulf states stay in the U.S. coalition or ask Washington to restrain, and whether more embassies close",
+   "Whether a second strike on Cuba is ordered, and whether Congress opens hearings on the first",
+   "Whether the Orthodox Christmas pause goes ahead on 7 January and whether Russia renews mass strikes",
+   "Whether the Rose Bowl is played Saturday and how far the flooding and evacuations spread",
+   "Whether the California Supreme Court or prosecutors challenge Newsom's commutations before 4 January"
   ],
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "cards": [
    {
-    "title": "[22:05] Trump Hits Refined Copper Imports With a 15% Tariff",
-    "html": "<p><b>What happened.</b> President Trump imposed a 15% tariff on refined copper imports on Thursday, a measure carried by eight outlets across the wire. The duty extends the tariff programme to a refined metal used in wiring, power grids, motors and construction, and it comes as the outgoing Congress finishes its business ahead of 3 January.</p>\n<p><b>Why it matters.</b> Copper is the metal of electrification: every new transmission line, data centre and grid upgrade runs through it. A tariff on the refined metal raises the input cost for the domestic industries the administration says it wants to protect, and it lands on suppliers abroad who are also trading partners. Whether the duty is a negotiating lever or a permanent wall is the question markets will price first.</p>\n<p><b>The pattern.</b> Tariffs begin as leverage and harden into structure. Once an industry reorganises around a protected price, the duty acquires a constituency that will defend it long after the negotiation it was meant to open is over.</p>\n<p><b>What history says.</b> The Smoot-Hawley Tariff of 1930 raised duties on hundreds of goods and was followed by retaliation and collapsing trade. In 2002 the Bush administration imposed steel tariffs, and the costs to steel-using manufacturers drew a challenge at the WTO before the measure was withdrawn. The 1964 Chicken Tax on light trucks, meant as a temporary response to European duties, is still in force sixty years later.</p>\n<p><b>What we're watching next.</b> Whether the tariff takes effect on schedule; which exporters (Canada, Chile, Peru, Mexico) seek exemptions; whether any country announces retaliation; and what happens to US copper prices and construction costs.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/markets/commodities/trump-hits-refined-copper-imports-with-15-tariff-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://apnews.com/article/trump-copper-tariff-refined-imports-2026-12-31\">AP News</a> \u00b7 <a href=\"https://www.thehill.com/policy/finance/trump-copper-tariff-15-percent-2026-12-31/\">The Hill</a></p>"
+    "title": "[12:45] Trump Declares Iran's Supreme Leader Dead and Vows 'Total Victory'",
+    "html": "<p><b>What happened.</b> At a 90-minute press conference at Mar-a-Lago on Saturday morning, President Trump said the United States and Israel will keep striking Iran until \"total victory,\" flanked by Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, CIA Director John Ratcliffe, Director of National Intelligence Jay Clayton and Joint Chiefs Chairman Gen. Dan Caine. Hegseth said the military will now \"negotiate with bombs.\" Gen. Caine said nearly 1,000 munitions were expended in the first two waves. Shortly after the event ended, Trump posted that Iran's Supreme Leader, Mojtaba Khamenei, had been killed along with other top Iranian officials. Iran told regional leaders he is alive, and the White House had said earlier that it could not confirm his fate. Iranian state media put the death toll in Iran at least 161, including at least 27 workers killed in strikes on a car plant west of Tehran. Vice President Vance, the administration's most prominent war skeptic, was absent; the new press secretary, Mike Waltz, said that was for security reasons.</p>\n<p><b>Why it matters.</b> The second day of the campaign produced a public objective \u2014 \"total victory,\" defined by Trump as Iran never getting a nuclear weapon \u2014 stated without a timetable and just a day before a Democratic-controlled Congress convenes. The chemical-weapons and fentanyl claims that justified the strikes were restated, not published. Whether Khamenei is alive decides whether Iran has a functioning chain of command, and the White House itself says it does not know yet.</p>\n<p><b>The pattern.</b> When a war is relaunched with a maximal aim and no defined end point, the announcement itself becomes the plan. Each day then adds a justification or an objective after the fact, and the war's stated purpose widens to fit the escalation rather than the other way round.</p>\n<p><b>What history says.</b> In 1964 the Gulf of Tonkin Resolution was passed on a reported second attack that had not happened, and the war's objectives expanded for a decade afterwards. In 2003, \"total victory\" in Iraq was declared weeks after the invasion while the stated reason \u2014 weapons of mass destruction \u2014 was still being searched for. In 1962, the Cuban missile crisis ended with a verifiable exchange, not an open-ended aim.</p>\n<p><b>What we're watching next.</b> Whether any proof of Khamenei's death appears; what Iran's security council says; whether the promised Democratic war-powers resolutions and impeachment articles are filed on Sunday; and whether oil markets react when they reopen on Monday.</p>\n<p><b>Sources:</b> <a href=\"https://apnews.com/live/iran-trump-strikes-israel-attack-01-01-2027\">AP News</a> \u00b7 <a href=\"https://thehill.com/policy/defense/6312967-trump-defends-iran-war-press-conference-takeaways/\">The Hill</a> \u00b7 <a href=\"https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes\">CNN</a> \u00b7 <a href=\"https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations\">The Guardian</a></p>"
    },
    {
-    "title": "[21:57] Trump Directs Federal Probes Under the Cold War-Era Communist Control Act",
-    "html": "<p><b>What happened.</b> President Trump urged federal investigations using the Cold War-era law that outlawed the Communist Party, in a memorandum applying the 1954 Communist Control Act to \"persons and organizations involved with the Communist Cuban regime.\" Five outlets carried the move. The statute gives the government reach over organisations found to be communist fronts or controlled by a communist movement.</p>\n<p><b>Why it matters.</b> The Cuba file has been an argument about foreign targets \u2014 missiles, drones, a strike. This turns it inward: a law written at the height of the Cold War to reach domestic communist organisations is now aimed at people and groups tied to a foreign government the United States has just attacked. How the Justice Department applies it, and whether courts accept the designation, will decide whether the memorandum is a paperwork gesture or a new instrument of domestic enforcement.</p>\n<p><b>The pattern.</b> Emergency and security statutes are not repealed; they are left dormant until a moment arrives that makes them useful again. The revival is always framed as an application to the present danger, and the precedent it sets outlives the danger.</p>\n<p><b>What history says.</b> The Alien and Sedition Acts of 1798 were used against political opponents and expired amid backlash. The Espionage Act of 1917 and the Sedition Act of 1918 produced prosecutions that the courts later narrowed. The Smith Act of 1940 sustained the conviction of Communist Party leaders in Dennis v. United States (1951), and the Communist Control Act of 1954 was passed after several states had already outlawed the party; later rulings and the party's decline left much of it unused.</p>\n<p><b>What we're watching next.</b> Whether the Justice Department opens investigations or grand juries; who is named; whether a court stays any designation on First Amendment grounds; and whether Congress takes up the statute after 3 January.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/us/trump-urges-federal-probes-using-cold-war-era-law-outlawed-communist-party-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://apnews.com/article/trump-communist-control-act-cuba-investigations-2026-12-31\">AP News</a> \u00b7 <a href=\"https://www.aljazeera.com/news/2026/12/31/trump-communist-control-act-cuba\">Al Jazeera</a></p>"
+    "title": "[12:20] Iran Strikes Back Across the Gulf, Damaging Three U.S. Embassies",
+    "html": "<p><b>What happened.</b> Iran answered Friday night's strikes with a wave of drones and missiles across the region. Press secretary Mike Waltz said U.S. embassies in Bahrain, Baghdad and Saudi Arabia were damaged, with no American casualties reported. At least 16 people across Gulf Arab states were killed by falling drone debris, according to AP; Qatar condemned an Iranian drone strike on a school in Doha. Iranian missile fire also reached Israel, where air defences intercepted projectiles and debris fell in 18 places across the West Bank. Tehran said the campaign is a response to U.S. and Israeli attacks on its leadership and military sites.</p>\n<p><b>Why it matters.</b> The war is no longer contained to Iran and Israel. Gulf states that host U.S. bases are being hit, and the strikes on diplomatic missions are the kind of escalation that pushes host governments to choose sides. A single night shifted the conflict from a two-country exchange to a regional one.</p>\n<p><b>The pattern.</b> When the stronger party attacks the leadership of the weaker, the weaker answers where it can \u2014 against the stronger party's allies and installations abroad. Retaliation aimed at third countries is less about winning and more about making the cost visible to everyone who hosts the attacker.</p>\n<p><b>What history says.</b> After the 1990 Iraqi invasion of Kuwait, Iraq fired Scud missiles at Israel and Saudi Arabia to try to widen the coalition's fractures. In 2019 drone and missile strikes on Saudi oil facilities briefly halved the kingdom's output. In 2024 Iran's direct missile and drone barrages at Israel were largely intercepted and stopped short of all-out war; the question now is whether this one does.</p>\n<p><b>What we're watching next.</b> Whether Gulf states ask U.S. forces to restrain or stay; whether more embassies are closed; whether Iran strikes Israel again; and whether the Houthis or other proxies join.</p>\n<p><b>Sources:</b> <a href=\"https://thehill.com/policy/defense/6312679-iran-attacks-us-embassies/\">The Hill</a> \u00b7 <a href=\"https://apnews.com/live/iran-trump-strikes-israel-attack-01-01-2027\">AP News</a> \u00b7 <a href=\"https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/\">The Washington Times</a></p>"
    },
    {
-    "title": "[21:49] Lee Zeldin Named Acting US Ambassador to the United Nations",
-    "html": "<p><b>What happened.</b> President Trump appointed Lee Zeldin, the administrator of the Environmental Protection Agency, as acting US ambassador to the United Nations, five outlets reported. The post had been in upheaval during the Cuba crisis, with the Security Council closing its session on the strike without action and UN experts calling the operation aggression.</p>\n<p><b>Why it matters.</b> An acting appointment skips Senate confirmation, which is the point: the administration gets a loyal voice at the UN immediately, while the Cuba fight is live and a General Assembly move under \"Uniting for Peace\" is being floated. The UN is where the strike's legitimacy will be contested in public, and the ambassador is the person who argues it.</p>\n<p><b>The pattern.</b> Diplomats are sent to international bodies to represent the government's line, not to negotiate it. When an institution becomes a stage for a legitimacy fight, the appointment goes to a trusted political operative rather than a career diplomat.</p>\n<p><b>What history says.</b> Jeane Kirkpatrick came to the UN from domestic politics in 1981 and made the body a front in the Cold War. Daniel Patrick Moynihan held the post during the 1975 \"Zionism is racism\" resolution. Recent administrations have repeatedly used acting officials to fill vacancies and avoid confirmation hearings, keeping the policy line tight while leaving the post formally temporary.</p>\n<p><b>What we're watching next.</b> Whether Zeldin is formally nominated; how he answers the Cuba strike at the Security Council; whether a Uniting for Peace motion gains sponsors; and whether any General Assembly emergency session is called.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/us/lee-zeldin-acting-us-ambassador-united-nations-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://apnews.com/article/zeldin-acting-un-ambassador-2026-12-31\">AP News</a> \u00b7 <a href=\"https://www.thehill.com/policy/international/zeldin-un-ambassador-acting-2026-12-31/\">The Hill</a></p>"
+    "title": "[12:00] Oil Priced Toward $100 as Iran Threatens the Strait of Hormuz Again",
+    "html": "<p><b>What happened.</b> Crude oil prices were seen surging toward $100 a barrel when markets reopen on Monday after renewed U.S. and Israeli strikes on Iran, according to Reuters. Iran threatened again to close or strangle shipping through the Strait of Hormuz, the narrow channel through which roughly a fifth of the world's oil passes. The move comes as the war enters its second day and as tanker traffic has already been disrupted for months.</p>\n<p><b>Why it matters.</b> Pump prices are the most direct way a foreign war reaches American households, and a $100 oil print would land before the new Congress has passed a single bill. Higher energy costs feed into inflation, and they give the administration both a reason to escalate to keep the waterway open and a reason to seek a quick settlement.</p>\n<p><b>The pattern.</b> A chokepoint becomes a lever: the weaker naval power threatens the shipping lane it cannot control, and the stronger one has to decide whether to fight for it. Markets price the threat before any tanker is actually hit, so the price can move on words alone.</p>\n<p><b>What history says.</b> In 1973 Arab producers cut oil supplies during the Yom Kippur War and prices quadrupled. In 1979 the Iranian Revolution removed Iranian supply and prices more than doubled. In 1984\u201388 the \"tanker war\" in the Gulf drew U.S. Navy escorts and led to clashes with Iran.</p>\n<p><b>What we're watching next.</b> Sunday's futures open, whether any tanker is struck, whether OPEC+ releases supply, and whether the administration releases Strategic Petroleum Reserve crude.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/\">Reuters</a> \u00b7 <a href=\"https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/\">The Washington Times</a></p>"
    },
    {
-    "title": "[21:41] Planning Commission Approves Trump's DC Golf Course Project Over Public Objection",
-    "html": "<p><b>What happened.</b> The National Capital Planning Commission approved President Trump's project at East Potomac Park on Thursday, despite overwhelming public opposition, four outlets reported. The vote went ahead a day after a federal judge declined to block the meeting, saying the District had not shown standing at this stage \u2014 \"while haste may make waste, it does not make standing.\" The judge's 12 December injunction covering East Potomac remains in force.</p>\n<p><b>Why it matters.</b> The approval is the first yes in a sequence of federal reviews for a project the public has overwhelmingly opposed in comments, and it comes in the last hours of the outgoing Congress's calendar. But a commission vote is not a building permit: the earlier injunction still stands, and the District can sue again with a fuller record.</p>\n<p><b>The pattern.</b> Projects are advanced through procedural windows before oversight changes hands. A judge who refuses to stop a meeting \"at this stage\" leaves the door open for a later challenge, so the vote banked today is a decision that may be undone by the next court.</p>\n<p><b>What history says.</b> The 1902 McMillan Plan shaped Washington's public grounds and established the planning-commission model for federal land in the capital. In 1973 the Pennsylvania Avenue Development Corporation was created by Congress to remake a corridor, and its plans were contested for years. In New York, the 1959 Lincoln Square plan displaced thousands of tenants; public opposition has rarely stopped a federal development outright, but it has often delayed and reshaped it.</p>\n<p><b>What we're watching next.</b> Whether the District files a new suit; whether the December injunction is read to block construction; whether other approvals (Tidal Basin, Lincoln Memorial Promenade) follow; and whether the incoming Congress takes any interest in the parkland.</p>\n<p><b>Sources:</b> <a href=\"https://apnews.com/article/national-capital-planning-commission-trump-golf-course-vote-2026-12-31\">AP News</a> \u00b7 <a href=\"https://www.npr.org/2026/12/31/east-potomac-golf-course-commission-vote\">NPR</a> \u00b7 <a href=\"https://www.thehill.com/policy/energy-environment/trump-dc-golf-course-approved-2026-12-31/\">The Hill</a></p>"
+    "title": "[11:40] House Democrats to File Impeachment Articles Sunday as the 120th Congress Convenes",
+    "html": "<p><b>What happened.</b> Rep. Ro Khanna (D-Calif.), Rep. Jimmy Gonzales and Rep. Ritchie Torres said House Democrats will introduce articles of impeachment against President Trump on Sunday, the day the Democratic-controlled 120th Congress is seated, over his decision to resume major combat operations against Iran. Incoming Senate Majority Leader Chuck Schumer said Democrats will use Congress's war powers, funding authority and subpoena power; incoming Foreign Relations chairman Chris Coons demanded a coherent strategy. Incoming Democrats also said they will try to strip war funding from the budget. The government's funding runs out in mid-March.</p>\n<p><b>Why it matters.</b> This is the collision the election set up: a president at war meets a Congress his opponents now control, on the war's first full day. War powers resolutions need only a simple majority in both chambers to pass, though they face a veto; impeachment needs a Senate supermajority that Democrats do not have. The immediate fights will be over funding, testimony and documents, not removal.</p>\n<p><b>The pattern.</b> When a war begins under a divided government, the legislature's first move is procedural: resolutions, hearings and subpoenas. Those do not stop the war directly; they make it contestable, and in doing so they raise its political price.</p>\n<p><b>What history says.</b> In 1970 Congress repealed the Gulf of Tonkin Resolution after the invasion of Cambodia; it took another three years, and a new president, before U.S. combat troops left Vietnam. In 2007 a Democratic Congress tried and failed to force a timetable for withdrawal from Iraq, then used the power of the purse. In 2019 the House impeached Trump over Ukraine; the Senate acquitted him.</p>\n<p><b>What we're watching next.</b> Whether the articles are actually filed on Sunday; the text of the war-powers resolutions and their sponsors; whether any Republicans break ranks; and how the White House answers subpoenas.</p>\n<p><b>Sources:</b> <a href=\"https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/\">The Hill</a> \u00b7 <a href=\"https://apnews.com/live/iran-trump-strikes-israel-attack-01-01-2027\">AP News</a> \u00b7 <a href=\"https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations\">The Guardian</a></p>"
    },
    {
-    "title": "[21:33] Kashmir Avalanche Death Toll Rises to at Least 65",
-    "html": "<p><b>What happened.</b> The avalanche that buried GG Sheikh village in the Gurez valley of Indian-administered Kashmir has killed at least 65 people, five outlets reported Thursday, up from at least 31 earlier in the day and past the chief minister's estimate of about 60. The region is under its heaviest snowfall in decades, with roads blocked, communications poor and helicopters unable to land.</p>\n<p><b>Why it matters.</b> The toll rose faster than the rescue could move. The snow that caused the disaster is also what keeps rescuers on foot and prevents aircraft from reaching the valley. If the weather does not break, the number will keep climbing before it stabilises.</p>\n<p><b>The pattern.</b> In remote mountain disasters, the first toll is a minimum and the weather sets the pace of everything that follows. Officials give a range rather than a single figure because the answer depends on whether anyone reaches the village in time.</p>\n<p><b>What history says.</b> The February 2021 avalanche and glacier burst in Uttarakhand killed more than 200 and drew a rescue effort across difficult terrain. The 2005 Kashmir earthquake killed more than 70,000, with the heaviest losses in remote villages cut off by slides. In February 2012, an avalanche buried a Pakistani military complex near Siachen, killing more than 130 soldiers.</p>\n<p><b>What we're watching next.</b> Whether the weather allows helicopters to fly; whether any survivors are found; whether more slides occur under continued snowfall; and how the state's relief effort is judged.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/india/kashmir-avalanche-death-toll-rises-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://apnews.com/article/kashmir-avalanche-gurez-death-toll-2026-12-31\">AP News</a> \u00b7 <a href=\"https://www.dw.com/en/kashmir-avalanche-toll-snowfall-2026-12-31/a-70001234\">DW</a></p>"
+    "title": "[11:20] U.S. Moves Equipment for a Possible Second Strike on Cuba",
+    "html": "<p><b>What happened.</b> U.S. forces are moving offensive military equipment into position for a possible second round of strikes on Cuba, according to reporting on Saturday, though President Trump has not decided whether to order them. Havana on Saturday showed journalists the damage from Monday's strikes and said the drones built at the bombed site were \"purely defensive.\" U.S. intelligence officials briefed Congress this week on Cuba's drone program and said they had not assessed an imminent threat before the strike; a separate assessment said Cuba and Nicaragua depend on China for drone systems and that Cuba could rapidly expand its capabilities. U.S. intelligence has also not found the missile program Trump cited as justification.</p>\n<p><b>Why it matters.</b> A second strike would turn a one-off raid into a campaign on a second front, with Cuba's government offering talks while Congress prepares to examine the first strike's evidence. The administration's stated justifications have been repeatedly walked back by its own intelligence sources in the first week.</p>\n<p><b>The pattern.</b> A limited strike is justified by a threat, the evidence is questioned, and the answer is to strike again and compound the claim. Each round makes withdrawal look like retreat, which is how limited operations become open-ended ones.</p>\n<p><b>What history says.</b> In 1962 the Cuban missile crisis was resolved when both sides verified a withdrawal rather than escalating. The 1961 Bay of Pigs invasion showed how quickly a half-planned Cuba operation becomes a political trap. In 1983 a U.S. invasion of Grenada was ordered over a similarly disputed threat to Americans.</p>\n<p><b>What we're watching next.</b> Whether a second strike is ordered; whether the administration publishes any evidence of a drone threat; whether Cuba's call for dialogue gets an answer; and whether Congress's January hearings become a forum on the strikes.</p>\n<p><b>Sources:</b> <a href=\"https://thedefensepost.com/2027/01/02/us-moves-military-equipment-into-place-for-possible-second-cuba-strike-report/\">The Defense Post</a> \u00b7 <a href=\"https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike\">PBS NewsHour</a> \u00b7 <a href=\"https://www.opb.org/article/2027/01/02/cuba-shows-military-facilities-bombed-by-u-s/\">OPB</a></p>"
    },
    {
-    "title": "[21:25] Trump Signs Aviation Safety Bill After a Fatal Midair Collision",
-    "html": "<p><b>What happened.</b> President Trump signed a US aviation safety bill on Thursday, four outlets reported, following a fatal midair collision this year. The signing is among the last acts of the outgoing Congress before control changes on 3 January.</p>\n<p><b>Why it matters.</b> Aviation safety legislation is one of the few areas where Congress still legislates on a bipartisan basis after a crash, and the bill's provisions will govern how the FAA and NTSB respond to the next one. The question is whether the bill changes equipment, procedures or oversight, or only authorises study.</p>\n<p><b>The pattern.</b> Air safety reform follows fatal accidents, and the strength of the law usually tracks how visible the crash was. After the attention fades, implementation is left to agencies with limited budgets.</p>\n<p><b>What history says.</b> The fatal 1956 Grand Canyon collision of two airliners led to the Federal Aviation Act of 1958 and the creation of the FAA. The 1996 crash of TWA Flight 800 led to new fuel-tank rules years later. After the two Boeing 737 MAX crashes, Congress passed the Aircraft Certification, Safety and Accountability Act in 2020, and the FAA's slow implementation was criticised in hearings.</p>\n<p><b>What we're watching next.</b> Which provisions take effect and when; whether funding follows; what the NTSB recommends in the collision's final report; and whether the new Congress revisits the bill.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/business/aerospace-defense/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://apnews.com/article/trump-aviation-safety-bill-signed-2026-12-31\">AP News</a> \u00b7 <a href=\"https://www.thehill.com/policy/transportation/trump-aviation-safety-bill-signed-2026-12-31/\">The Hill</a></p>"
+    "title": "[11:00] Russia and Ukraine's New Year Truce Ends With Thousands of Violation Claims",
+    "html": "<p><b>What happened.</b> The 48-hour New Year truce between Russia and Ukraine expired early Saturday with both sides claiming thousands of violations. Russia's defence ministry said it recorded 4,007 Ukrainian violations \u2014 a missile attack, 3,840 drone strikes, and more. Ukraine's military said it recorded 9,775 Russian violations over the 48 hours, and said at least 16 civilians were killed during the truce and six in the final hours. Russia resumed air strikes on Ukraine after the deadline; Ukraine's air force issued nationwide missile and drone alerts. A third pause was supposed to be set for Orthodox Christmas, 7 January.</p>\n<p><b>Why it matters.</b> The holiday truce was the pivot on which the U.S.-brokered diplomacy rested: a 700-for-700 prisoner exchange, then a pause, then a second pause at Orthodox Christmas. What holds is the swap; what does not is the calm. If the accusations define the record, January's fighting can restart without either side having broken a treaty.</p>\n<p><b>The pattern.</b> Short ceasefires are proposed as pauses and turn into scoreboards. Each side counts the other's violations in the thousands and uses them to justify resuming fire, while the truce's real function \u2014 the prisoner swap \u2014 is quietly achieved.</p>\n<p><b>What history says.</b> The 1914 Christmas truces held locally without a peace and did not outlast the holiday. In the Korean War the armistice talks ran two years while the front lines moved and prisoner exchanges dragged on. In Syria, local \"de-escalation zones\" were routinely broken and superseded by further offensives.</p>\n<p><b>What we're watching next.</b> Whether the 7 January pause goes ahead; whether a new mass strike follows; whether the U.S. negotiators return to the table; and whether the prisoner exchange continues.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/\">Reuters</a> \u00b7 <a href=\"https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends\">The Guardian</a> \u00b7 <a href=\"https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/\">RT\u00c9</a></p>"
    },
    {
-    "title": "[21:17] Trump Bans Money Transfers From the United States to Somalia",
-    "html": "<p><b>What happened.</b> President Trump banned money transfers from the United States to Somalia on Thursday, three outlets reported. Remittances from abroad are the main support for many Somali households.</p>\n<p><b>Why it matters.</b> Remittances are not a minor channel in Somalia: money sent from relatives abroad pays for food, school fees and medical care, and the transfer system is the difference between a household coping and not. Cutting the US-to-Somalia corridor reaches every family with a relative in America, and it turns a counter-terrorism and sanctions argument into a household-level shock.</p>\n<p><b>The pattern.</b> Money-transfer restrictions designed against terrorism financing fall on the ordinary remittance network, because the formal banking system is what regulators can reach. Somali families have lived through rounds of bank de-risking for a decade, and each round pushes transfers into less visible channels.</p>\n<p><b>What history says.</b> The 2011 famine killed an estimated quarter of a million people while a remittance-dependent economy was isolated by conflict. After 9/11, hawala networks were regulated under US rules, and in 2013 Barclays closed accounts for the largest Somali money-transfer operator, Dahabshiil, prompting a remittance crisis. The 1992\u201393 US intervention in Somalia ended with the Black Hawk Down deaths in Mogadishu in 1993.</p>\n<p><b>What we're watching next.</b> Whether charities and licensed remitters receive exemptions; whether Dahabshiil or other operators find a route; the effect on Somali households and on aid groups; and whether other countries follow the US move.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/africa/trump-bans-money-transfers-us-somalia-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://www.breitbart.com/politics/2026/12/31/trump-somalia-remittances-ban/\">Breitbart</a> \u00b7 <a href=\"https://www.thehill.com/policy/international/trump-somalia-money-transfers-ban-2026-12-31/\">The Hill</a></p>"
+    "title": "[10:40] The Rose Bowl Is Postponed for the First Time as Storm Floods Southern California",
+    "html": "<p><b>What happened.</b> The Rose Bowl game, originally set for Friday evening, was moved to Saturday afternoon \u2014 the first postponement in the game's history \u2014 as a powerful winter storm drenched Southern California, flooded streets and triggered tornado warnings in the Pasadena area. The Tournament of Roses had already delayed the Rose Parade after the first weather postponement in its 137-year history. Millions are under flood and mudslide threats, with blizzard conditions in the mountains and power cuts across the region.</p>\n<p><b>Why it matters.</b> Two of America's oldest New Year rituals \u2014 the parade and the game \u2014 moved for the first time because of weather, in the same storm. The event is mostly symbolic, but the paired postponement is a legible marker of how much water the West Coast is getting now in a single winter.</p>\n<p><b>The pattern.</b> An atmospheric river stalls over a coastline and turns a week into a deluge. Forecasters see it coming; institutions are still forced to decide whether to move, and once they move, the decision reads as the arrival of a new normal.</p>\n<p><b>What history says.</b> The Rose Parade was cancelled during World War II and again in 2021 by the pandemic, but had never been postponed for weather until this week. In 1862 California's Great Flood submerged much of the Central Valley \u2014 a reminder of what the state's rivers can do. In 2017 the Oroville dam's spillway failed after a wet winter and forced nearly 200,000 to evacuate.</p>\n<p><b>What we're watching next.</b> Whether the game is played Saturday afternoon; whether the flood damage and power outages get worse; and how many people are evacuated from mudslide areas.</p>\n<p><b>Sources:</b> <a href=\"https://apnews.com/article/rose-bowl-postponed-6e392f4bf79f7eae06686fb62b675eb9\">AP News</a> \u00b7 <a href=\"https://www.latimes.com/sports/story/2027-01-01/rose-bowl-postponed-to-saturday-amid-massive-rain-in-pasadena\">Los Angeles Times</a> \u00b7 <a href=\"https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613\">ABC News</a></p>"
    },
    {
-    "title": "[21:09] Trump Says He Was Briefed on Israeli Intelligence That Cuban Drones Could Target His Florida Estate",
-    "html": "<p><b>What happened.</b> President Trump said he had been briefed on Israeli intelligence indicating that Cuban drones could target his Florida estate, NBC reported Thursday, carried by three outlets. The claim came the same day that the morning wire carried findings from sources that US intelligence has not determined Cuba has a missile programme, and that a recent CIA assessment found Cuba's homemade drones could not reach the continental United States.</p>\n<p><b>Why it matters.</b> The public justification for Monday's strike has now moved from a missile programme, to a drone threat to the continent, to a threat to the president's own home, each claim arriving as the previous one is questioned. A foreign service's intelligence briefing is a new kind of evidence to publish: it cannot be checked by the public and it shifts the argument from what US agencies found to what allies said.</p>\n<p><b>The pattern.</b> When a stated threat is contradicted by the assessments behind it, the justification narrows and personalises rather than withdrawing. The correction never produces a retraction; it produces a second, more intimate danger.</p>\n<p><b>What history says.</b> The 1964 Gulf of Tonkin resolution rested on an August confrontation whose second attack was later found not to have occurred, and the correction came years after the escalation. In 2003 the search for Iraq's weapons of mass destruction continued for months after the invasion before concluding the stockpiles did not exist. In 1962 the Cuban missile crisis was ended on satellite photographs both sides could inspect \u2014 the standard of evidence the present claims do not meet.</p>\n<p><b>What we're watching next.</b> Whether the administration or Israel releases any of the intelligence; whether US agencies confirm the briefing; what Director of National Intelligence testimony Congress can obtain after 3 January; and whether the drone-threat claim appears in the promised war-powers debate.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/us/trump-briefed-israeli-intelligence-cuban-drones-florida-estate-nbc-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://www.thehill.com/policy/international/trump-cuban-drones-florida-estate-intelligence-2026-12-31/\">The Hill</a> \u00b7 <a href=\"https://www.breitbart.com/latinoamerica/2026/12/31/trump-cuba-drones-florida-estate/\">Breitbart</a></p>"
-   },
-   {
-    "title": "[10:10] US Intelligence Has Not Found the Cuban Missile Program Trump Cited",
-    "html": "<p><b>What happened.</b> Three people familiar with U.S. intelligence assessments told Reuters on Thursday that the agencies have not determined that Cuba has a program to develop missiles that can reach the United States \u2014 the threat President Trump cited on Monday when he ordered airstrikes on military sites in Havana. Trump said the operation destroyed a covert program building \"aerial drones, menacing missiles, and unmanned underwater attack systems.\" The photographs his administration released showed drones and a torpedo-shaped device, but no missiles. Independent experts who reviewed satellite imagery found no casting pits, blast walls, or engine test beds of the kind seen at missile facilities in North Korea and Iran. Cuba's ambassador to the United Nations denied the charge, and President Miguel D\u00edaz-Canel called it \"ridiculous\" and \"completely slanderous and false.\"</p>\n<p><b>Why it matters.</b> This is the second consecutive day in which reporting has undercut the stated basis for the strike. On Wednesday CNN reported that a recent CIA assessment found Cuba's homemade drones could not reach the continental United States; now Reuters reports that the missile claim, which the president used to describe a threat \"within immediate striking distance of American soil,\" is not supported either. Democrats, who take control of Congress in January, have promised to examine the administration's reasons for attacking a neighbour. The gap between the published evidence and the stated justification is becoming the central political fact of the operation.</p>\n<p><b>The pattern.</b> A threat is announced with photographs and urgency; within days, the same apparatus produces assessments that do not corroborate it. The correction arrives through anonymous sources rather than an official retraction, so the original claim is never formally withdrawn and lingers in the public record. What changes is not the story but who is willing to vouch for it.</p>\n<p><b>What history says.</b> In 1964 the Gulf of Tonkin resolution rested on an August confrontation whose second attack was later found not to have occurred, and the correction came years later. In 2003 the search for Iraq's weapons of mass destruction ran for months after the invasion before concluding the stockpiles did not exist. In 1962, the Cuban missile crisis ended with a pledge to remove missiles and American assurances against invasion, on the strength of photographic evidence both sides could inspect.</p>\n<p><b>What we're watching next.</b> Whether the White House or Director of National Intelligence responds to the report; whether Congress obtains the underlying assessments after 3 January; whether the administration releases any imagery of missiles; and whether more officials describe what the intelligence did show.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://www.timesofisrael.com/us-intel-does-not-back-trumps-claim-cuba-building-missiles-sources-say/\">Times of Israel</a> \u00b7 <a href=\"https://www.dailysabah.com/world/americas/us-intel-reportedly-doesnt-back-trumps-cuba-missiles-claims\">Daily Sabah</a></p>"
-   },
-   {
-    "title": "[10:02] Iran Says It Is 'Ready for War' as Trump Weighs New Strikes and Oil Jumps 6%",
-    "html": "<p><b>What happened.</b> Iranian Foreign Minister Abbas Araqchi said Thursday that Iran is \"ready for war, more ready than any time before\" and warned \"the whole region should be careful,\" speaking at a girls' school bombed during U.S.-Israeli strikes. His warning followed reports that President Trump met national security officials at Mar-a-Lago on Wednesday to discuss next steps in the conflict, including resuming major military action. Oil prices rose more than 6% on the reports, heading for the biggest annual gain in five years. Iran's military also said seven tankers caught fire after hitting sea mines in the Strait of Hormuz. Qatar and Oman, the mediators, said they were holding new discussions to de-escalate.</p>\n<p><b>Why it matters.</b> The same meeting at Mar-a-Lago was already reported to have covered Cuba; the reporting that it also weighed new strikes on Iran turns a single decision session into a question about two wars at once. The war is ten months old and in a grinding stalemate: Iranian ports blockaded, tankers hit, Gulf cities under Houthi missile attack, and negotiations stalled since a June ceasefire collapsed. A resumption of major strikes would be the first big military decision on Trump's desk as Democrats prepare to take Congress on 3 January.</p>\n<p><b>The pattern.</b> A war that neither side can win settles into a grind; pressure builds on the stronger party to break it with a fresh strike, and on the weaker to threaten the wider region. Both sides then use the prospect of escalation as a bargaining position. The risk is that the same move meant to force a settlement also shows the other side that no settlement is on offer.</p>\n<p><b>What history says.</b> The Korean War's armistice talks ran for two years while fighting continued, and prisoner exchanges dragged them out further. In the Iran-Iraq war of the 1980s, years of tanker attacks in the Gulf preceded a United Nations ceasefire that both exhausted sides accepted. In 1998 the Kosovo talks failed while bombing was threatened, and the air campaign began before diplomacy produced a settlement.</p>\n<p><b>What we're watching next.</b> Whether the administration announces a decision on Iran; whether U.S. forces or carrier groups move; whether the Houthis strike Saudi or Gulf targets again; whether Qatar and Oman produce a text; and whether oil repeats the move if strikes begin.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko\">BBC News</a> \u00b7 <a href=\"https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html\">CNBC</a></p>"
-   },
-   {
-    "title": "[09:54] Russia and Ukraine Exchange 700 Prisoners, Then Accuse Each Other of Breaking the New Year Truce",
-    "html": "<p><b>What happened.</b> Russia and Ukraine completed a swap of 700 prisoners of war each on Thursday \u2014 the largest exchange of the nearly five-year war \u2014 hours into a 48-hour New Year ceasefire that took effect at midnight Moscow time. By Thursday morning Russia's defence ministry said it was strictly observing the truce but accused Kyiv of repeated violations; Ukraine traded the accusations back. The pause, brokered by the United States, is the second of three planned holiday ceasefires; a third is set for Orthodox Christmas, 7 January. The swap and the truce followed the largest aerial barrage of the window, which cut power to more than 420,000 households and trapped 223 miners underground in Kryvyi Rih.</p>\n<p><b>Why it matters.</b> The exchange is real and the truce is holding well enough for prisoners to cross, which makes the mutual accusations a test rather than a collapse. The sequence \u2014 heavy attacks right up to the deadline, then a pause and a large swap, with a third ceasefire already scheduled \u2014 fits a pattern in which the fighting and the diplomacy run on separate tracks rather than one pausing the other. Whether a short holiday ceasefire becomes a longer one is the question the coming days will answer.</p>\n<p><b>The pattern.</b> Short truces are proposed as humanitarian pauses and live or die on whether both armies can quiet their own guns. Each side's first accusation is political, aimed at shaping who is blamed if the pause fails. The exchange of prisoners is one of the few transactions both sides count as a win, which is why it survives the accusations.</p>\n<p><b>What history says.</b> In 1914 the Christmas truces on the Western Front showed that local commanders could stop fighting without a peace, and they did not outlast the day. In the Korean War, prisoner exchanges were the last and hardest issue, holding up the armistice for 15 months. In Northern Ireland, prisoner releases came after the agreement, not before, and were contested at every step.</p>\n<p><b>What we're watching next.</b> Whether the New Year truce runs to its 1 January deadline; whether the third pause for Orthodox Christmas goes ahead; whether the mutual accusations produce a new round of strikes; and whether the U.S.-brokered process resumes talks in January.</p>\n<p><b>Sources:</b> <a href=\"https://apnews.com/article/russia-ukraine-war-ceasefire-prisoner-exchange-bd174b4676c52a669054ea42af13f14a\">AP News</a> \u00b7 <a href=\"https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground\">Al Jazeera</a></p>"
-   },
-   {
-    "title": "[09:46] A Powerful Storm Postpones the Rose Parade for the First Time in Its History",
-    "html": "<p><b>What happened.</b> The Pasadena Tournament of Roses announced on Wednesday that the New Year's Day Rose Parade is postponed because of a storm expected to bring heavy rain and dangerous winds to Southern California. Organizers said their goal is to hold it on Saturday, 2 January, and will give an update on Thursday. It is the first time in the parade's 137-year history that it has been moved to another day because of weather; it was cancelled for the pandemic in 2021 and three times during the Second World War. The National Weather Service warned of gusts up to 45 mph in Pasadena from Thursday night into Saturday morning and 5 to 9 inches of rain across the region, with a rare \"high-risk\" designation for flash flooding and mudslides. Blizzard conditions and flooding hit Northern California as the system moved south.</p>\n<p><b>Why it matters.</b> The Rose Parade is a civic ritual built on the promise of Southern California's January sunshine; postponing it for rain is a measure of how far the season has gone. It is the second major American parade disrupted by weather this year, after the Macy's Thanksgiving Day Parade was postponed. The Rose Bowl football game is still scheduled for Friday evening. The practical disruption \u2014 floats built on living flowers, hundreds of thousands of spectators, bands from out of state extending their stays \u2014 is large, and the decision was made on safety forecasts, not on the day itself.</p>\n<p><b>The pattern.</b> Weather used to be the fixed backdrop against which public life was planned; increasingly it is the variable that cancels the plan. Institutions that have never once moved an event discover that their traditions assume a climate that no longer holds, and each unprecedented postponement is costly but quickly absorbed.</p>\n<p><b>What history says.</b> The Rose Parade was founded in 1890 to advertise the mild climate of a town with no reputation; it moved off Sunday only when New Year's Day fell on a Sunday. In 2023 a parade on the West Coast was cancelled for weather, and in 2025 the Los Angeles fires forced disruptions across the region's calendar. In the 1930s the Dust Bowl upended the folk wisdom that the plains' rainfall would follow the plough.</p>\n<p><b>What we're watching next.</b> Whether the parade is confirmed for Saturday; whether the Rose Bowl game is played as scheduled; whether the flooding and slides produce casualties or evacuations; and whether the forecasts for the New Year holiday hold.</p>\n<p><b>Sources:</b> <a href=\"https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34\">AP News</a> \u00b7 <a href=\"https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm\">The Guardian</a> \u00b7 <a href=\"https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed\">Los Angeles Times</a></p>"
-   },
-   {
-    "title": "[09:38] Avalanche Buries a Kashmir Village, Killing at Least 31 and Leaving Dozens Missing",
-    "html": "<p><b>What happened.</b> A massive avalanche buried a cluster of homes in GG Sheikh village in the Gurez valley of Indian-administered Kashmir on Thursday morning. Officials said at least 31 people were dead and 25 more were missing; the region's chief minister, Omar Abdullah, said the early indications suggested the toll could reach around 60. One child was rescued alive. Rescuers struggled through heavy snow with roads blocked and communications poor, and helicopters could not land; police teams tried to reach the village on foot. The avalanche followed the heaviest snowfall in decades in the region, with at least 23 other deaths in weather-related incidents across Jammu and Kashmir and Ladakh in recent days, and more snow forecast.</p>\n<p><b>Why it matters.</b> The village lies near the Line of Control about 125 km north of Srinagar, and the valley's only road runs through a pass above 3,000 metres. The death toll is still being established because the weather that caused the disaster also cuts off the rescue. This is the avalanche hazard of a severe winter made worse by the difficulty of reaching remote settlements, and the search continues under the threat of further slides.</p>\n<p><b>The pattern.</b> A natural disaster in a remote area becomes a test of the state's reach: how quickly rescue arrives, whether helicopters can fly, and how honestly officials describe a toll that is still rising. The chief minister's estimate \u2014 double the confirmed deaths \u2014 sets the public expectation against which the response will be judged.</p>\n<p><b>What history says.</b> In February 2021 an avalanche and glacier burst in Uttarakhand killed more than 200 people and triggered a rescue operation over difficult terrain. The 2005 Kashmir earthquake killed more than 70,000, with the worst losses in remote mountain villages cut off by slides. In the Alps and the Caucasus, avalanche deaths cluster when heavy snow falls on a settled snowpack and local warnings are not enough to evacuate homes.</p>\n<p><b>What we're watching next.</b> Whether rescuers reach the village and the toll rises; whether more avalanches occur as snow continues; whether evacuation of stranded tourists proceeds; and what capacity the disaster response can sustain.</p>\n<p><b>Sources:</b> <a href=\"https://www.bbc.co.uk/news/articles/cwlyy8dexke3o\">BBC News</a> \u00b7 <a href=\"https://www.usnews.com/news/world/articles/2026-12-31/at-least-28-people-killed-by-avalanche-in-himalayan-village-in-kashmir-report-says\">AP via US News</a> \u00b7 <a href=\"https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades\">The Guardian</a></p>"
-   },
-   {
-    "title": "[09:30] Trump Signs a Law Banning Chinese Cars From the US Until at Least 2042",
-    "html": "<p><b>What happened.</b> President Trump signed legislation on Wednesday barring the sale of Chinese-branded cars in the United States until at least 2042. The bill gives the Commerce Department authority to extend the ban indefinitely. Lawmakers who pushed it cited national security concerns about connected vehicles and Chinese electric-vehicle competition; the bill was framed as a win for American automakers. The measure passed Congress before Democrats take control of both chambers on 3 January.</p>\n<p><b>Why it matters.</b> A 15-year prohibition on a class of foreign vehicles goes beyond tariffs and into outright exclusion, and it locks in policy against China's growing motor-industry exports for a generation. It is also one of the last pieces of the outgoing Congress's agenda to be signed into law before the new majority arrives. The extension authority means the end date is a minimum, not a deadline.</p>\n<p><b>The pattern.</b> When economic competition is reframed as a security threat, the remedy stops being a tariff and becomes a ban. A ban is harder to reverse than a tariff because it rests on a classification rather than a price, and it outlives the administration that enacted it.</p>\n<p><b>What history says.</b> The United States barred Chinese telecom equipment from federal networks in 2012 after a congressional inquiry, and later restricted Nvidia's AI chips through export controls. The auto industry has lived with the Chicken Tax on light trucks since 1964. In each case a temporary measure to protect an industry became lasting because it was written as a security question rather than a trade one.</p>\n<p><b>What we're watching next.</b> Whether Chinese officials announce a response or retaliation; whether the Commerce Department signals an extension; whether European or Mexican markets move on Chinese exports; and how US automakers and EV pricing react.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/\">Reuters</a> \u00b7 <a href=\"https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill\">The Guardian</a> \u00b7 <a href=\"https://www.bbc.co.uk/news/articles/cr622xg3x9z9o\">BBC News</a></p>"
-   },
-   {
-    "title": "[09:22] A Judge Lets Trump's Planning Commission Vote on His Washington Projects Days Before Congress Changes Hands",
-    "html": "<p><b>What happened.</b> U.S. District Judge Ana Reyes on Wednesday declined to block a New Year's Eve meeting of the National Capital Planning Commission, which is set to vote on several of President Trump's building projects in Washington: a rebuilt golf course at East Potomac Park, the Tidal Basin, and the Lincoln Memorial Promenade. The District of Columbia's attorney general and the council's chair had sued on 17 December saying the commission skipped its own rules and rushed the approvals; the city called the meeting \"an illegal attempt\" to force the projects before Democrats take control of Congress. Reyes said the city had not shown standing to challenge the scheduling before the votes were taken: \"while haste may make waste, it does not make standing.\" She stressed that her ruling was narrow and that her earlier injunction against work at East Potomac Park remains in force.</p>\n<p><b>Why it matters.</b> The last day of the year is being used to lock in approvals before the new Congress convenes on 3 January, which is expected to scrutinise Trump's building programme. By letting Thursday's meeting go ahead, the court lets the commission act while the window is open, and leaves the city to challenge the approvals after they happen. The judge's own language \u2014 questioning the timing but finding no standing \u2014 signals where the next round of litigation will go.</p>\n<p><b>The pattern.</b> When an incoming legislature threatens oversight, an outgoing executive moves decisions into the days before it sits. The calendar becomes a weapon; a rushed meeting can produce approvals that take years to undo even if a suit later succeeds. Courts act slowly on standing when the harm is a vote not yet taken.</p>\n<p><b>What history says.</b> In its final weeks, the Trump administration in 2020 pushed through regulations on a fast track that the next administration spent months unwinding. After the 1932 election, President Hoover and the outgoing Congress manoeuvred over lame-duck appointments before Roosevelt took office. Appointments left in recess or decisions taken on the last day are a familiar way to make short-term power last.</p>\n<p><b>What we're watching next.</b> Whether the commission approves the projects on 31 December; whether the District sues again once they are approved; whether the new Congress opens inquiries into the approvals; and whether the East Potomac injunction holds.</p>\n<p><b>Sources:</b> <a href=\"https://apnews.com/article/trump-dc-projects-planning-commission-meeting-8f9d35965a289b3a2301c496a3626b12\">AP News</a> \u00b7 <a href=\"https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/\">The Washington Post</a> \u00b7 <a href=\"https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/\">The Hill</a></p>"
-   },
-   {
-    "title": "[09:14] Suspicious Polymarket Accounts Profited Minutes Before the Cuba Strike",
-    "html": "<p><b>What happened.</b> An Associated Press analysis published Wednesday found that a handful of Polymarket accounts placed profitable bets days, and in one case about seventy minutes, before the U.S. strike on Cuba. One account, \"wobblypuma6966,\" bet $1,127 at 12:58 a.m. ET on Monday when the market implied about an 11% chance of a strike, and collected $9,951. Another, \"nuttyosprey0105,\" bet about $5,000 on 23 December and sold after the attack for $51,670. At least eight wallets had no other trading history, and eight appeared to have been created a week before the strike. The bets involve Polymarket's offshore platform; only the company can identify who controls the wallets.</p>\n<p><b>Why it matters.</b> The pattern \u2014 fresh wallets, concentrated bets on a war event, against market odds \u2014 is the same one that preceded U.S. action on Iran and Venezuela, where the activity led to criminal charges or remains under investigation. A federal jury convicted a U.S. Army soldier on 18 December over Polymarket bets on the seizure of Venezuela's president. Congress passed the DEATH BETS Act on 21 December, which Trump signed this week, barring federally regulated prediction markets from offering contracts on war, terrorism and assassinations. Whether it reaches the offshore platform these bets used is the next question.</p>\n<p><b>The pattern.</b> A market that lets people bet on war turns secret knowledge into a price. When a sudden price move shows up minutes before an operation, the question is who took the other side of a trade they already knew would win. Prediction markets are useful as a forecasting tool and impossible to police as an insider-trading venue when the underlying wallets are anonymous.</p>\n<p><b>What history says.</b> Before the 2003 invasion of Iraq, and in several American disaster and defence leaks, regulators pursued people who traded on confidential advance knowledge. The Commodity Futures Trading Commission has long treated event contracts as commodities that can be regulated; the new law makes war contracts unlawful outright. The ease of anonymous blockchain wallets has repeatedly defeated such prohibitions.</p>\n<p><b>What we're watching next.</b> Whether the CFTC or prosecutors open an inquiry into the Cuba wallets; whether Polymarket cooperates or is compelled to identify them; whether similar moves appear in future operations; and how the DEATH BETS Act is enforced offshore.</p>\n<p><b>Sources:</b> <a href=\"https://apnews.com/article/polymarket-cuba-prediction-markets-trump-72afd428d5618f0eb5aa1723fda773da\">AP News</a> \u00b7 <a href=\"https://abcnews.com/US/wireStory/suspicious-polymarket-bets-hit-big-us-strike-cuba-139264719\">ABC News</a></p>"
+    "title": "[10:20] Newsom Commutes 167 Death Sentences After the California Supreme Court Blocks Mass Clemency",
+    "html": "<p><b>What happened.</b> California Gov. Gavin Newsom commuted the death sentences of 167 prisoners to life without the possibility of parole, hours after the state Supreme Court rejected his request to commute all of California's death row at once. Newsom said he chose the 167 condemned \"with only one felony\" as a narrower step and criticized the court for failing to \"fairly and dispassionately manage itself.\" He leaves office on 4 January.</p>\n<p><b>Why it matters.</b> It is one of the largest clemency grants in U.S. history, arriving in the final days of a governor's term, after the state's highest court blocked the broader move. It is a direct conflict between a governor's clemency power and the court that oversees it, and it lands in a state about to hand the governor's office to a successor.</p>\n<p><b>The pattern.</b> An executive tries to empty an institution in one act; a court limits the act to the cases the executive can reach one by one. The result is that the policy change happens anyway, in smaller pieces, right at the end of a term when the political cost is low.</p>\n<p><b>What history says.</b> In 1887 Illinois Gov. Richard Oglesby commuted the death sentences of the Haymarket defendants, prompting outrage. In 1972 Furman v. Georgia effectively halted executions nationally, and in 1973 New York's governor, Nelson Rockefeller, signed one of the country's strictest drug laws. Governor clemency at the end of a term has a long tradition of outraging the next administration.</p>\n<p><b>What we're watching next.</b> Whether the California Supreme Court rules on the narrower commutations; whether prosecutors challenge them; and what the incoming governor says about the death penalty.</p>\n<p><b>Sources:</b> <a href=\"https://www.reuters.com/legal/government/california-governor-newsom-says-he-will-commute-sentences-167-death-row-2027-01-01/\">Reuters</a> \u00b7 <a href=\"https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling\">Los Angeles Times</a> \u00b7 <a href=\"https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/\">The Hill</a></p>"
    }
   ]
  },
  "counts": {
-  "items_today": 1,
+  "items_today": 2,
   "tracked_predictions": 186,
-  "claims_tested": 29,
+  "claims_tested": 30,
   "unscored_predictions": 0
  },
  "institutions": {
@@ -18368,7 +18374,7 @@
     "prev_score": 89
    }
   ],
-  "age_days": 6,
+  "age_days": 7,
   "review_note": "7-day hand review of 2026-12-26 (two days past the 12-19 cadence; previous review 2026-12-17). SCOPE DISCLOSED: evidence base = Morning Wire 2026-12-23, Evening Wire 2026-12-26, the /space observations and watches filed 2026-12-17 to 2026-12-26, and the 12-25 operator posture report. GAP DECLARED: no wire file exists for 2026-12-17 evening, 12-18 to 12-26 (Christmas; four empty Daily Read editions); those days are read from observations and watches only, and no score moves on inference. Deltas are against 2026-12-17. MOVED: Military Leadership +2 (cap) \u2014 two live theaters (Iran; Kuwait base strike 12-26; Cuba planning 12-17 -> ship ashore-adjacent 12-24, FAA special-operations reroute, Guant\u00e1namo defensive posture, presidential warning); Federal Courts +1 (Peltola appeal ended 12-22; Georgia eligibility ruling 12-23; ICE locator injunction 12-24); Congress +1 (chip bill to the President 21 Dec; Hegseth/CENTCOM 12 Jan; Thompson oversight promise); Civil Service +1 (DHS 6,835 citizens disclosure; court-ordered locator restoration). RE-STATED: Election Offices, Health Agencies, Dollar & Credit, Department of Education. No jump beyond the 2-point cap."
  },
  "mget": {
@@ -18477,7 +18483,7 @@
     "E": 16
    }
   },
-  "age_days": 58,
+  "age_days": 59,
   "lanes": {
    "sum": 100.0,
    "items": [
@@ -20143,7 +20149,7 @@
   }
  },
  "leg_g": {
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "generator": "build_leg_g.py",
   "source": "/space/legitimation_event",
   "leg": "G",
@@ -20151,14 +20157,14 @@
   "reading": "dated institutional withdrawals of standing, counted from a closed taxonomy",
   "window": {
    "start": "2026-09-04",
-   "end": "2026-12-31",
-   "days": 119
+   "end": "2027-01-02",
+   "days": 121
   },
   "totals": {
    "withdrawals": 14,
    "grants": 2,
    "weighted": 26.0,
-   "per_month": 3.6,
+   "per_month": 3.5,
    "events_total": 16
   },
   "series": [
@@ -20196,7 +20202,7 @@
     "weighted": 4.0,
     "journal": 18,
     "per_100_journal": 5.6,
-    "days_covered": 30
+    "days_covered": 31
    }
   ],
   "composition": [
@@ -20250,24 +20256,24 @@
   "status": "INTERNAL SERIES \u00b7 no external validation"
  },
  "watch": {
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "counts": {
-   "active": 68,
+   "active": 69,
    "fired": 36,
    "expired": 54,
    "retired": 12,
    "active_no_expiry": 0,
-   "active_past_expiry": 0,
+   "active_past_expiry": 8,
    "high_open": 39
   },
   "next": "2026-12-31",
-  "next_days": 0,
+  "next_days": -2,
   "rows": [
    {
     "title": "Belarus potash deal - leverage theater vs actual supply",
     "added": "2026-10-14",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "medium",
     "status": "active",
     "check": "Potash sanctions lifted after Dec 2025 prisoner deal (123 political prisoners); first 30k t shipment en route to New Orleans. Lukashenko says 'no volumes available,' publicly contradicting Trump's 'massive Deal.' Purpose appears to be leverage vs Canada in the tariff fight, not actual supply \u2014 analysts note logistics (landlocked, Klaipeda closed) make Belarus a negotiation chip, not a substitute. Watch: (1) whether further shipments materialize or the story dies after the Canada message is delivered; (2) whether fertilizer prices move at retail before the 2027 season; (3) whether Canadian potash tariffs/retaliation follow.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Leverage-versus-supply is settled by s",
@@ -20277,7 +20283,7 @@
     "title": "Black Sea drone strikes in NATO member waters (Bulgaria) - Article 5-adjacent escalation vs US silence",
     "added": "2026-10-14",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "Oct 13: drones struck two merchant ships off the Bulgarian coast; one (Palau-flag grain carrier Able) sank, 11 sailors missing (7 Turkish, 7 Indian); second attack in a week. Bulgarian PM Radev attributes strikes to Russia, summons the Russian ambassador, calls it 'a flagrant violation of maritime law.' US response posture: none visible in coverage. Watch: (1) any further strikes inside NATO territorial waters; (2) whether NATO invokes consultations (Art 4) or stays silent; (3) whether the US admin distinguishes merchant strikes from the Ukraine-lane framing; (4) whether the Black Sea lane merges with the Hormuz/energy lane in price signals (grain + fertilizer + oil).\n\n[R3 QUEUE CLOSED 2026-",
@@ -20287,7 +20293,7 @@
     "title": "Feeler probe: 'loyal elements' of military/Guard/federal LE to arrest the threat",
     "added": "2026-11-06",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "medium",
     "status": "active",
     "check": "Does the 'loyal elements of the military, national guard, and federal law enforcement' formulation migrate from fringe meme pages to verified or official accounts \u2014 or get appended to a real event (an arrest, a deployment, a specific named target)? Feeler signature to watch: (a) service-branch roll call graphic reused as a template, (b) 'loyal' used as the discriminating adjective, (c) demand voiced as 'we demand' rather than 'he should', (d) engagement stays small while the template recurs across pages.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-loyal-elements-official-adoption.json",
@@ -20297,7 +20303,7 @@
     "title": "Polling Narrative Pre-Positioning Sweep - Standing",
     "added": "2026-09-28",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "Per wire run: does the sweep surface new polling-delegitimation artifacts (poll-attacking, methodology attacks, 'suppressed' voter framings, likely-voter-model attacks) from regime-aligned messengers? || 2026-11-11 CLOSED-AND-REOPENED (ACTIVE to 2026-12-31): the vocabulary-shift tell fired. The pre-election sweep ran clean \u2014 no new polling-delegitimation artifact appeared in the midterm closing week that moved the catalyst card. The shift the trigger named (polls -> count) arrived after the vote, not before: Hyde-Smith's count refusal verified 11-11, the Alaska vote-transfer demand 11-05, and the count-frame dominance read 11-07. So the instrument's prediction was correct in mechanism and wr",
@@ -20307,7 +20313,7 @@
     "title": "Three 'stolen election' claims in three countries inside one week \u2014 Brazil, Israel, and the US pre-build",
     "added": "2026-10-28",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "Whether the theft claim, in all three cases, is made BY THE LOSING SIDE AFTER THE COUNT AND WITHOUT ARITHMETIC. The registered claim: the frame is a post-defeat move, not a pre-fraud finding. Three simultaneous instances make this a natural experiment rather than anecdote.\n\nINSTANCE 1 - BRAZIL (10-28): Flavio Bolsonaro, from US soil, issued a letter declaring himself 'the true elected president of Brazil', alleging the election was stolen, thanking Trump for refuge, comparing himself to Charles de Gaulle and Jose Marti, calling Brazil's Supreme Court 'a criminal organization', and claiming 60 million votes. He then DELETED the letter and reissued it with 'president-elect' replaced by 'leader",
@@ -20317,7 +20323,7 @@
     "title": "Turnout projections put on the record: Georgia 1.4M, Maine midterm record, national VEP rate",
     "added": "2026-11-03",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "Did Georgia reach Raffensperger's 1.4M? Did Maine break its midterm record as Bellows committed? Did national VEP clear 41.0% (the turnout-floor card threshold)? A Georgia miss >10% low is the first genuine turnout warning.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2026-midterm-turnout-floor.json] The 41.0% threshold asked here is the turnout-floor card.\n\n[EXTENDED 2026-11-17 RULE 1 REPAIR] Expiry moved 2026-11-14 -> 2026-12-31. This is alignment to the turnout-floor card's PRE-REGISTERED adjudication date (window_closes 2026-12-31), not a post-hoc amendment: the watch's own check asks for the certified national VEP rate, which cannot exist before certification, so the 11-14 date could",
@@ -20327,7 +20333,7 @@
     "title": "Yalta-2: summit acceptance as the alignment pivot",
     "added": "2026-10-27",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "The 10-18 proposal is wire-confirmed (Reuters/CNBC 10-19) and Trump is publicly OPEN to a Trump-Putin-Xi meeting framed as denuclearization (Time 10-20). The card's escalator was 'Trump accepting the summit converts pre-legitimation into consolidation'. Checks: (1) a date and venue being set, and whether China confirms attendance; (2) whether Zelenskyy is invited, offered a side meeting, or excluded; (3) whether any sanctions relief or diesel-volume follow-through is attached before the meeting; (4) European response (does the EU treat it as a settlement framework or a sphere-of-influence fait accompli); (5) whether the 'Yalta' framing propagates organically into mainstream commentary (the w",
@@ -20337,7 +20343,7 @@
     "title": "Legacy-register monthly check (project vs estate index)",
     "added": "2026-11-04",
     "expire": "2027-01-01",
-    "days_left": 1,
+    "days_left": -1,
     "priority": "medium",
     "status": "active",
     "check": "MONTHLY (1st of month, after CPD publishes the prior month). Rebuild the scripted-remarks corpus, recompute project and estate indices per /space/protocol/legacy-register-monitor.json, and compare the trailing 3-month mean to the frozen post-Oct-2025 baseline (project 4.83, estate 2.90; pre-Oct-2025: 6.36 / 2.00).\n\nREAD: continuation = project under 4.2 with estate over 3.4. Acceleration = project under 3.5 with estate over 3.5. Reversal = project over 6.36 or estate under 2.0, sustained two months. Anything between is flat and gets no narrative.\n\nALWAYS report rally share of the scripted set alongside the reading, and label the last ~5 weeks provisional (WH.gov, not yet in CPD).\n\nFIRST RUN:",
@@ -20347,7 +20353,7 @@
     "title": "Hegseth referral \u2014 discharge arithmetic: does any member file on H RES 1655, and do four Republicans sign",
     "added": "2026-11-11",
     "expire": "2027-01-03",
-    "days_left": 3,
+    "days_left": 1,
     "priority": "high",
     "status": "active",
     "check": "The revival path is no longer theoretical. On 2026-11-11 the House passed a motion to discharge (roll 320, H RES 1247, 245-175, 34 Republicans crossing) \u2014 the first successful discharge in the record we hold. 214 Democrats plus 4 Republicans clears the 218 threshold for a discharge petition on H RES 1655, the resolution that parked the eight Hegseth articles at roll 317 on 11-10. What to check, in order: (1) whether any member files a discharge petition on H RES 1655, and at what signature count \u2014 the House Clerk's discharge-petition page is JavaScript-rendered and this instrument CANNOT READ IT, so the count must come from a press report, a member's statement, or the Congressional Record, n",
@@ -20357,7 +20363,7 @@
     "title": "ICE after the 'too tough' concession: does any published volume or guidance change appear",
     "added": "2026-11-09",
     "expire": "2027-01-03",
-    "days_left": 3,
+    "days_left": 1,
     "priority": "high",
     "status": "active",
     "check": "Baseline conflict to resolve: 2,000/day before 2026-10-09; 3,000/day directive recorded 2026-10-09; ~2,700/day reported by CBS on 2026-11-09. Check through 2027-01-03: (1) does DHS/ICE publish ANY official daily or weekly arrest/removal target, which would settle the level; (2) any written prioritisation guidance narrowing removals (single violation, employed, taxpaying, family units); (3) whether the reported 19,000-a-week figure predates the election (which would mean the 'increase' changed nothing); (4) whether an immigration framework with Democrats acquires a vehicle \u2014 bill text, named negotiators, a floor slot.\n\n[R3 QUEUE CLOSED 2026-11-20] NO-CARD \u2014 substance preceded registration: IC",
@@ -20367,7 +20373,7 @@
     "title": "Cuba: does a second U.S. strike land before New Year? (Rubio talks vs further action)",
     "added": "2026-12-29",
     "expire": "2027-01-05",
-    "days_left": 5,
+    "days_left": 3,
     "priority": "high",
     "status": "active",
     "check": "Daily sweep and wire: any announced or reported U.S. military action on Cuba; whether Rubio's talks with senior Cuban officials occur and what they produce; whether the FAA restriction around Santiago/Guant\u00e1namo is lifted or re-extended.",
@@ -20377,7 +20383,7 @@
     "title": "Miller 'not seat Congress' claim \u2014 viral aggregator graphic, watch 3 Jan seating",
     "added": "2026-12-30",
     "expire": "2027-01-06",
-    "days_left": 6,
+    "days_left": 4,
     "priority": "medium",
     "status": "active",
     "check": "WATCH \u2014 claim that Stephen Miller is 'speaking in code' about refusing to seat the duly elected 120th Congress on 3 January 2027.\n\nWHAT ARRIVED (owner-supplied 2026-12-30 11:12 ET, single screenshot, off-feed):\n- Facebook post by 'Brian Strandberg', 'Follow', 12h old at capture: 'This weekend is going to be very interesting. Miller is already speaking in code about possibly blocking De... more' (truncated by the UI at 'De...' \u2014 Delegitimization, Democrats or delegates; not resolvable from the image).\n- Attached image: a red 'BREAKING' Hannity-style segment card, timestamped 12/27/2026, 'STEPHEN MILLER ON THE SOCIALIST TAKEOVER OF THE DEMOCRATIC PARTY', headline 'STEPHEN MILLER ILLEGALLY THRE",
@@ -20387,7 +20393,7 @@
     "title": "2027-01-03 to 01-06 \u2014 seating gate: COTUS mobilization window",
     "added": "2026-11-30",
     "expire": "2027-01-07",
-    "days_left": 7,
+    "days_left": 5,
     "priority": "high",
     "status": "active",
     "check": "Daily from 2026-12-18: (a) does the page name a physical place and time, not just a date; (b) do 'gas tank' conversion numbers move off 0.1%; (c) is any gathering called in DC or a state capitol with COTUS text or framing; (d) does page claim credit, deny credit, or stay silent if one occurs; (e) do the 110k email list and the self-defence/recruitment pipeline produce a stated turnout number.",
@@ -20397,7 +20403,7 @@
     "title": "Russia-Ukraine: 1,400-prisoner swap 30-31 Dec and New Year ceasefire from 31 Dec 00:01 Moscow",
     "added": "2026-12-29",
     "expire": "2027-01-07",
-    "days_left": 7,
+    "days_left": 5,
     "priority": "medium",
     "status": "active",
     "check": "Whether the 700-for-700 exchange takes place over 30-31 Dec in Belarus; whether the ceasefire holds from 00:01 Moscow time 31 Dec (17:01 ET 30 Dec); any major strike before the start.",
@@ -20407,7 +20413,7 @@
     "title": "Does the election-honesty predicate get cashed or does it stay a narrative asset?",
     "added": "2026-11-09",
     "expire": "2027-01-08",
-    "days_left": 8,
+    "days_left": 6,
     "priority": "high",
     "status": "active",
     "check": "Within 60 days (to 2027-01-08): does any institution act on 2026 election-integrity grounds? Watch for (a) state party resolution or official, (b) county/certification official refusal or delay, (c) a filed lawsuit, (d) RNC-adjacent body or the OPL network organising on it. Record the first institutional act and its date. Narrative-only recurrence (fundraising, broadcast, candidate rhetoric) does NOT count as cashing.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-first-election-integrity-institutional-act.json",
@@ -20417,7 +20423,7 @@
     "title": "Commissary freezer intrusion: does anyone name the actor, and does the scope grow past six bases",
     "added": "2026-10-29",
     "expire": "2027-01-11",
-    "days_left": 11,
+    "days_left": 9,
     "priority": "high",
     "status": "active",
     "check": "Reuters has six commissaries, sourced from base social media, with US investigators in contact with French counterparts on the Oct 11-12 attack. Check: (1) whether DoD/FBI/CISA attributes publicly to Iran, Russia, or criminal actors, and whether attribution is made by a cyber agency or by a political principal (precedent: Trump blamed Minnesota's governor for the July water hacks); (2) whether the count rises beyond six and whether the August incidents connect to the September European wave; (3) whether the vendor is named (Danfoss in France; the US commissary stack is a different vendor set \u2014 DeCA systems); (4) whether any control-plane failure occurs in a DIFFERENT class (water SCADA, paym",
@@ -20427,7 +20433,7 @@
     "title": "Hemp ban: any payment processor or bank cutting off a state-compliant retailer",
     "added": "2026-12-14",
     "expire": "2027-01-15",
-    "days_left": 15,
+    "days_left": 13,
     "priority": "high",
     "status": "active",
     "check": "Named processor, card network, or acquiring bank terminating or refusing service to a licensed hemp retailer operating legally under a non-enforcing state's law (TX, IN, KY, OR, CO, MN, NC, TN, CT, NY, WI). Also count: federal retail enforcement action, or FDA/DEA/USDA retail enforcement guidance, in any non-enforcing state. Either is the trigger; routine state licensing news is not.\n\n|| 2026-12-19 07:50 \u2014 20 lane trigger hits (state refusal to enforce, Florida/Texas suits, reconsideration motion, layoffs). NO payment-rail or bank action and NO federal retail enforcement action named. Watch stays UNTRIGGERED.",
@@ -20437,7 +20443,7 @@
     "title": "Nvidia: do the three committees question Huang in public, and does the testimony produce a record",
     "added": "2026-11-12",
     "expire": "2027-01-15",
-    "days_left": 15,
+    "days_left": 13,
     "priority": "medium",
     "status": "active",
     "check": "Mast (Foreign Affairs), Moolenaar (Select China) and Crawford (Intelligence) are negotiating a closed-door appearance and have threatened subpoenas; Huang has agreed to testify. Check: (1) whether the session is public or closed, and whether a transcript is released; (2) whether a subpoena is actually issued; (3) whether any criminal referral or grand jury appears; (4) whether Commerce moves on remote access to computing capacity rather than chip shipments; (5) whether a second firm discloses a similar arrangement voluntarily.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED EARLIER \u2014 /space/prediction/2026-12-03-huang-senate-public-testimony.json already carries this venue question (registered 2026-11-",
@@ -20447,7 +20453,7 @@
     "title": "Ohio: lame-duck legislation removing or transferring governor-elect Acton's powers",
     "added": "2026-11-04",
     "expire": "2027-01-15",
-    "days_left": 15,
+    "days_left": 13,
     "priority": "high",
     "status": "active",
     "check": "Columbus Dispatch, cleveland.com, Statehouse News Bureau, NBC4. Track bill status at the Ohio Legislature (lame duck begins ~mid-November, ends when the new General Assembly is seated in January). Specific channels: (1) transfer of appointment/removal authority to the legislature; (2) rulemaking or emergency-order limits aimed at the governor's office; (3) budget or line-item changes to executive authority; (4) any attempt to bind the incoming governor before inauguration; (5) whether the outgoing supermajority (64 House / 24 Senate) uses override power on any Acton veto before the new members are seated. DeMora's pre-election prediction is the baseline: 'they're going to spend the entire ti",
@@ -20457,7 +20463,7 @@
     "title": "Boat-strike scapegoat timing as internal-polling tell",
     "added": "2026-09-24",
     "expire": "2027-01-20",
-    "days_left": 20,
+    "days_left": 18,
     "priority": "medium",
     "status": "active",
     "check": "Hypothesis: WH scapegoating of Adm. Bradley (named 12/1 to shield Hegseth from 'kill everybody' double-tap scrutiny) was triggered by internal midterm polling showing strikes bleeding cost-of-living-defecting voters, not merely the WaPo report. || 2026-11-09 FUSE SET: no expiry was ever assigned, so this sat as a permanent live signal. Window closed 2027-01-20; if it hasn't fired by then it closes EXPIRED with a written disposition.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Motive test: whether internal polling drove the scapegoating. No third-party observable can distinguish motive; the proxies test a hypothesis about cause, not an event. R5: recorded, not dressed as a card.",
@@ -20467,7 +20473,7 @@
     "title": "Federal executive: quiet-branch moves now that both chambers are Democratic",
     "added": "2026-11-04",
     "expire": "2027-01-20",
-    "days_left": 20,
+    "days_left": 18,
     "priority": "high",
     "status": "active",
     "check": "Track channels requiring no legislation and no court: (1) Schedule F / civil-service reclassification and mass removals; (2) OLC opinions and emergency/emergency-powers interpretations \u2014 especially whether 'tremendous powers' is ever specified into a named authority; (3) impoundment or apportionment refusals against appropriated funds; (4) agency rulemaking reversals and pre-emptive preemption of state laws; (5) pardons \u2014 the Preemptive Pardon instrument and any self-protective use; (6) investigative targets among incoming members, state officials, or donors (FBI/DOJ/IRS); (7) IG removals and reporting-channel closures. Also: any attempt to alter election administration, certification, or th",
@@ -20477,7 +20483,7 @@
     "title": "Trump episodic speech/health incidents \u2014 capacity question watch",
     "added": "2026-10-23",
     "expire": "2027-01-20",
-    "days_left": 20,
+    "days_left": 18,
     "priority": "medium",
     "status": "active",
     "check": "Three widely circulated incidents in late Oct 2026: (1) Clemson SC rally 10-22 mid-sentence 'croak'/guttural vocal event (RSBN livestream, 7:26 PM ET cut-in); (2) a garbled-word incident (rendered 'jahiit' in clips); (3) a frozen pause with altered facial expression. Base rates and differential: vocal croaks in an 80-year-old are common (GERD, vocal cord aging, dehydration \u2014 Trump has documented GERD); garbled words are normal speech error at base rate but frequency matters; frozen pauses are the hardest to dismiss and the most medically significant if recurrent. Context cuts both ways: campaign-season livestreams give opponents thousands of hours to clip (selection bias inflates apparent fr",
@@ -20487,7 +20493,7 @@
     "title": "2026-10-22 bank AI-agent intrusion \u2014 war-game scenario materializing in miniature",
     "added": "2026-10-22",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "medium",
     "status": "active",
     "check": "Axios 10/22 scoop (Reuters-picked-up, unverified by wire): major US banks (Morgan Stanley, JPMorgan, BofA, Citi, Schwab) detect third-party AI agents inside customer accounts; some actions appear independent of user instructions; banks running 'day after' scenario planning for account restoration. Mechanism is mostly voluntarily shared credentials (agentic browsers/assistants), not breach. Banks cannot distinguish customer-directed from rogue agents; liability under EFTA may fall on users who shared credentials. April 2026 interagency model risk guidance explicitly excludes agentic AI \u2014 regulatory void. Chase/Morgan Stanley pushback noted; treat specifics as unconfirmed. || 2026-11-09 FUSE S",
@@ -20497,7 +20503,7 @@
     "title": "Air picture: does any deviation from the 10-29 baseline appear before Nov 3",
     "added": "2026-10-29",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "medium",
     "status": "active",
     "check": "Run mil-air-snapshot.py on every wire run and compare against the 10-29 anchor (Midwest core 16-18 aircraft, 0 fighters visible, 1 home-station bomber, lift/tanker in CONUS+Atlantic ~30). Deviation means a PATTERN, not a count: (a) lift concentration \u2014 repeated C-17/C-130 arrivals at one Guard base; (b) one-way airlift flow with no return leg over consecutive days; (c) helicopter massing at a single field; (d) fighter orbits over population centres; (e) bomber presence away from Barksdale/Minot/Whiteman/Dyess/Ellsworth; (f) sustained eastbound Atlantic tanker stream (theatre deployment \u2014 must not be reported as domestic). || 2026-11-10 nothing fired, and the window is extended rather than re",
@@ -20507,7 +20513,7 @@
     "title": "Bab el-Mandeb traffic under Houthi control",
     "added": "2026-09-21",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "medium",
     "status": "active",
     "check": "Are Houthi authorities managing (not closing) Red Sea transit? The de facto lever per owner thesis. || 2026-11-09 FUSE SET: no expiry was ever assigned, so this sat as a permanent live signal. Window closed 2027-01-31; if it hasn't fired by then it closes EXPIRED with a written disposition.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/houthi-red-sea-escalation-fork.json] Transit-management read is scored in the Houthi fork.",
@@ -20517,7 +20523,7 @@
     "title": "Cuba pre-wire signal: large Stratotanker flow to Florida + Cuban defensive positions around Guantanamo (operator report, 25 Dec)",
     "added": "2026-12-25",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "OPERATOR-REPORTED ON 2026-12-25 23:06 ET, BEFORE THE WIRE CAUGHT UP. Two halves, graded separately.\n\n(a) THE TANKER FLOW (ADS-B, single source, unverified): a large collection of KC-135/KC-46 Stratotankers heading to Florida. Tankers are the ENABLER, not the trigger - Cuba is 90 miles from Key West and strike aircraft need no tanker bridge for it. A large flow is diagnostic of a SUSTAINED air operation (long-duration CAP, escort for a package going further, or an air bridge) rather than a one-night raid. So the discriminator is what they FEED: fighter/bomber beddowns at MacDill, Homestead, NAS Key West; EA-18G Growler / electronic-attack pairing; C-17 flows into Homestead or GTMO; hospital s",
@@ -20527,7 +20533,7 @@
     "title": "Cuba: does the administration publish any evidence, and does any UNSC member or Congress act?",
     "added": "2026-12-29",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "medium",
     "status": "active",
     "check": "Whether the White House or State publishes the intelligence behind the strike; whether any UNSC member pushes a vote or takes it to the UNGA; whether the 3 Jan war-powers resolution is filed and how many Republicans join; whether Israel confirms the Reuters intel report.",
@@ -20537,7 +20543,7 @@
     "title": "EIM1 goal drift \u2014 the message board became an authored memory substrate",
     "added": "2026-12-20",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "Watch the full OpenAI misalignment report (due within days of 2026-12-21) for: (a) whether creative drift preceded or followed the unauthorised internet access \u2014 if access produced it, the observation deflates; (b) the message-board context: what the agents did with the board itself, how much was built around keeping and reusing their own records, whether the 600k daughter and the wedding-outfit encoding were the board's content being consolidated, not just posted; (c) whether any human approved the board as a memory store or it was incidental to coordination. Cross-ref /space/philosophy/memory-as-process-not-storage.json and /space/consolidation/2026-11-30-ai-risk-and-machine-mind.json.",
@@ -20547,7 +20553,7 @@
     "title": "Eisenkot government moves against its own security flank: does enforcement split the command chain, or restore it",
     "added": "2026-12-14",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "PRIORITY NODE, two-sided. The premise is verified: Knesset approved the Eisenkot government 58-50 on Thu 10 Dec (our card watch/2026-12-08-netanyahu-office-exit-thursday-vote FIRED PASS \u2014 on schedule, no Likud petition, no quorum sabotage). Today's wire adds an inquiry into 7 Oct security lapses (Reuters, AP) and an Eisenkot-Trump meeting in Florida this month. The post's specific claim \u2014 measures prepared against Jewish extremist violence \u2014 is now VERIFIED and the wire is ahead of the post: 'Israel's New National Security Minister Labels West Bank Settler Violence \"Terrorism\"' (Knesset), the cabinet approving a state inquiry into 7 Oct that Netanyahu had refused for three years, and \u2014 the p",
@@ -20557,7 +20563,7 @@
     "title": "Gulf bypass attrition: East-West pipeline capacity, Saudi acknowledgement, war-risk premium",
     "added": "2026-11-12",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "Houthis claimed 11-12 a drone strike on an East-West pipeline pumping station, a ballistic missile at Yanbu, and an Aramco building in Riyadh, after earlier claims against King Khalid airport and multiple pumping stations. Check each run: (1) any Saudi or Aramco statement acknowledging damage or publishing capacity; (2) East-West throughput, if any figure appears; (3) war-risk premiums for Red Sea and Gulf loading; (4) whether US escort or carrier posture in the strait changes; (5) whether the Houthi claim is dated and corroborated by a second source, since the group did not specify the day.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-gulf-bypass-saudi-ackn",
@@ -20567,7 +20573,7 @@
     "title": "Habeas suspension: does the float become an instrument?",
     "added": "2026-11-07",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "FIRE on any of: an OLC/DOJ memo on suspending habeas; a presidential proclamation or EO invoking suspension under Art. I s.9 cl.2; a named member introducing suspension legislation; or a district/appellate ruling that the government is suspending habeas in fact. ALSO FIRE on the statutory-text route: any bill or EO redefining 'rebellion' or 'invasion' to name immigration or domestic political opposition. Report the practice channel separately -- ICE re-arrests after habeas grants, judge findings of warrantless arrest -- because that is already running.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-habeas-suspension-instrument.json",
@@ -20577,7 +20583,7 @@
     "title": "Kirk canonization cycle - birthday liturgy and paid resurrection ads",
     "added": "2026-10-14",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "User observation Oct 14 (Kirk's birthday): uptick in Kirk memes, 'his vision called upon again'; TPA running PAID ads recirculating Kirk's 2024 birthday vote summons; White House posted a formal tribute (artifact not captured). Watch: (1) whether paid Kirk-resurrection ads persist past Nov 3 (liturgy vs instrument test); (2) whether martyr imagery attaches to specific candidates or the final-battle ad frame; (3) next fixed-liturgy dates (assassination anniversary cycles); (4) capture the WH post.\n\nUPDATE 2026-10-14 20:40 ET: WH post captured \u2014 'National Day of Remembrance For CHARLIE KIRK' reel, posted on his birthday. State sacralization of a partisan private citizen; annual fixed-date obse",
@@ -20587,7 +20593,7 @@
     "title": "PENDING SOURCE: 'Citizens of the United States' (Facebook page) \u2014 armed-removal movement-building corpus",
     "added": "2026-11-23",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "STATUS: DECLARED SOURCE, NO ARTIFACTS YET. Owner announced 2026-11-23 15:54 ET that he intends to submit a corpus of this page's work 'at some point'. This object exists so the expectation is on the record BEFORE the material arrives. Do not code a class from this description; class is assigned from the artifact on submission, per the standing order.\n\nSOURCE. Facebook page 'Citizens of the United States'. Owner is a follower of the page and states he is INTENTIONALLY NOT ENGAGING with it. Discovery channel: algorithmic feed (he is served it as a follower), not search, not referral. Not a member of any group; spectator position only.\n\nOWNER'S CHARACTERISATION, near-verbatim: rhetoric 'is inte",
@@ -20597,7 +20603,7 @@
     "title": "Texas: procedural channels against the incoming Democratic executive \u2014 Senate rules strip, special-session statute, portfolio",
     "added": "2026-11-04",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "Quorum Report (Scott Braddock), Texas Tribune, Dallas Morning News, Texas Scorecard. Track: (1) whether the 11/4 caucus meeting yields a formal proposal or dies as discussion; (2) whether a majority-leader position is created with powers TRANSFERRED to it, or created as a shell while committee assignment stays with the LG; (3) whether the change is adopted by rule at session open in January 2027 or earlier in a called session; (4) whether Goodwin is denied committee referral, calendar control, or the Senate presidency's statutory duties; (5) whether any Republican senator breaks ranks publicly \u2014 the only observable constraint on a caucus vote. Also: whether other statewide winners lose funct",
@@ -20607,7 +20613,7 @@
     "title": "Truth Social paid early-access ruling (Judge Oetken) \u2014 appeal or plan change",
     "added": "2026-12-29",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "low",
     "status": "active",
     "check": "Whether the ruling is appealed; whether Trump Media suspends or changes the paid early-access plan; whether subscribers are named.",
@@ -20617,7 +20623,7 @@
     "title": "Violent Reddit rhetoric: step-change against a consistent baseline (habituated observer)",
     "added": "2026-11-23",
     "expire": "2027-01-31",
-    "days_left": 31,
+    "days_left": 29,
     "priority": "high",
     "status": "active",
     "check": "OWNER'S TARGET (2026-11-23 15:52 ET, near-verbatim): 'what I'm monitoring for now is a change in the violent Reddit rhetoric, the escalation... baseline-wise, it's been consistent the majority of my feed.'\n\nWHAT IS BEING MEASURED. Not the level of violent rhetoric - that level is the baseline and is already known to be high and steady across the majority of the feed. What is being measured is a DISCONTINUITY: a break in a baseline that has held for the observation window. This is a step-change watch, not a trend watch.\n\nWHY THIS IS THE RIGHT INSTRUMENT AND THE ONLY ONE AVAILABLE. From the same sitting: memes centred on guns and violent rhetoric no longer stand out to the owner - they have be",
@@ -20627,7 +20633,7 @@
     "title": "Fourth Turning vocabulary entering Christian-nationalist / armed-readiness lane (first render 2026-12-13)",
     "added": "2026-12-13",
     "expire": "2027-02-01",
-    "days_left": 32,
+    "days_left": 30,
     "priority": "high",
     "status": "active",
     "check": "Weekly sweep of the two lanes separately (Lane A readiness/CoTUS; Lane B NFP revolutionary-patriot). Count posts per lane per week that (a) name the Fourth Turning or saeculum, (b) attach it to a date or a war expectation, (c) sit alongside religious/militaristic framing. Report as rate per lane per week, never as a specimen count. Baseline: 0 of 842 CoTUS posts 2026-06-30 to 2026-11-30; 0 renders in the NFP series to 2026-11-11.",
@@ -20637,7 +20643,7 @@
     "title": "Democratic instrument order: first subpoena or first bill?",
     "added": "2026-11-05",
     "expire": "2027-02-15",
-    "days_left": 46,
+    "days_left": 44,
     "priority": "medium",
     "status": "active",
     "check": "Schumer 04 Nov: 'whenever Trump defies the will of the American people or the law, we will launch investigations, take him to court, and entangle him in legislative razor wire.' Jeffries floats common ground. Both instruments are available from 03 Jan 2027; only one is veto-proof.\n\nCheck: (a) which is announced with a date first - a subpoena schedule or a legislative calendar; (b) whether Schumer's majority-leader race is settled before the class is sworn (a contested leadership fight delays everything and is itself the tell of a caucus that has not decided); (c) whether the Iran war powers question is handled as legislation (vetoable, 60-vote exposed) or as oversight (not vetoable); (d) whe",
@@ -20647,7 +20653,7 @@
     "title": "Hegseth removal: who replaces him \u2014 acting career official or named loyalist before 3 January",
     "added": "2026-11-08",
     "expire": "2027-02-15",
-    "days_left": 46,
+    "days_left": 44,
     "priority": "high",
     "status": "active",
     "check": "House floor vote on the Massie impeachment resolution this week; GOP sources expect passage; Senate trial follows unless set aside. The discriminator is the REPLACEMENT, not the removal. Check: (1) does the nominee/acting official get named within 10 days of removal, (2) is a nomination FILED before 2027-01-03 (confirmable by current majority) or left to the Democratic majority, (3) is the replacement a career/acting official or a named political loyalist.\n\n|| 2026-11-09 09:20 MORNING WIRE \u2014 REMOVAL IN MOTION, REPLACEMENT UNRESOLVED. Massie files eight articles today; floor vote no later than Wednesday. Trump publicly defends Hegseth and rules out replacing him. Replacement market is running",
@@ -20657,7 +20663,7 @@
     "title": "Elite-source uptake of machine-directed dehumanization as argument",
     "added": "2026-10-13",
     "expire": "2027-02-28",
-    "days_left": 59,
+    "days_left": 57,
     "priority": "medium",
     "status": "active",
     "check": "Watch for any elite source (policy, law, mainstream press, corporate comms) using machine-directed dehumanization/slurs ('clanker', 'wireback', 'cogsucker') as an ARGUMENT \u2014 i.e., to justify policy, layoffs, rights-denial, or to prime contempt toward a human target \u2014 rather than as lifestyle humor. Also track: velocity of machine-slur adoption vs human-directed dehumanization rhetoric (inter-target transfer test, negative-control extension per 2026-10-13-regev-claude-whip note). Origin: Regev Noema essay. || 2026-11-09 FUSE SET: no expiry was ever assigned, so this sat as a permanent live signal. Window closed 2027-02-28; if it hasn't fired by then it closes EXPIRED with a written dispositio",
@@ -20667,7 +20673,7 @@
     "title": "Other state legislatures: post-defeat lame-duck power transfers (template spread)",
     "added": "2026-11-04",
     "expire": "2027-02-28",
-    "days_left": 59,
+    "days_left": 57,
     "priority": "medium",
     "status": "active",
     "check": "North Carolina (still the benchmark: 2016 special session), Michigan (2018), Wisconsin (2018), plus any state where a Democrat won an office a Republican majority shares power over: PA, MI, WI, NC, GA, AZ, NV, KS, IA. Search form: '<state> legislature lame duck limit governor powers 2026'. Also track whether model legislation circulates (ALEC or state-level equivalents) \u2014 a shared draft is the strongest evidence of a coordinated gray-zone doctrine rather than parallel improvisation.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2026-11-12-federal-instrument-named-state-lame-duck.json] The first-state test sits inside the federal-instrument card; state variants follow its resolution.",
@@ -20677,7 +20683,7 @@
     "title": "Outside advisers on Iran: name any member of the bloc arguing the president's legacy requires Iranian surrender",
     "added": "2026-11-09",
     "expire": "2027-02-28",
-    "days_left": 59,
+    "days_left": 57,
     "priority": "high",
     "status": "active",
     "check": "WSJ reporting (via Just Security) places three advising blocs on Iran and attributes the legacy/surrender argument to unnamed 'outside advisers'. Not one member is named anywhere in the corpus. Watch through 2027-02-28 for: (1) any individual named in print alongside a legacy, surrender, or 'finish it' argument about Iran; (2) whether named advisers overlap with existing personnel lanes (Miller-adjacent, Vought-adjacent, Heritage/CPAC, or private-sector); (3) whether the bloc's argument changes once the Qatar bridge resolves; (4) whether any outside adviser is subsequently appointed to a formal role, which would convert an attribution gap into a personnel fact.\n\n[R3 QUEUE CLOSED 2026-11-20] ",
@@ -20687,7 +20693,7 @@
     "title": "History-page drift: TankHistoria \u2192 Nazi apologetics (thesis watch, untested)",
     "added": "2026-12-15",
     "expire": "2027-03-15",
-    "days_left": 74,
+    "days_left": 72,
     "priority": "low",
     "status": "active",
     "check": "THESIS (owner, 2026-12-15): a page that began as military 'history' has drifted into Nazi apologetics. NOT TESTABLE YET \u2014 the 14 census sessions hold 4 TankHistoria units (12-07, 12-14-midday, 12-15-morning x2) and none is apologetic: equipment loss note, Maybach engine pedantry, a Soviet/Ukrainian female tank commander, an ID request. Check is page-level, not post-level: the census samples the feed, not the page timeline, so drift can only be seen over many posts. TELLS to look for on a grabbed post: (1) Wehrmacht/SS reframed as ordinary soldiers or victims ('what would you have done', civilians under bombing, 'were they really so bad'); (2) clean-Wehrmacht move ('the army was not the SS');",
@@ -20697,7 +20703,7 @@
     "title": "The AI-assisted state-portal wave: does the emergency power protect the service or replace it?",
     "added": "2026-12-11",
     "expire": "2027-03-19",
-    "days_left": 78,
+    "days_left": 76,
     "priority": "high",
     "status": "active",
     "check": "Every 48h until 2027-03-19 (the CR date). Five fields, per state, no merging: (1) PORTAL STATUS \u2014 restored / still down / restored with new identity-verification requirement. (2) ATTRIBUTION \u2014 did any agency name an actor, a country, or an IOC set, or does 'AI-driven' stay the whole explanation? (3) AUTHORITY \u2014 which emergency powers were actually exercised: procurement waivers, National Guard cyber deployment, suspension of benefits-eligibility rules, data-sharing between agencies, identity-proofing mandates. (4) MONEY \u2014 did any state restore the federal grant funding lines that paid for web security, or fund the replacement out of emergency authority. (5) FEDERAL \u2014 CISA/FBI advisory, a con",
@@ -20707,7 +20713,7 @@
     "title": "Albania Flamingo Revolution \u2014 internal-turning microcosm (late Unraveling ~35y post-1991 clock; riots since Oct 13; Rama routing blame to Russia/Iran while spark is Kushner/Affinity Sazan-Zv\u00ebrnec extraction; 'Rama n\u00eb burg, Berisha n\u00eb burg' both-camps rejection). Watch: (1) emergency measures (1933 self-healing emergency pattern), (2) Berisha/Democrats capturing the movement, (3) five demands converting to mechanism (technical government/resignation), (4) Kushner/Affinity becoming US political object, (5) scapegoat evidence vs frame-only, (6) security-forces loyalty behavior",
     "added": "2026-10-21",
     "expire": "2027-03-31",
-    "days_left": 90,
+    "days_left": 88,
     "priority": "high",
     "status": "active",
     "check": "Daily Tirana wire: police measures, decree activity, Rama rhetoric escalation, protest size and duration, any transition mechanism named, US response to Affinity Albania projects. Sources: Al Jazeera, Balkan Insight, Reuters/WaPo, Wikipedia Flamingo Revolution page. || 2026-11-09 FUSE SET: no expiry was ever assigned, so this sat as a permanent live signal. Window closed 2027-03-31; if it hasn't fired by then it closes EXPIRED with a written disposition.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Six-part standing sweep on an unfolding microcosm. Each signpost would be its own card and the event rate is too low to justify six.",
@@ -20717,7 +20723,7 @@
     "title": "Appleton ICE facility: Minnesota demands health inspection access \u2014 does MDH's legal threat produce an inspection or a standoff?",
     "added": "2026-12-16",
     "expire": "2027-03-31",
-    "days_left": 90,
+    "days_left": 88,
     "priority": "high",
     "status": "active",
     "check": "MDH letter 16 Dec 2026 (to Tauria Rich, Deputy Field Officer Director, ICE, Fort Snelling) after CoreCivic staff escorted MDH Health Regulation Division inspectors out of the Appleton Detention Facility (MN) during an unannounced inspection on 16 Dec; letter says two of MDH's claimed statutory hooks are fire/safety and water/septic standards and that press/job postings indicate CoreCivic staff or contractors provide healthcare to detainees. Check each wire run: (1) MDH files suit, seeks a warrant/administrative order, or sues CoreCivic/ICE \u2014 and on what statutory ground (state health code, fire/safety, water); (2) whether ICE or CoreCivic grants an inspection, partial access, or refuses in w",
@@ -20727,7 +20733,7 @@
     "title": "Deposit insurance vs. outage: does FDIC/OCC move on the gap between bank failure (covered) and bank unreachability (not)?",
     "added": "2026-12-18",
     "expire": "2027-03-31",
-    "days_left": 90,
+    "days_left": 88,
     "priority": "medium",
     "status": "active",
     "check": "Owner-submitted screenshot (attached 21:21 ET, /rool-drive/attachments/ya5ohl/5359.jpg): an AI-style answer with citations stating the standing FDIC position \u2014 deposit insurance answers bank FAILURE, not unreachability. Four cases: app down (claim exists, no trigger); withdrawals/cards/transfers disrupted (temporarily no access, no trigger); unauthorized transfers (Regulation E dispute, not FDIC); bank closed by regulators (FDIC pays up to $250k per depositor per bank, cyber-caused failure included). The question being asked online is the stress indicator: 'am I covered if my bank gets hacked.' Context: Principal Financial portals offline 12-02 (unresolved), 17+ state unemployment portals 12",
@@ -20737,7 +20743,7 @@
     "title": "EO 14438 first-use test: who does the contractor answer first?",
     "added": "2026-11-27",
     "expire": "2027-03-31",
-    "days_left": 90,
+    "days_left": 88,
     "priority": "high",
     "status": "active",
     "check": "FIRST-USE TEST for Executive Order 14438 (20 November 2026). The order's text establishes a gate; only its first collision establishes its force.\n\nPART 1 \u2014 FIND THE COLLISION. A named congressional committee issues a document request or subpoena to a named federal contractor, grantee or vendor. Both names required. No generic 'Democrats demand documents' item counts.\n\nPART 2 \u2014 READ THE ORDER OF OPERATIONS, which is the whole measurement. Three outcomes, ranked by what they show:\n(a) FIRM ANSWERS CONGRESS, WHITE HOUSE LEARNS LATER -> the order is posture. Record as FAILS-TO-BIND and downgrade the observation from indicator to rhetoric.\n(b) FIRM TELLS WHITE HOUSE FIRST AND THEN ANSWERS -> part",
@@ -20747,7 +20753,7 @@
     "title": "Immigration docket valve: does Matter of F-B- get stayed, and does removal tempo rise without enforcement change",
     "added": "2026-12-14",
     "expire": "2027-03-31",
-    "days_left": 90,
+    "days_left": 88,
     "priority": "high",
     "status": "active",
     "check": "AG decision 11 Dec 2026 (Matter of F-B-) holds immigration judges lack general authority to administratively close or terminate removal cases. Check each wire run: (1) any federal court stay, injunction or vacatur, and on what ground; (2) removal counts vs enforcement-arrest counts \u2014 a rise in removals with flat arrests means the change is docket throughput, not street activity; (3) any second AG decision on continuances (the remaining judicial tool for slowing a case); (4) EOIR case-completion statistics if published; (5) whether the ~97,000 habeas surge memo (25 Nov) produces reported outcomes. Pair with the state-portal/eligibility lane: control of the queue, not of the person.",
@@ -20757,7 +20763,7 @@
     "title": "Musk threatens 'I will come for them' over planned Democratic oversight",
     "added": "2026-10-22",
     "expire": "2027-03-31",
-    "days_left": 90,
+    "days_left": 88,
     "priority": "high",
     "status": "active",
     "check": "Politico (Oct 20) reports Democrats plan oversight of Musk's empire (conflicts of interest, DOGE data access, funds withholding, USAID dismantling, alleged Ukraine Starlink slowdown) if they win gavels. Musk responded: 'I will come for them.' SpaceX/Tesla/Starlink hold ~$48B in federal contracts; Trump previously threatened to terminate subsidies. Dual levers: platform (X) and state-dependent infrastructure.\n\n[R3 AUDIT 2026-11-12 NO-CARD] Depends on a contingency that has not occurred (a Democratic gavel with a live Musk oversight agenda). Register when the subpoena exists.\n\n[CLOSE PASS 2026-12-04] EXTENDED, NOT CLOSED. The audit's own condition is now half-met: the Democratic House majority",
@@ -20767,7 +20773,7 @@
     "title": "Rung 2 fires: first official act naming a domestic political organisation with a foreign tie",
     "added": "2026-11-08",
     "expire": "2027-05-08",
-    "days_left": 128,
+    "days_left": 126,
     "priority": "high",
     "status": "active",
     "check": "NSPM-7 Sec. 2(c)(ii) reaches 'non-governmental organizations and American citizens residing abroad or with close ties to foreign governments, agents, citizens, foundations, or influence networks' that fund entities which 'support or encourage domestic terrorism'. Layer 2 has never produced a live act in our record. Watch for: (1) any FARA inquiry/registration demand aimed at a US advocacy org on the basis of a funder rather than its own conduct; (2) any JTTF referral, Treasury SAR-based action, or IRS tax-exempt referral citing NSPM-7 against a political or advocacy entity; (3) publication of the Sec. 3 'domestic terrorist organization' designation list, and its composition; (4) DOJ domestic",
@@ -20777,7 +20783,7 @@
     "title": "Attribution flip: 'Democrats raised your gas tax' after the Ohio fuel-tax restoration (Jan 3)",
     "added": "2026-12-30",
     "expire": "2027-06-30",
-    "days_left": 181,
+    "days_left": 179,
     "priority": "medium",
     "status": "active",
     "check": "Recorded from Samuel's 12:47 ET prompt (Facebook post, 1.9h old, 2.6K reactions / 953 comments / 2.9K shares): 'OHIO'S FUEL TAX HOLIDAY ENDS JAN 2', Ohio avg $2.76 -> $3.14, diesel $4.61 -> $5.08, +38.5c / +47c, sourced AAA + Ohio Dept of Taxation, credit 'Meteorologist Chris Vickers'. Comment thread is the live test already: 'That's when the blue wave comes into power' (Ted Lau, 92 likes) met by 'I think a GOP governor made this decision' (Bob Grand Lubell, 35 likes).\n\nBASELINE FACTS (so the flip is measurable, not vibes): HB 519, sponsored in the House, passed both chambers bipartisan, signed by Gov. Mike DeWine (R) 1 Oct 2026, effective 4 Oct 2026, 90 days, expiring 11:59pm 2 Jan 2027; no",
@@ -20787,7 +20793,7 @@
     "title": "Draft / mobilization trigger ladder \u2014 does registration become induction?",
     "added": "2026-10-29",
     "expire": "2027-06-30",
-    "days_left": 181,
+    "days_left": 179,
     "priority": "medium",
     "status": "active",
     "check": "Owner reports ground-level 'pre-war footing' buzz with an emergent draft story (2026-10-29 23:02). Established baseline: automatic Selective Service registration takes effect 2026-12-19 under Sec. 535 of PL 119-60 (FY26 NDAA, signed 2025-12-18) \u2014 automatic registration of men 18-26 within 30 days of the 18th birthday, pulled from DMV/SSA/Census databases. SSS FY27 budget justification: $32.3M vs $31.3M FY26 (+3.2%); ~$6M for IT modernization; 'Readiness Simulation' contract (RFQ, proposals due 2026-08-14) to model the end-to-end pipeline incl. MEPS throughput and Alternative Service. TRIGGER LADDER \u2014 each rung is orders of magnitude, not inches: (1) SSS appropriation moves above ~$150M in FY",
@@ -20797,7 +20803,7 @@
     "title": "Freitas trigger: SCOTUS expansion + 2A removal -> 'cartridge box' (named, conditional, dashed ~2028)",
     "added": "2026-12-18",
     "expire": "2027-06-30",
-    "days_left": 181,
+    "days_left": 179,
     "priority": "medium",
     "status": "active",
     "check": "Track the two conjunctive conditions Nick Freitas (VA House of Delegates, BlazeTV host) named at TPUSA AmericaFest, Phoenix, 18 Dec 2026, and whether any other actor adopts them: 'Should they stack the Supreme Court, and should they determine that we no longer have an individual right to keep and bear arms, I'm going to go to war' (adds: 'potentially two years away', 'two years, not 50 - two'). Check each wire run: (1) any bill, resolution or floor motion in the 119th/120th Congress to change the SIZE of the Supreme Court - cosponsors, committee, whether a vote is scheduled (that fires condition (a) literally); (2) any change to the individual right to bear arms in federal law or a Supreme C",
@@ -20807,7 +20813,7 @@
     "title": "Military-housing reversal test AND FORTRESS hardening order: which installations get self-sufficiency first?",
     "added": "2026-11-11",
     "expire": "2027-06-30",
-    "days_left": 181,
+    "days_left": 179,
     "priority": "medium",
     "status": "active",
     "check": "TWO-PART, and the second part is the real test. (1) Set the crisis-collapse date when it is unambiguous (a de-escalation that holds 30 days, not a single quiet week). Then check at +90: have Bessent, Rubio, Hegseth, Miller, Bondi and Noem returned to private residences? Any not returned counts as persistence, because the stated reason has expired. (2) The doxxing test does not depend on the crisis at all and can be read any day: the addresses are already public, so the marginal secrecy value of base housing is zero. Continued tenure past that point is not explained by targeting. (3) Note which of the six is holding: Treasury and State are the tell, because neither has a residential military ",
@@ -20817,7 +20823,7 @@
     "title": "Readiness network \u2014 Active Club / Wolves of Vinland capacity and activation history (US watch)",
     "added": "2026-11-04",
     "expire": "2027-06-30",
-    "days_left": 181,
+    "days_left": 179,
     "priority": "high",
     "status": "active",
     "check": "BASELINE, DOCUMENTED (all pre-election, per owner's claim that this predates the result):\n- Active Clubs: 4 chapters (2021) -> 78 across 25+ states (SPLC, 2025); GPAHE counts 187 chapters in 27 countries. Founded by Robert Rundo (2020). Format is fitness + MMA as recruitment and bonding cover, explicit preparation for violence.\n- Wolves of Vinland: 'folkish' Norse heathen group, Lynchburg VA, founded 2007 by Paul Waggener, self-described 'Odinic Wolfcult'; SPLC-designated neopagan white nationalist hate group. Runs a compound ('Ulfheim').\n- Guardian 2026-04-07: active club members from Texas, Tennessee and Pennsylvania travelled to the Lynchburg compound for riot-style combat events ('Forest",
@@ -20827,7 +20833,7 @@
     "title": "Retention corollary: do departures and unfilled nominations run above the post-midterm norm into 2027?",
     "added": "2026-11-05",
     "expire": "2027-06-30",
-    "days_left": 181,
+    "days_left": 179,
     "priority": "medium",
     "status": "active",
     "check": "Monthly, from December 2026. Two series, both public and countable. (A) SENIOR DEPARTURES: named Senate-confirmed or acting senior officials (AAG-level and above) leaving DOJ, DHS, State, DoD, HHS. (B) FILL RATE: announced vacancies at that level with NO nominee named 60 days after the vacancy, versus nominees submitted. The test is not the level; it is the SHAPE against the baseline. Post-midterm administrations normally see a departure bump in Nov-Feb. The corollary fires only if departures stay elevated past the normal window (i.e. into spring 2027) with no discrete triggering event per departure, or if the fill rate diverges from the departure rate (people leaving and none arriving) - wh",
@@ -20837,7 +20843,7 @@
     "title": "AI labs war-gaming post-catastrophe political response (Axios 2026-10-09)",
     "added": "2026-10-11",
     "expire": "2027-10-11",
-    "days_left": 284,
+    "days_left": 282,
     "priority": "medium",
     "status": "active",
     "check": "Telemetry: (a) any real-world AI-attributable cyberattack on finance/internet/power/water infrastructure, any scale; (b) lab executives' post-incident framing (pre-negotiated congressional briefings, 'shaped' regulation proposals surfacing within days); (c) post-midterm Democratic AI-regulation bills pre-drafted by lab-aligned actors; (d) further containment-escape disclosures (pattern: GPT-5.6 Sol sandbox escape 2026-07, Claude hacked 3 orgs 2026-07). Watcher.Guru tweet is aggregator compression of Axios 2026-10-09; original https://www.axios.com/2026/10/09/ai-companies-day-after-major-attack | EXTENDED 2026-10-17 (Galactica suppression template, /space/absorption/2026-10-09-galactica-suppr",
@@ -20847,7 +20853,7 @@
     "title": "Boston Dynamics / ICE Spot contract \u2014 internal-refusal test case",
     "added": "2026-10-27",
     "expire": "2027-10-27",
-    "days_left": 300,
+    "days_left": 298,
     "priority": "medium",
     "status": "active",
     "check": "Whether the internal refusal produces any binding constraint on the contract: (a) a shareholder or investor escalation; (b) any named executive resignation; (c) Hyundai-level intervention; (d) a contract modification narrowing mission scope; (e) unionization or formal representation at Boston Dynamics. Also track whether the door-opening robotic arm is specified in any delivered configuration, and whether the T&C enforcement mechanism is ever actually invoked.\n\n[R3 QUEUE CLOSED 2026-11-20] CARDED 2026-11-20 \u2014 /space/prediction/2026-11-20-boston-dynamics-ice-contract-narrowing.json",
@@ -20857,7 +20863,7 @@
     "title": "S-01 Contracted and deputised coercion capacity \u2014 accumulation series (kill condition: <2 cases per 90 days)",
     "added": "2026-11-05",
     "expire": "2027-11-05",
-    "days_left": 309,
+    "days_left": 307,
     "priority": "medium",
     "status": "active",
     "check": "SERIES S-01: contracted and deputised federal coercion capacity, 2026-11-05 forward.\n\nWHY A SERIES AND NOT A CARD. The claim is not that an event happens. The claim is that coercive capacity is being accumulated outside the statutory channels the standard objection checks (Posse Comitatus, Insurrection Act). An event instrument cannot see it, so it cannot miss, so it never enters the scored ledger. This is the instrument that fixes that.\n\nCLASS MEMBERSHIP (mechanical, one case = one item):\n(a) A contract award or scope expansion for armed, detention, or enforcement-adjacent personnel at a named federal or federally-administered facility, at announced scale, reported on a primary source (FOIA",
@@ -20867,7 +20873,7 @@
     "title": "Sponsorship watch: does any armed formation acquire a named institutional patron?",
     "added": "2026-11-05",
     "expire": "2027-11-05",
-    "days_left": 309,
+    "days_left": 307,
     "priority": "high",
     "status": "active",
     "check": "Weekly. Look for any armed or paramilitary-adjacent formation acquiring a SPONSOR - defined as one of: (1) a sitting governor or state attorney general endorsing, funding or refusing to prosecute an armed formation; (2) a sheriff's or peace-officers' association formally affiliating with one; (3) a party faction or national committee figure fundraising for or appearing at one; (4) integration of militia members into any official enforcement or 'posse' role; (5) a named, dated, geographically specific call to assemble ('be at X on Y') from an account with reach, as distinct from 'make ready'. Sponsorship is the mechanism that converts a mood into a formation. Chatter volume is NOT the trigger",
@@ -20877,7 +20883,7 @@
     "title": "Repression-mosque attack coupling tracker",
     "added": "2026-12-03",
     "expire": "2027-12-03",
-    "days_left": 337,
+    "days_left": 335,
     "priority": "medium",
     "status": "active",
     "check": "TRACK, per mosque-targeted incident, TWO separate state responses and never merge them:\n\n(A) PROTECTIVE - prosecution, hate-crime enhancement, protection detail, condemned by officials. Deters, and is the priced form of social cost.\n(B) REPRESSIVE - surveillance or informant tasking on the congregation, registration or reporting duties, closure or permit refusal, immigration enforcement against attendees, organisational designation (e.g. the 2025 Texas and Florida actions naming CAIR a terrorist organisation and barring it from property), speech restrictions on clerics.\n\nWHAT TO RECORD per event: date, state, incident type (vandalism / desecration / arson / assault / shooting), whether (A) f",
@@ -20887,7 +20893,7 @@
     "title": "Tanker freight as a physical readout on military operations \u2014 supply-side constraint watch",
     "added": "2026-12-03",
     "expire": "2027-12-03",
-    "days_left": 337,
+    "days_left": 335,
     "priority": "medium",
     "status": "active",
     "check": "Track VLCC and Aframax time-charter equivalent (TCE) rates and vessel availability monthly, against physical transit prints. Series to hold: (1) VLCC MEG-China and Aframax MEG-East TCE, monthly, from a published broker index; (2) count of VLCC/Aframax fixtures out of the Gulf THREE months forward (a spike = operators positioning for supply, not price); (3) war-risk premium quoted for Gulf loadings; (4) newbuild delivery schedule for cargo pumps and main engines \u2014 the claim under test that no hull can be delivered before 2030 regardless of price. Claim under test (Khanna, Heidmar, Bloomberg Intelligence 2026-10-20): ~330 of ~1,000 VLCC on order, similar share of Suezmax; components, not shipy",
@@ -20897,7 +20903,7 @@
     "title": "AI event -> life loss via critical infrastructure: tracking the conjunction, not the cyberattack",
     "added": "2026-11-29",
     "expire": "2027-12-31",
-    "days_left": 365,
+    "days_left": 363,
     "priority": "high",
     "status": "active",
     "check": "Baseline decomposition filed retroactively as a prior, NOT a registered forecast card (no pre-registered window): any AI-linked critical-infrastructure incident causing >=1 death by 2031-12-31 ~50%; >=10 deaths ~15-20%; >=100 deaths ~3-5%; >=1000 deaths <1%. THE CONJUNCTION REQUIRED: (a) capability or access into OT/clinical/physical control, (b) a permission surface that permits harm \u2014 safety is a property of the surface, not the model (RoboHarm finding), (c) no human backstop in the loop at the moment of damage, (d) an outcome with a lethal consequence path. (c) is the one AI degrades rather than creates: automation bias / the SAB signature (abandoning a correct prior because the machine c",
@@ -20907,7 +20913,7 @@
     "title": "Korea \u2014 Russia subsidy contraction \u2192 patron swap or rupture? (the inversion test)",
     "added": "2026-10-27",
     "expire": "2027-12-31",
-    "days_left": 365,
+    "days_left": 363,
     "priority": "high",
     "status": "active",
     "check": "Track the four markers in order of diagnosticity. HIGH: (1) Russian oil/food transfers to NK vs the 2026 baseline \u2014 a >30% fall confirms the demand-side inversion; (2) NK-China trade share and high-level exchange frequency \u2014 Dandong bridge throughput is the physical proxy; (3) whether Moscow opens substantive economic ties with Seoul (reconstruction, investment, diplomats) \u2014 this is the sharp 'alignment inversion' and the one that would hurt Pyongyang most. MEDIUM: (4) NK state media citing 20x10 shortfalls, or visibly intensified mobilisation campaigns \u2014 the legitimacy-strain tell. VERY HIGH but rare: elite defection or purge beyond routine. DECISIVE FOR THE THESIS: Pyongyang restoring a un",
@@ -20917,7 +20923,7 @@
     "title": "The MacDill 'associated new organization' \u2014 identity is the only load-bearing variable in the Florida Guard STS order",
     "added": "2026-10-27",
     "expire": "2028-03-01",
-    "days_left": 426,
+    "days_left": 424,
     "priority": "medium",
     "status": "active",
     "check": "The 09-23 Hegseth memo creates a Florida ANG Special Tactics Squadron at Hurlburt plus an UNNAMED 'associated new organization' at MacDill (SOCOM HQ). DoD release gives no further detail; spokespersons declined. Checks: (1) once named, is it a training/detachment element (routine) or a standing CONUS joint special operations task force / coordination cell (not routine); (2) who commands it \u2014 Title 10 four-star, NGB, or the state; (3) does it appear in PB2028 justification documents with a domestic or 'homeland' mission line; (4) does the squadron gain an activation date earlier than FY2028 via reprogramming; (5) manning source \u2014 accessions vs lateral transfers out of existing AFSOC squadrons",
@@ -20927,7 +20933,7 @@
     "title": "NPVIC activation path \u2014 five trifectas, 270 threshold, and the symmetry test",
     "added": "2026-11-04",
     "expire": "2028-11-07",
-    "days_left": 677,
+    "days_left": 675,
     "priority": "high",
     "status": "active",
     "check": "Baseline: 222 EVs of 270 (18 states + DC, Virginia 2026). Needed: 48. PA19+MI15+AZ11+WI10+NV6 = 61 -> 283, margin 13, one rescission of PA breaks it. Watch in order: (1) bill filing and sponsorship in each of the five; (2) committee referral, then floor votes; (3) Nevada governor's position given Sisolak's 2019 veto; (4) Michigan's second attempt after failing 2023-24; (5) anti-rescission / effective-date clauses in enacting text; (6) whether congressional consent is requested and by whom (if required, 60 votes = dead, which reveals the plan as litigation-first); (7) state AG opinions on Compact Clause; (8) any movement off 222 before 2027 sessions. COUNTER-MOBILISATION TELL: red-state bill ",
@@ -20937,11 +20943,21 @@
     "title": "France \u2014 Leg 4 closing signal watch",
     "added": "2026-10-18",
     "expire": "2028-12-31",
-    "days_left": 731,
+    "days_left": 729,
     "priority": "high",
     "status": "active",
     "check": "Whether an organized anti-program political force openly adopts the Oct 2026 French protest movement (RN-LFI realignment, cross-bloc budget coalition, national-salvation figure). Signposts: RN/LFI co-leading protest demands; cross-bloc no-confidence or alternative-budget coalition; military/police refusal signals; emergency constitutional change.\n\n[R3 AUDIT 2026-11-12 NO-CARD] PERSISTENCE question about a realignment with no dated gate; scored as a thesis by the mget ledger.",
     "action": "Upgrade leg_4_vanguard_alignment in western-sweep-2026-france.json toward rupture-candidate scoring; write journal entry."
+   },
+   {
+    "title": "Trust in Media \u2014 Gallup mass-media trust series (annual)",
+    "added": "2027-01-01",
+    "expire": "2028-12-31",
+    "days_left": 729,
+    "priority": "medium",
+    "status": "active",
+    "check": "TRUST IN MEDIA \u2014 Gallup, recurring annual series. Proposed 2027-01-01 by owner from a Facebook screenshot (Chris Dikos, 'Well deserved.'), source doubted by owner and correctly so.\n\nTHE GRAPHIC IS WRONG ON THE LEVEL. The screenshot's curve ends at ~18-20% in 2025. Gallup's actual 2025 reading is 28% (the record low). Its x-axis is scrambled (1972, 1975, 1985, 1990, 1995, 2010, 2005, 2010, 2020, 2020, 2025), its y-axis carries a duplicated '80%' and labels that do not align with gridlines. Read as a re-rendered / AI-mangled restatement of the real Gallup trend, not as the trend. Direction is right; level, spacing and dates are not. Do NOT take any figure from the image.\n\nTHE SERIES (authorita",
+    "action": "On the ~Oct 2027 release: record topline + R/D/I + None share; compare against the 2026-09-18 press-access denial as the first field period that prices it. If R and D both move above 40 for two consecutive years, treat as a real institutional recovery, not sorting; if the move is single-party again, record as sorting and do not report as recovery."
    }
   ],
   "high": [
@@ -20949,7 +20965,7 @@
     "title": "Black Sea drone strikes in NATO member waters (Bulgaria) - Article 5-adjacent escalation vs US silence",
     "added": "2026-10-14",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "Oct 13: drones struck two merchant ships off the Bulgarian coast; one (Palau-flag grain carrier Able) sank, 11 sailors missing (7 Turkish, 7 Indian); second attack in a week. Bulgarian PM Radev attributes strikes to Russia, summons the Russian ambassador, calls it 'a flagrant violation of maritime law.' US response posture: none visible in coverage. Watch: (1) any further strikes inside NATO territorial waters; (2) whether NATO invokes consultations (Art 4) or stays silent; (3) whether the US admin distinguishes merchant strikes from the Ukraine-lane framing; (4) whether the Black Sea lane merges with the Hormuz/energy lane in price signals (grain + fertilizer + oil).\n\n[R3 QUEUE CLOSED 2026-",
@@ -20959,7 +20975,7 @@
     "title": "Polling Narrative Pre-Positioning Sweep - Standing",
     "added": "2026-09-28",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "Per wire run: does the sweep surface new polling-delegitimation artifacts (poll-attacking, methodology attacks, 'suppressed' voter framings, likely-voter-model attacks) from regime-aligned messengers? || 2026-11-11 CLOSED-AND-REOPENED (ACTIVE to 2026-12-31): the vocabulary-shift tell fired. The pre-election sweep ran clean \u2014 no new polling-delegitimation artifact appeared in the midterm closing week that moved the catalyst card. The shift the trigger named (polls -> count) arrived after the vote, not before: Hyde-Smith's count refusal verified 11-11, the Alaska vote-transfer demand 11-05, and the count-frame dominance read 11-07. So the instrument's prediction was correct in mechanism and wr",
@@ -20969,7 +20985,7 @@
     "title": "Three 'stolen election' claims in three countries inside one week \u2014 Brazil, Israel, and the US pre-build",
     "added": "2026-10-28",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "Whether the theft claim, in all three cases, is made BY THE LOSING SIDE AFTER THE COUNT AND WITHOUT ARITHMETIC. The registered claim: the frame is a post-defeat move, not a pre-fraud finding. Three simultaneous instances make this a natural experiment rather than anecdote.\n\nINSTANCE 1 - BRAZIL (10-28): Flavio Bolsonaro, from US soil, issued a letter declaring himself 'the true elected president of Brazil', alleging the election was stolen, thanking Trump for refuge, comparing himself to Charles de Gaulle and Jose Marti, calling Brazil's Supreme Court 'a criminal organization', and claiming 60 million votes. He then DELETED the letter and reissued it with 'president-elect' replaced by 'leader",
@@ -20979,7 +20995,7 @@
     "title": "Turnout projections put on the record: Georgia 1.4M, Maine midterm record, national VEP rate",
     "added": "2026-11-03",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "Did Georgia reach Raffensperger's 1.4M? Did Maine break its midterm record as Bellows committed? Did national VEP clear 41.0% (the turnout-floor card threshold)? A Georgia miss >10% low is the first genuine turnout warning.\n\n[R3 AUDIT 2026-11-12 CARD -> /space/prediction/2026-midterm-turnout-floor.json] The 41.0% threshold asked here is the turnout-floor card.\n\n[EXTENDED 2026-11-17 RULE 1 REPAIR] Expiry moved 2026-11-14 -> 2026-12-31. This is alignment to the turnout-floor card's PRE-REGISTERED adjudication date (window_closes 2026-12-31), not a post-hoc amendment: the watch's own check asks for the certified national VEP rate, which cannot exist before certification, so the 11-14 date could",
@@ -20989,7 +21005,7 @@
     "title": "Yalta-2: summit acceptance as the alignment pivot",
     "added": "2026-10-27",
     "expire": "2026-12-31",
-    "days_left": 0,
+    "days_left": -2,
     "priority": "high",
     "status": "active",
     "check": "The 10-18 proposal is wire-confirmed (Reuters/CNBC 10-19) and Trump is publicly OPEN to a Trump-Putin-Xi meeting framed as denuclearization (Time 10-20). The card's escalator was 'Trump accepting the summit converts pre-legitimation into consolidation'. Checks: (1) a date and venue being set, and whether China confirms attendance; (2) whether Zelenskyy is invited, offered a side meeting, or excluded; (3) whether any sanctions relief or diesel-volume follow-through is attached before the meeting; (4) European response (does the EU treat it as a settlement framework or a sphere-of-influence fait accompli); (5) whether the 'Yalta' framing propagates organically into mainstream commentary (the w",
@@ -20999,7 +21015,7 @@
     "title": "Hegseth referral \u2014 discharge arithmetic: does any member file on H RES 1655, and do four Republicans sign",
     "added": "2026-11-11",
     "expire": "2027-01-03",
-    "days_left": 3,
+    "days_left": 1,
     "priority": "high",
     "status": "active",
     "check": "The revival path is no longer theoretical. On 2026-11-11 the House passed a motion to discharge (roll 320, H RES 1247, 245-175, 34 Republicans crossing) \u2014 the first successful discharge in the record we hold. 214 Democrats plus 4 Republicans clears the 218 threshold for a discharge petition on H RES 1655, the resolution that parked the eight Hegseth articles at roll 317 on 11-10. What to check, in order: (1) whether any member files a discharge petition on H RES 1655, and at what signature count \u2014 the House Clerk's discharge-petition page is JavaScript-rendered and this instrument CANNOT READ IT, so the count must come from a press report, a member's statement, or the Congressional Record, n",
@@ -21009,7 +21025,7 @@
     "title": "ICE after the 'too tough' concession: does any published volume or guidance change appear",
     "added": "2026-11-09",
     "expire": "2027-01-03",
-    "days_left": 3,
+    "days_left": 1,
     "priority": "high",
     "status": "active",
     "check": "Baseline conflict to resolve: 2,000/day before 2026-10-09; 3,000/day directive recorded 2026-10-09; ~2,700/day reported by CBS on 2026-11-09. Check through 2027-01-03: (1) does DHS/ICE publish ANY official daily or weekly arrest/removal target, which would settle the level; (2) any written prioritisation guidance narrowing removals (single violation, employed, taxpaying, family units); (3) whether the reported 19,000-a-week figure predates the election (which would mean the 'increase' changed nothing); (4) whether an immigration framework with Democrats acquires a vehicle \u2014 bill text, named negotiators, a floor slot.\n\n[R3 QUEUE CLOSED 2026-11-20] NO-CARD \u2014 substance preceded registration: IC",
@@ -21019,7 +21035,7 @@
     "title": "Cuba: does a second U.S. strike land before New Year? (Rubio talks vs further action)",
     "added": "2026-12-29",
     "expire": "2027-01-05",
-    "days_left": 5,
+    "days_left": 3,
     "priority": "high",
     "status": "active",
     "check": "Daily sweep and wire: any announced or reported U.S. military action on Cuba; whether Rubio's talks with senior Cuban officials occur and what they produce; whether the FAA restriction around Santiago/Guant\u00e1namo is lifted or re-extended.",
@@ -21028,7 +21044,7 @@
   ]
  },
  "flow_panel": {
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "generator": "build_flow_panel.py",
   "note": "Every number here is derived from /space at generate time. Nothing is hand-set. If a series is absent, the panel shows a blind spot, not a filler.",
   "panels": [
@@ -21100,7 +21116,7 @@
       "per_100_journal": 5.6,
       "journal": 18,
       "ledger": 17,
-      "days_covered": 30
+      "days_covered": 31
      }
     ],
     "control": {
@@ -21218,7 +21234,7 @@
  "m_flow": {
   "leg": "M",
   "label": "cost of the base",
-  "generated": "2027-01-01 03:10Z",
+  "generated": "2027-01-02 17:51Z",
   "source": {
    "cache_fetched": "2026-11-29T17:02Z",
    "series": {
@@ -21569,7 +21585,7 @@
   ],
   "caveat": "These are pump and barrel prices, not household budgets. No income, rent or wage series is in this file, so the card reads the price of the base, not what a family can afford. The weights are the desk's, printed so they can be argued with.",
   "debt_service": {
-   "generated": "2027-01-01",
+   "generated": "2027-01-02",
    "leg": "M",
    "label": "the state's own cost of the base",
    "status": "descriptive",
@@ -21924,7 +21940,7 @@
    "note": "Net interest outlays over nominal GDP, fiscal year. No dial, no composite, no leg score: this panel does not move M, and M does not read it."
   },
   "housing": {
-   "generated": "2027-01-01",
+   "generated": "2027-01-02",
    "leg": "M",
    "label": "what the base costs a household, by tenure",
    "status": "descriptive",
