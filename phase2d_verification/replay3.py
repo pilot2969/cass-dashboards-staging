@@ -35,7 +35,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 #  P02 the failure propagates through the real command entry point (tested by cli mode).
 #  P03 the run is bound to a pinned revision (PINNED_REVISION) and the RESTORED bundle
 #      is verified in the sandbox before any step runs.
-PINNED_REVISION = "d7499d72eb16a211393dd0e8ee73fda4ddd9ac5b"
+PINNED_REVISION = "3545ae86a8855ba432365b989495636a9846faab"
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import input_bundle as IB  # same module, copied into phase2d_verification
