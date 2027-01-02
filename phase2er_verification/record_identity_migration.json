@@ -1,0 +1,223 @@
+{
+ "artifact": "record_identity_migration",
+ "date": "2027-01-01",
+ "why": "P2E-R05: rows had no stable identity; bound once, by hand-verified 1:1 match, then frozen on the row",
+ "rows": [
+  {
+   "method": "title-exact-unique",
+   "title": "Mid-August Oil Price Shock",
+   "row_index_at_migration": 0,
+   "basename": "mid-august-oil-price-shock",
+   "card_title": "Mid-August Oil Price Shock"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Charlie Kirk Anniversary Narrative Dominance (Late Aug - Sept 2026)",
+   "row_index_at_migration": 1,
+   "basename": "kirk-anniversary-narrative-2026",
+   "card_title": "Charlie Kirk Anniversary Narrative Dominance (Late Aug - Sept 2026)"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Iran Escalation Against U.S. Naval Escorts and Risk of Major Surface Combatant Strike",
+   "row_index_at_migration": 2,
+   "basename": "iran-naval-escort-escalation",
+   "card_title": "Iran Escalation Against U.S. Naval Escorts and Risk of Major Surface Combatant Strike"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Omar Deportation as Pre-Election Spectacle",
+   "row_index_at_migration": 3,
+   "basename": "2026-10-15-omar-deportation-spectacle-pre-election",
+   "card_title": "Omar Deportation as Pre-Election Spectacle"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Assassination as Catalyst (Kirk)",
+   "row_index_at_migration": 4,
+   "basename": "assassination-as-catalyst-kirk",
+   "card_title": "Assassination as Catalyst (Kirk)"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Strait of Hormuz Blockade",
+   "row_index_at_migration": 5,
+   "basename": "strait-of-hormuz-blockade",
+   "card_title": "Strait of Hormuz Blockade"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Democrats take the US House — control test",
+   "row_index_at_migration": 6,
+   "basename": "2026-11-03-house-democratic-control",
+   "card_title": "Democrats take the US House — control test"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Ohio Governor — Acton wins",
+   "row_index_at_migration": 7,
+   "basename": "2026-11-03-ohio-acton",
+   "card_title": "Ohio Governor — Acton wins"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Democrats take the US Senate — control test",
+   "row_index_at_migration": 8,
+   "basename": "2026-11-03-senate-democratic-control",
+   "card_title": "Democrats take the US Senate — control test"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Texas Senate — Talarico wins",
+   "row_index_at_migration": 9,
+   "basename": "2026-11-03-texas-talarico",
+   "card_title": "Texas Senate — Talarico wins"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "The 72-hour fork: does the post-defeat frame route to purity or to the count?",
+   "row_index_at_migration": 10,
+   "basename": "2026-11-03-post-defeat-72h-routing",
+   "card_title": "The 72-hour fork: does the post-defeat frame route to purity or to the count?"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Election-Day Violence 2026 (Branch of Midterms Catalyst Node)",
+   "row_index_at_migration": 11,
+   "basename": "election-day-violence-2026",
+   "card_title": "Election-Day Violence 2026 (Branch of Midterms Catalyst Node)"
+  },
+  {
+   "method": "authored-outcome-triple-unique-one-time-migration",
+   "triple": [
+    "hit",
+    "2026-11-23",
+    25
+   ],
+   "row_index_at_migration": 12,
+   "basename": "nvidia-succession",
+   "card_title": "Nvidia names a permanent CEO, or the board reverses and reinstates Jensen Huang, on or before 15 January 2027"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Dirty-bomb claim: corroborated by independent sourcing before 1 December 2026",
+   "row_index_at_migration": 13,
+   "basename": "2026-11-17-dirty-bomb-single-source-test",
+   "card_title": "Dirty-bomb claim: corroborated by independent sourcing before 1 December 2026"
+  },
+  {
+   "method": "authored-outcome-triple-unique-one-time-migration",
+   "triple": [
+    "miss",
+    "2026-11-30",
+    42
+   ],
+   "row_index_at_migration": 14,
+   "basename": "2026-11-09-elsayed-ladder-document-step",
+   "card_title": "A fourth El-Sayed specimen is document-shaped: an institutional artefact is cited, not just asserted"
+  },
+  {
+   "method": "authored-outcome-triple-unique-one-time-migration",
+   "triple": [
+    "hit",
+    "2026-12-01",
+    34
+   ],
+   "row_index_at_migration": 15,
+   "basename": "2026-11-20-moldova-territory-violation-again",
+   "card_title": "Moldova: further Russian violation of or strike on Moldovan territory"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Huang appears before Senate Banking on 3 December, in public",
+   "row_index_at_migration": 16,
+   "basename": "2026-12-03-huang-senate-public-testimony",
+   "card_title": "Huang appears before Senate Banking on 3 December, in public"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Iran conducts a nuclear test before the Nov 3 2026 midterms (Pape's October surprise, scored)",
+   "row_index_at_migration": 17,
+   "basename": "iran-nuclear-test-before-midterms",
+   "card_title": "Iran conducts a nuclear test before the Nov 3 2026 midterms (Pape's October surprise, scored)"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "House passes the Massie privileged resolution on Hegseth on or before 2026-11-12",
+   "row_index_at_migration": 18,
+   "basename": "2026-11-09-hegseth-house-floor-vote",
+   "card_title": "House passes the Massie privileged resolution on Hegseth on or before 2026-11-12"
+  },
+  {
+   "method": "authored-outcome-triple-unique-one-time-migration",
+   "triple": [
+    "miss",
+    "2026-12-05",
+    55
+   ],
+   "row_index_at_migration": 19,
+   "basename": "2026-11-07-press-secretary-by-nov-30",
+   "card_title": "Press secretary succession - two-leg card: named by Nov 30, else Miller-managed vacuum test"
+  },
+  {
+   "method": "authored-outcome-triple-unique-one-time-migration",
+   "triple": [
+    "hit",
+    "2026-12-06",
+    70
+   ],
+   "row_index_at_migration": 20,
+   "basename": "2026-11-06-houthi-saudi-expansion-vector-missed",
+   "card_title": "Houthi expansion vector: Saudi Arabia (the vector we were not tracking)"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "A funding lapse of 3+ days opens at the 11 December 2026 CR expiry",
+   "row_index_at_migration": 21,
+   "basename": "2026-12-07-cr-lapse-3day-opens",
+   "card_title": "A funding lapse of 3+ days opens at the 11 December 2026 CR expiry"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Disavowal card: does any named senior official repudiate 'Make No Peace With Evil' by 2026-12-15?",
+   "row_index_at_migration": 22,
+   "basename": "2026-11-15-disavowal-of-make-no-peace-motif",
+   "card_title": "Disavowal card: does any named senior official repudiate 'Make No Peace With Evil' by 2026-12-15?"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Gulf bypass: does Saudi Arabia acknowledge East-West pipeline damage",
+   "row_index_at_migration": 23,
+   "basename": "2026-11-20-gulf-bypass-saudi-acknowledgement",
+   "card_title": "Gulf bypass: does Saudi Arabia acknowledge East-West pipeline damage"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "J5: is a named successor to Lt. Gen. Sylvia announced",
+   "row_index_at_migration": 24,
+   "basename": "2026-11-20-j5-sylvia-successor-named",
+   "card_title": "J5: is a named successor to Lt. Gen. Sylvia announced"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "2026 Midterm Certification Contestation (P15-T Re-Registration)",
+   "row_index_at_migration": 25,
+   "basename": "2026-midterms-legitimacy-catalyst-node",
+   "card_title": "2026 Midterm Certification Contestation (P15-T Re-Registration)"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "C-002 — 2026 midterm certification contestation (amended claim, successor to C-001)",
+   "row_index_at_migration": 26,
+   "basename": "c-002-midterm-certification-contestation-amended",
+   "card_title": "C-002 — 2026 midterm certification contestation (amended claim, successor to C-001)"
+  },
+  {
+   "method": "title-exact-unique",
+   "title": "Houthi Red Sea Expansion: Escalation Fork (Resource Strain or Regional Spread)",
+   "row_index_at_migration": 27,
+   "basename": "houthi-red-sea-escalation-fork",
+   "card_title": "Houthi Red Sea Expansion: Escalation Fork (Resource Strain or Regional Spread)"
+  }
+ ]
+}

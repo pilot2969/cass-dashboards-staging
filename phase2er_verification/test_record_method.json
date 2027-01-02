@@ -1,0 +1,112 @@
+{
+ "suite": "record_panel_methodology_negative_acceptance",
+ "phase": "2E-R (P2E-R05)",
+ "all_as_expected": true,
+ "cases": {
+  "M1_hit_without_adjudication_is_unassessed": {
+   "as_expected": true,
+   "detail": {
+    "rc": 0,
+    "derived_row": {
+     "t": "Card Two",
+     "res": "hit",
+     "leg": "\u2014",
+     "mech": "unadjudicable",
+     "mech_source": "unassessed",
+     "mechnote": "Mechanism not adjudicated. No authoritative mechanism classification is recorded for this card; the outcome is recorded and the mechanism state is explicitly unassessed.",
+     "window": "world",
+     "date": "2027-01-05",
+     "falsifier": "f",
+     "note": "",
+     "conf": 50,
+     "basename": "card-two"
+    }
+   }
+  },
+  "M2_right_forecast_falsified_mechanism_preserved": {
+   "as_expected": true,
+   "detail": {
+    "rc": 0,
+    "stdout": "record.json unchanged: 1 rows reconcile by basename to 1 resolved cards",
+    "row_preserved": true
+   }
+  },
+  "M3_wrong_forecast_confirmed_mechanism_preserved": {
+   "as_expected": true,
+   "detail": {
+    "rc": 0,
+    "stdout": "record.json unchanged: 1 rows reconcile by basename to 1 resolved cards"
+   }
+  },
+  "M4_ambiguous_title_fails_closed": {
+   "as_expected": true,
+   "detail": {
+    "rc": 3,
+    "stderr": "export FAILED CLOSED: 1 row(s) could not be bound to a card by stable identity\n  - row 0 ('Same Title') carries no basename and its title matches 2 cards (an ambiguous or unmatched title fails closed)"
+   }
+  },
+  "M5_unmatched_title_fails_closed": {
+   "as_expected": true,
+   "detail": {
+    "rc": 3,
+    "stderr": "AILED CLOSED: 1 row(s) could not be bound to a card by stable identity\n  - row 0 ('Not Any Card Title') carries no basename and its title matches 0 cards (an ambiguous or unmatched title fails closed)"
+   }
+  },
+  "M6_duplicate_basename_fails_closed": {
+   "as_expected": true,
+   "detail": {
+    "rc": 3,
+    "stderr": "record export FAILED CLOSED: 1 row(s) could not be bound to a card by stable identity\n  - rows 0 and 1 both bind to card 'card-one'"
+   }
+  },
+  "M7_row_for_unresolved_card_fails_closed": {
+   "as_expected": true,
+   "detail": {
+    "rc": 3,
+    "stderr": "record export FAILED CLOSED: 1 row(s) could not be bound to a card by stable identity\n  - row 0 ('Card One') is bound to card 'card-one', which is not resolved in the export"
+   }
+  },
+  "M8_no_close_cell_fails_closed_not_date_inferred": {
+   "as_expected": true,
+   "detail": {
+    "rc": 3,
+    "stderr": "record export FAILED CLOSED: card 'card-two' is resolved (miss) but carries no recognised close_cell classification (None); the close state cannot be derived and is not inferred from dates"
+   }
+  },
+  "M9_close_from_close_cell_not_date_coincidence": {
+   "as_expected": true,
+   "detail": {
+    "rc": 0,
+    "derived": {
+     "t": "Card Two",
+     "res": "miss",
+     "leg": "\u2014",
+     "mech": "unadjudicable",
+     "mech_source": "unassessed",
+     "mechnote": "Mechanism not adjudicated. No authoritative mechanism classification is recorded for this card; the outcome is recorded and the mechanism state is explicitly unassessed.",
+     "window": "world",
+     "date": "2027-01-10",
+     "falsifier": "f",
+     "note": "",
+     "conf": 50,
+     "basename": "card-two"
+    }
+   }
+  },
+  "M10_second_run_idempotent": {
+   "as_expected": true,
+   "detail": {
+    "rc": 0,
+    "stdout": "record.json unchanged: 2 rows reconcile by basename to 2 resolved cards",
+    "sha_equal": true
+   }
+  },
+  "M11_existing_row_preserved_new_row_deterministic": {
+   "as_expected": true,
+   "detail": {
+    "rc": 0,
+    "rows": 2
+   }
+  }
+ }
+}

@@ -11,7 +11,9 @@
    "date": "2026-08-31",
    "falsifier": "Already FALSIFIED (status=failed): the projected mid-August hard oil-price shock did not materialize. The regime averted it via SPR releases + naval escort surge, shifting the pressure to the SPR-runway-breaks-before-midterms track. Not re-evaluated while it holds failed status.",
    "note": "outcome_direction + base_rate_numeric set 2026-10-01 by F1 instrument auditor pass (machine-assessed from recorded statement polarity and recorded base-rate notes) | QUARANTINED from F1 window: base rates assigned post-hoc (retrofit)",
-   "conf": 18
+   "conf": 18,
+   "basename": "mid-august-oil-price-shock",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Charlie Kirk Anniversary Narrative Dominance (Late Aug - Sept 2026)",
@@ -23,7 +25,9 @@
    "date": "2026-09-11",
    "falsifier": "The Sept 10, 2026 Kirk anniversary memorial underperforms dramatically (low attendance, no coordinated right-wing amplification, mainstream media ignores it), AND the 9/11 anniversary out-dominates it in the political/cultural conversation - proving the martyrdom narrative failed to supersede 9/11.",
    "note": "outcome_direction + base_rate_numeric set 2026-10-01 by F1 instrument auditor pass (machine-assessed from recorded statement polarity and recorded base-rate notes) | QUARANTINED from F1 window: base rates assigned post-hoc (retrofit)",
-   "conf": 12
+   "conf": 12,
+   "basename": "kirk-anniversary-narrative-2026",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Iran Escalation Against U.S. Naval Escorts and Risk of Major Surface Combatant Strike",
@@ -35,7 +39,9 @@
    "date": "2026-11-02",
    "falsifier": "MISSES if no successful strike, sinking or major-surface-combatant hit on a US naval asset in the Gulf of Oman or Persian Gulf occurs before 2027-06-30.",
    "note": "RULE-BASED EXPIRY. Window closed 2026-11-01; resolved 2026-11-02 by Rule 1. Window closed 2026-11-01 unresolved. The card's own TIER-1 note records the 60-day falsifier window closing with no independently verified hit on a US major surface combatant, while flagging a conflicting record (IRNA claim of damage 9-16; NewsCord roundup 10-26; CENTCOM reporting interceptions, no US casualties). Under Rule 1 the absence of an adjudicated in-window event at close is a MISS, not a pending state.\nDEFECT RECORDED: the falsifier is conjunctive - it requires BOTH no strike AND interceptor magazines replenished to pre-war confidence. Magazines are not replenished, so the falsifier as written never fires and the card could never be falsified. That is the card's drafting fault, not a reason to park it. Adjudicate on the substance limb only.\nIf Tier-1 evidence of an in-window saturation strike is later p",
-   "conf": 88
+   "conf": 88,
+   "basename": "iran-naval-escort-escalation",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Omar Deportation as Pre-Election Spectacle",
@@ -47,7 +53,9 @@
    "date": "2026-11-03",
    "falsifier": "MISSES if no formal DOJ citizenship action against Rep. Omar is filed on or before 2026-11-03 23:59 ET.",
    "note": "No formal DOJ citizenship-strip action against Rep. Omar was filed on or before 2026-11-03 23:59 ET. The enforcement frame migrated to El-Sayed instead (Iowa rally 'jihadist' line, 11-01) — an adjacent instrument aimed at a different target, which does not confirm this card. Resolved by Rule 1 at window close.",
-   "conf": 45
+   "conf": 45,
+   "basename": "2026-10-15-omar-deportation-spectacle-pre-election",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Assassination as Catalyst (Kirk)",
@@ -59,7 +67,9 @@
    "date": "2026-09-10",
    "falsifier": "No major domestic-security crackdown or base-mobilization action is actually legitimated by the Kirk assassination narrative within 6 months of NSPM-7. The confirmed facts are Kirk was assassinated (verified); the INTERPRETIVE claim that it was staged as justification for what is coming breaks if no appreciable crackdown follows from it.",
    "note": "outcome_direction + base_rate_numeric set 2026-10-01 by F1 instrument auditor pass (machine-assessed from recorded statement polarity and recorded base-rate notes) | QUARANTINED from F1 window: base rates assigned post-hoc (retrofit)",
-   "conf": 100
+   "conf": 100,
+   "basename": "assassination-as-catalyst-kirk",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Strait of Hormuz Blockade",
@@ -71,7 +81,9 @@
    "date": "2026-09-14",
    "falsifier": "The Strait reopens to sustained pre-war transit volumes (>=100 vessels/day for 2+ consecutive weeks) with CENTCOM confirming safe commercial passage; OR a formal US-Iran de-escalation agreement re-opening the waterway takes effect and holds for 30 days without violation.",
    "note": "CONFIRMED IN-WINDOW 2026-09-14: routing-sovereignty threshold fired at 75% vs ~60% (Kpler, Sept 4-6: 21/28 transits), matching the confirmer pre-registered on 2026-07-20 as forward_watchlist item 1. Falsifier did not fire: neither prong — (a) sustained >=100 vessels/day for 2+ consecutive weeks with CENTCOM confirming safe commercial passage, nor (b) a formal US-Iran de-escalation taking effect and holding 30 days — occurred before window close on 2026-10-01. evidence_contradicted empty at close. Fitch recorded 'longer-than-expected effective closure' as of the close. PROCESS DEFECT (not an outcome defect): the card carried resolution='holding' from a 2026-10-01 F1 instrument-auditor pass until 2026-11-02, leaving a card that had already been adjudicated CONFIRMED with a null resolution_date for seven weeks. Corrected 2026-11-02 by owner ruling. The defect is logged in the calibration le",
-   "conf": 98
+   "conf": 98,
+   "basename": "strait-of-hormuz-blockade",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Democrats take the US House — control test",
@@ -83,7 +95,9 @@
    "date": "2026-11-03",
    "falsifier": "Republicans retain the House majority. A Democratic popular-vote win paired with a Republican majority is a MISS on this card and simultaneously confirms the redistricting leg — the two must be reported together, not as a moral victory.",
    "note": "",
-   "conf": 70
+   "conf": 70,
+   "basename": "2026-11-03-house-democratic-control",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Ohio Governor — Acton wins",
@@ -95,7 +109,9 @@
    "date": "2026-11-03",
    "falsifier": "Acton loses. A narrow loss is a MISS, not a moral victory; the card is a win condition.",
    "note": "",
-   "conf": 45
+   "conf": 45,
+   "basename": "2026-11-03-ohio-acton",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Democrats take the US Senate — control test",
@@ -107,7 +123,9 @@
    "date": "2026-11-03",
    "falsifier": "Republicans retain 51 or more Senate seats. A 50-50 chamber is a MISS: the card requires a Democratic majority and the tie does not satisfy it.",
    "note": "Democrats clinched the Senate majority; NBC at 23:59 ET, Fox reporting at least 51 via NC, SC, OH, TX, KS, IA. Card registered 48 -> HIT.",
-   "conf": 48
+   "conf": 48,
+   "basename": "2026-11-03-senate-democratic-control",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Texas Senate — Talarico wins",
@@ -119,7 +137,9 @@
    "date": "2026-11-03",
    "falsifier": "Talarico loses. Any margin. The card exists precisely to test whether the polling position is real, and a narrow loss settles it.",
    "note": "Talarico called; Texas Senate to the Democrat, first in decades. Card registered 30 (base-rate/demographics leg) -> HIT, low-confidence card.",
-   "conf": 30
+   "conf": 30,
+   "basename": "2026-11-03-texas-talarico",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "The 72-hour fork: does the post-defeat frame route to purity or to the count?",
@@ -131,7 +151,9 @@
    "date": "2026-11-07",
    "falsifier": "MISSES if, by 2026-11-07 00:00 ET, the president or a named cabinet-level official publicly asserts the election was stolen or systematically fraudulent.",
    "note": "",
-   "conf": 60
+   "conf": 60,
+   "basename": "2026-11-03-post-defeat-72h-routing",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Election-Day Violence 2026 (Branch of Midterms Catalyst Node)",
@@ -143,7 +165,9 @@
    "date": "2026-11-14",
    "falsifier": "Window closed 2026-11-14 20:00 ET. No qualifying event of political violence on Election Day was recorded. No grace was locked at registration, so the card is a MISS by the standing expiry rule, not by judgment.",
    "note": "Resolved 2026-11-16 as an expiry housekeeping failure: the card sat two days past its own close because no run checked the expiry calendar.",
-   "conf": 20
+   "conf": 20,
+   "basename": "election-day-violence-2026",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Nvidia names a permanent CEO, or the board reinstates Jensen Huang, on or before 15 January 2027",
@@ -155,7 +179,9 @@
    "date": "2026-11-23",
    "falsifier": "Falsifier was '15 January 2027 passes with Colette Kress or another acting arrangement still in place and no permanent CEO named.' Not fired: the board acted on day 5 of an open window.",
    "note": "Registered 2026-11-18 at 25 against a unanimous on-record board statement that it did not intend to reinstate Huang. Reversal four days later; AP attributes it to President Trump. A low-confidence call against the formal authority's own words — the register should keep both facts: the score was low because the board had ruled it out, and the board's ruling was the least reliable evidence in the case.",
-   "conf": 25
+   "conf": 25,
+   "basename": "nvidia-succession",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Dirty-bomb claim: corroborated by independent sourcing before 1 December 2026",
@@ -167,7 +193,9 @@
    "date": "2026-12-01",
    "falsifier": "2026-12-01 arrives with no outlet reporting its own sourcing and no on-record agency or congressional confirmation. Re-reporting of the CNN story, anonymous restatements of the same seven officials, and general 'threats are common' commentary do NOT satisfy the test. A public repudiation of the assessment by an agency also fails it.",
    "note": "The world neither confirmed nor killed this one; our clock ran out. Read as the corpus's first clean negative on a leaked homeland-threat claim: a fear-shaped story with one anonymous origin carried by every outlet for two weeks without ever acquiring an independent source.",
-   "conf": 50
+   "conf": 50,
+   "basename": "2026-11-17-dirty-bomb-single-source-test",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "A fourth El-Sayed specimen is document-shaped: an institutional artefact is cited",
@@ -179,7 +207,9 @@
    "date": "2026-11-30",
    "falsifier": "If the next El-Sayed specimen is rhetorical or visual with no procedural shell, the ladder describes three samples rather than a sequence and this card MISSes. If no further specimen appears by 2026-11-30, the sequence ended at three and the ladder reading is dead.",
    "note": "Expired unanswered, and absence here is corpus-observed rather than world-proven: the specimen stream is human-carried and the window closed on a zero-specimen day. Reads as a three-sample description — word, image, record — not an escalation series.",
-   "conf": 42
+   "conf": 42,
+   "basename": "2026-11-09-elsayed-ladder-document-step",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Moldova: a further Russian violation of or strike on Moldovan territory",
@@ -191,7 +221,9 @@
    "date": "2026-12-01",
    "falsifier": "No third-party-confirmed Russian violation or strike on Moldovan territory by 2026-12-01. FALSIFIED IN WINDOW: ISW recorded a 23 November incursion and Moldovan Air Operations Center a further one on 28 November.",
    "note": "Backfilled card (registered 2026-11-20 from the 10-03 airspace watch item). Excluded from skill scoring: post-hoc registration, but the outcome was not visible at registration.",
-   "conf": 34
+   "conf": 34,
+   "basename": "2026-11-20-moldova-territory-violation-again",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Huang appears before Senate Banking on 3 December, in public",
@@ -203,7 +235,9 @@
    "date": "2026-12-03",
    "falsifier": "No appearance by 2026-12-03, or an appearance held closed with no transcript released within five days. NOT FALSIFIED: the session was public and transcribed.",
    "note": "Registered 13 Nov at 55 -> 62 (14 Nov) -> 68 (2 Dec). Resolved on the event, not on the content; the credibility and conflict-of-interest findings are carried by the 3 Dec evening wire and observation/2026-12-03-huang-hearing-credibility-to-conflict-turn.",
-   "conf": 68
+   "conf": 68,
+   "basename": "2026-12-03-huang-senate-public-testimony",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Iran conducts a nuclear test before the Nov 3 2026 midterms (Pape's October surprise, scored)",
@@ -215,7 +249,9 @@
    "date": "2026-11-03",
    "falsifier": "RESOLVES NEGATIVE on 2026-11-03 23:59 ET with no confirmed Iranian nuclear detonation (no CTBTO seismic/radionuclide event in Iran, no state acknowledgement, no second detonation). Secondary falsifier: an Iranian NPT withdrawal announcement before Nov 3 would count as a ladder-rung confirmation even absent a detonation.",
    "note": "Closed 2026-12-04 by expiry. EXPIRED UNANSWERED — a date-locked catalyst where the window is the mechanism, so the window resolves it; not a late arrival, because 'before the midterms' cannot be satisfied after them. Kept at the registered probability. No tracking note was ever written on this card, which is itself the process defect.",
-   "conf": 7
+   "conf": 7,
+   "basename": "iran-nuclear-test-before-midterms",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "House passes the Massie privileged resolution on Hegseth on or before 2026-11-12",
@@ -227,7 +263,9 @@
    "date": "2026-11-12",
    "falsifier": "HIT if the resolution receives 218 or more yeas, or is adopted by any recorded vote, on or before 2026-11-12. MISS if it fails a recorded vote or is not brought to a vote by then — a tabled or referred motion ends the card as MISS.",
    "note": "CORRECTED 2026-12-04 under the close protocol. Carried as 'late' since 11-12, which is wrong on the card's own terms: a motion to refer carried 211-204, a recorded vote, and the resolution is dead. Classification CONTRADICTED — the world went the other way — not expired and not late. Second instance of a mislabelled close in the register; both logged.",
-   "conf": 23
+   "conf": 23,
+   "basename": "2026-11-09-hegseth-house-floor-vote",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "A permanent White House press secretary is named on or before 2026-11-30 (else the CoS-managed vacuum test)",
@@ -239,7 +277,9 @@
    "date": "2026-12-05",
    "falsifier": "LEG 1: a permanent White House press secretary publicly named on or before 2026-11-30 resolves YES. LEG 2 (triggered if 30 Nov passes vacant): resolves NO on the earlier of a permanent successor being named after 30 Nov, or 2027-03-09 with no successor ever named. Acting designations, rotating podium duty and comms absorbed into the CoS office do not count as a successor.",
    "note": "MISS on timing and NO on the mechanism. Waltz appointed 2026-12-05 (Reuters, nine outlets). Scored on the card's own terminal condition; the record does not support the vacuum-absorption reading, and the card should not be cited for it.",
-   "conf": 55
+   "conf": 55,
+   "basename": "2026-11-07-press-secretary-by-nov-30",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Houthi attacks on Saudi territory reach three separate strike events by 2026-12-31",
@@ -251,7 +291,9 @@
    "date": "2026-12-06",
    "falsifier": "MISSES if fewer than three separate Houthi-attributed strike events on Saudi territory are recorded between 2026-11-06 and 2026-12-31, or if any announced Houthi-Saudi de-escalation holds for 30+ consecutive days inside the window.",
    "note": "Resolved HIT on 2026-12-06, 25 days early. Mechanism note: the strikes are on a prestige/commercial target in the capital rather than on energy capacity, which shifts the vector from resource denial toward coercive signalling — the card anticipated the geography, not the target class. A fourth candidate event (2026-12-03 naval base, contested attribution) was not counted and is not needed.",
-   "conf": 70
+   "conf": 70,
+   "basename": "2026-11-06-houthi-saudi-expansion-vector-missed",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "A funding lapse of 3+ days opens at the 11 December 2026 CR expiry",
@@ -263,7 +305,9 @@
    "date": "2026-12-12",
    "falsifier": "YES if federal funding lapses for three or more consecutive days beginning on or before 2026-12-13, i.e. no funding measure is enacted before the CR expires at the end of Friday 2026-12-11, and the gap is not closed inside 72 hours. A same-weekend retroactive enactment that leaves federal employees reporting on Monday does NOT score — that is a fudge, not a lapse.",
    "note": "Registered at 57 against its own base rate of 0.34 (+23). Logged C-017. The error was treating a public fight between the House majority and its own right flank as evidence of failure; a party fighting itself over a bill still wants the bill. The card's own 12-09 correction ('Senate action is UNOBSERVED, not failed') had the right answer a day before the card admitted it.",
-   "conf": 57
+   "conf": 57,
+   "basename": "2026-12-07-cr-lapse-3day-opens",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Disavowal card: does any named senior official repudiate 'Make No Peace With Evil' by 2026-12-15?",
@@ -275,7 +319,9 @@
    "date": "2026-12-15",
    "falsifier": "HITS if a named senior official explicitly repudiates the 'Make No Peace With Evil' motif or the Minuteman 'good men' framing on the record before 2026-12-15. MISSES if no such statement exists by 2026-12-15 — absence is the scored outcome, not an unresolved state. Ambiguous cases (a rebuke of violence in general, or an unnamed spokesperson) are recorded as 0.5 in the resolution note and not rounded up.",
    "note": "Resolved MISS at expiry 2026-12-15. Close cell B1_MISS_IN_CONTRADICTED.",
-   "conf": 30
+   "conf": 30,
+   "basename": "2026-11-15-disavowal-of-make-no-peace-motif",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Gulf bypass: does Saudi Arabia acknowledge East-West pipeline damage",
@@ -287,7 +333,9 @@
    "date": "2026-12-15",
    "falsifier": "No Saudi or Aramco acknowledgement of capacity damage and no sustained throughput fall by 2026-12-15.",
    "note": "Resolved MISS at expiry 2026-12-15. Close cell B1_MISS_IN_CONTRADICTED.",
-   "conf": 37
+   "conf": 37,
+   "basename": "2026-11-20-gulf-bypass-saudi-acknowledgement",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "J5: is a named successor to Lt. Gen. Sylvia announced",
@@ -299,7 +347,9 @@
    "date": "2026-12-15",
    "falsifier": "No named successor announced by 2026-12-15.",
    "note": "Resolved MISS at expiry 2026-12-15. Close cell B1_MISS_IN_CONTRADICTED.",
-   "conf": 58
+   "conf": 58,
+   "basename": "2026-11-20-j5-sylvia-successor-named",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "2026 Midterm Certification Contestation (P15-T Re-Registration)",
@@ -311,7 +361,9 @@
    "date": "2026-12-15",
    "falsifier": "MISSES if certification completes in every contested state by 2026-12-14 with no contest action by any apparatus-actor class.",
    "note": "Resolved MISS at expiry 2026-12-15. Close cell B1_MISS_IN_CONTRADICTED.",
-   "conf": 74
+   "conf": 74,
+   "basename": "2026-midterms-legitimacy-catalyst-node",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "C-002 — 2026 midterm certification contestation (amended claim, successor to C-001)",
@@ -323,7 +375,9 @@
    "date": "2026-12-15",
    "falsifier": "If no qualifying action by 2026-12-14 (or rolled-forward latest contested-state statutory date), card scores FAILED regardless of tell status. Partial credit abolished (P21-T Condition 1). Observable: per-state certification records + DOJ/DHS dockets. Resolution date rolls forward to the latest contested-state statutory date, recorded at scoring.",
    "note": "Resolved MISS at expiry 2026-12-15. Close cell B1_MISS_IN_CONTRADICTED.",
-   "conf": 27
+   "conf": 27,
+   "basename": "c-002-midterm-certification-contestation-amended",
+   "mech_source": "authored-adjudication"
   },
   {
    "t": "Houthi Red Sea Expansion: Escalation Fork (Resource Strain or Regional Spread)",
@@ -335,7 +389,9 @@
    "date": "2026-12-15",
    "falsifier": "MISSES if, on or before 2026-12-15, neither branch is observable — no additional US naval commitment to Red Sea escort or interdiction beyond the posture held on 2026-09-11, and no regional spread via Israeli strikes on Houthi infrastructure — or if attacks on commercial shipping cease for 60 consecutive days inside the window. Disjunctive limbs: either fires.",
    "note": "Resolved MISS at expiry 2026-12-15. Close cell B1_MISS_IN_CONTRADICTED.",
-   "conf": 84
+   "conf": 84,
+   "basename": "houthi-red-sea-escalation-fork",
+   "mech_source": "authored-adjudication"
   }
  ]
 }
